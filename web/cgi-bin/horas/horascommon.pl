@@ -619,7 +619,9 @@ sub occurrence {
       $officename[2] =~ s/:/ ad Laudes tantum:/ if ($srank[2] >= 5 && $saint{'Commemoratio 2'} || $version =~ /196/);
     }
 
-    if ( ($hora =~ /matutinum/i || (!$officename[2] && $hora !~ /Vespera|Completorium/i))
+    my $ittable = $missa ? '' : initiarule($month, $day, $year);
+
+    if ( ($hora =~ /matutinum/i || (!$hora && $ittable) || (!$officename[2] && $hora !~ /Vespera|Completorium/i))
       && $rank < 7
       && $trank[0]
       && !$missa)
@@ -634,9 +636,8 @@ sub occurrence {
           || ($version =~ /trident/i && $saint{Rank} !~ /\;\;(vide|ex) /i)
           || $saint{Rule} =~ /Lectio1 temp/i)
       ) {
-        my $ittable = initiarule($month, $day, $year);
 
-        if ($ittable && $ittable !~ /\~[A]$/) {
+        if ($ittable && $ittable !~ /\~[AH]$/) {
 
           # If we have transferred scripture which is not coming "after" the actual day's
           # we put the source of the transferred Letio1 into the headline
@@ -645,11 +646,12 @@ sub occurrence {
           %tscrip = %{officestring('Latin', $tsfile)};
           $tsrank = $tscrip{Rank} || $tscrip{Scriptura};
           $tsrank =~ s/\s*;;.*|\s*$//s;
-          $officename[2] = "Tempora: $trank[0] (Scriptura ut in: $tsrank)" if $tsfile !~ $tfile && $tsrank;
+          $officename[2] ||= "Tempora: $trank[0]";
+          $officename[2] .= " (Scriptura ut in: $tsrank)" if $tsfile !~ $tfile && $tsrank;
         } elsif ($version !~ /monastic/i || $tname !~ /(?:Pasc|Pent)/ || $month > 10) {
-          $officename[2] = "Tempora: $trank[0]";
-        } else {
           $officename[2] = "Scriptura: $trank[0]";
+        } else {
+          $officename[2] = "Tempora: $trank[0]";
         }
       } else {
         $officename[2] = "Tempora: $trank[0]";
@@ -821,7 +823,7 @@ sub occurrence {
         %tscrip = %{officestring('Latin', $tsfile)};
         $tsrank = $tscrip{Rank} || $tscrip{Scriptura};
         $tsrank =~ s/\s*;;.*|\s*$//s;
-        $officename[2] = "Scriptura ut in: $tsrank";
+        $officename[2] = @tsfile[-1] ne 'H' ? "Scriptura ut in: $tsrank" : "Historia ut in: $tsrank";
       }
     }
   }
@@ -1496,7 +1498,6 @@ sub extract_common {
     # Genuine common.
     $communetype = $1;
     $commune = $2;
-    $communetype = 'ex' if ($version =~ /Trident/i && $office_rank >= 2);
 
     if ($paschal_tide) {
       my $divfolder = $datafolder;
@@ -2074,8 +2075,14 @@ sub setChantTone {
     #   II. cl.     => festivus
     #   III. cl.    => festivus minor
     #   IV. cl.     => ferialis
-    my @newtable =
-      ('none', 'ferialis', 'festivus minor', 'festivus minor', 'festivus minor', 'festivus', 'solemnis', 'solemnis');
+    my @newtable = (
+      'none', 'ferialis',
+      'festivus minor',
+      'festivus minor',
+      'festivus minor',
+      $version =~ /Barroux/ ? 'festivus major' : 'festivus',
+      'solemnis', 'solemnis',
+    );
 
     $chantTone = ($version !~ /196/) ? $tradtable[$rank] : $newtable[$rank];
 
