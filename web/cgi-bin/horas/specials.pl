@@ -388,7 +388,7 @@ sub specials {
     if ($item =~ /Conclusio/ && $commune !~ /C9/i && $votive !~ /C9/i) {
       my $dirge = dirge($version, $hora, $day, $month, $year, $dioecesis);
 
-      if (($dirge || ($winner{Rule} =~ /Vesper(?:ae|æ) Defunctorum/ && $vespera == 3))
+      if (($dirge || ($winner{Rule} =~ /Vesperae Defunctorum/ && $vespera == 3))
         && $hora eq 'Vespera')
       {
         push(@s, prayer('DefunctV', $lang));
