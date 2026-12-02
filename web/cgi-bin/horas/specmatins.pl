@@ -1290,7 +1290,7 @@ sub lectio : ScriptFunc {
     } else {
 
       # Contracted legend for commemoratio
-      my $w1 = %w;
+      my %w1 = %w;
       if ($version =~ /newcal/i && !exists($w{Lectio5})) { %w = (columnsel($lang)) ? %commune : %commune2; }
       my $i = 5;
 
@@ -1611,7 +1611,7 @@ sub responsory_gloria {
 
       # In Passiontide, Gloria Patri is omitted, and replaced by the first two lines of the R.
       if ($winner =~ /Quad[56]/ && $version =~ /monastic/i) {
-        $w =~ s/^(R\..*)\n(\* .*)\n(V\..*)\n(R\..*)$/$1\n$2\n$4\n$5\n\&Gloria1\n$1 $2/m;
+        $w =~ s/^(R\..*)\n(\* .*)\n(V\..*)\n(R\..*)$/$1\n$2\n$3\n$4\n\&Gloria1\n$1 $2/m;
         $w =~ s/  / /g;
 
         # In Cist. version, the format of final Responsory in each Nocturn
@@ -1719,7 +1719,7 @@ sub resolveTempNat {
 
     my $tfile =
       subdirname('Tempora', $version) . sprintf("Nat%02i", $day) . ($version =~ /Trident/i ? "o.txt" : ".txt");
-    $tfile =~ s/o\.txt/.txt/ if $version =~ /Monastic/i && !-e ($tfile);
+    $tfile =~ s/o\.txt/.txt/ if $version =~ /Monastic/i && !-e "$datafolder/Latin/$tfile";
     my $t = get_from_directorium('tempora', $version, $tfile);
     $tfile = $t || $tfile;
 
@@ -1926,14 +1926,14 @@ sub StJamesRule {
 }
 
 sub prevdayl1 {
-  my @monthtab = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31.30, 31);
-  if (leapyear($year)) { $month[1] = 29; }
+  my @monthtab = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31);
+  if (leapyear($year)) { $monthtab[1] = 29; }
   my $s = shift;
   my @s = split(',', $s);
   $s = $s[0];
   my $d = $day - 1;
   my $m = $month;
-  if ($day = 0) { $m--; $d = $monthtab[$m - 1]; }
+  if ($d == 0) { $m--; $d = $monthtab[$m - 1]; }
   my $kd = sprintf("%02i-%02i", $m, $d);
   my %w1 = %{setupstring($lang, subdirname('Sancti', $version) . "$kd.txt")};
   my $l = $w1{Lectio1};
