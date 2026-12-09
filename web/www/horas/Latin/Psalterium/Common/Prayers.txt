@@ -65,6 +65,9 @@ V. Glória Patri, et Fílio, * et Spirítui Sancto.
 (sed rubrica cisterciensis)
 V. Glória Patri, et Fílio, <FONT COLOR=red>*</FONT> et Spirítui Sancto.
 
+[Gloria2]
+@:Gloria:s/\ \*//g
+
 [Requiem]
 V. Réquiem ætérnam * dona eis, Dómine.
 R. Et lux perpétua * lúceat eis.
@@ -335,7 +338,7 @@ $Credo Carnis
 @:mLitany simplex
 
 [Divinum auxilium]
-(rubrica 1963)/:Si descendendum sit a choro, concluditur dicendo.:/
+(rubrica 1963)/:Si discedendum sit a choro, concluditur dicendo.:/
 Divínum auxílium + máneat semper nobíscum.
 Et cum frátribus nostris abséntibus. Amen.
 (sed rubrica cisterciensis)
