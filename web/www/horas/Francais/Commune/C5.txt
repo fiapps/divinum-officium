@@ -36,9 +36,9 @@ Du Livre de l’Ecclésiastique
 
 [Lectio2]
 !Si 32:18-20 ; 32:24; 33:1-3
-18 Un homme réfléchi ne néglige aucun avis, l’insolent et l’orgueilleux n’ont peur de rien.
-19 Ne fais rien sans avoir réfléchi, et tu n’auras pas à regretter tes actes.
-20 Le chemin accidenté, ne le prends pas, de peur de buter sur les pierres.
+18 Celui qui craint le Seigneur recevra Son enseignement, et ceux qui veilleront auprès de Lui trouveront la bénédiction.
+19 Celui qui cherche la loi en sera rempli ; celui qui agit avec ruse y trouvera une pierre d’achoppement.
+20 Ceux qui craignent le Seigneur trouveront un jugement équitable, et feront briller les œuvres de justice comme une lumière.
 24 Qui se fie à la Loi est attentif aux commandements, qui met sa confiance dans le Seigneur ne connaîtra pas le déclin.
 1 À celui qui craint le Seigneur il n’arrive aucun mal : de chaque épreuve il est délivré.
 2 Un homme sage n’aura pas d’aversion pour la Loi, mais qui triche avec elle est comme une barque dans la tempête.
@@ -276,7 +276,7 @@ $Per Dominum
 
 [Lectio]
 Lecture du livre de l’Ecclésiastique.
-!Eccli 31:8-11.
+!Si 31:8-11.
 Heureux l’homme qui a été trouvé sans tache, qui n’a pas couru après l’or, ni espéré dans l’argent et les trésors. Qui est-il, que nous le louions ? Car il a fait des choses admirables dans sa vie. Il a été soumis à cette épreuve et il a eu la perfection : il y aura pour lui une gloire éternelle. Il pouvait violer la loi et ne l’a pas violée, faire le mal et ne l’a pas fait. C’est pourquoi ses biens sont affermis dans le Seigneur, et toute l’assemblée des saints publiera ses bienfaits.
 
 [Graduale]
@@ -284,14 +284,14 @@ Heureux l’homme qui a été trouvé sans tache, qui n’a pas couru après l�
 Le juste fleurira comme le palmier ; il s’élèvera comme le cèdre du Liban dans la maison du Seigneur.
 !Ps 91:3
 V. Pour annoncer le matin votre miséricorde et votre vérité pendant la nuit. Alléluia, alléluia. 
-!Jas 1:12
+!Jc 1:12
 Heureux l’homme qui supporte l’épreuve ; car lorsqu’il aura été éprouvé, il recevra la couronne de vie. Alléluia.
 
 [GradualeP]
 Alléluia, alléluia.
-!Jas 1:12.
+!Jc 1:12.
 Heureux l’homme qui supporte l’épreuve ; car lorsqu’il aura été éprouvé, il recevra la couronne de vie. Alléluia.
-!Eccli 45:9
+!Si 45:9
 Le Seigneur l’a aimé et l’a honoré : il l’a revêtu d’une robe de gloire. Alléluia.
 
 [Tractus]
@@ -306,7 +306,7 @@ V. La gloire et la richesse remplissent sa maison ; et sa justice demeure dans t
 
 [Evangelium]
 Évangile ++ selon saint Luc.
-!Luc 12:35-40
+!Lc 12:35-40
 En ce temps-là, Jésus dit à ses disciples : « Ayez les reins ceints et des lampes allumées en vos mains. Soyez semblables à des hommes qui attendent que leur maître revienne des noces, afin de lui ouvrir dès qu’il arrivera et frappera. Heureux ces serviteurs que le maître, à son retour, trouvera veillant ! En vérité, je vous le dis, il se ceindra, les fera mettre à table et, passant de l’un et l’autre, il les servira. Et s’il arrive à la deuxième ou à la troisième veille, et les trouve ainsi veillant, heureux sont ces serviteurs ! Sachez-le bien, si le père de famille savait à quelle heure le voleur doit venir, il veillerait certainement et ne laisserait pas percer sa maison. Vous aussi, tenez-vous prêts, car à l’heure où vous n’y pensez pas, le Fils de l’homme viendra. »
 
 [Secreta]

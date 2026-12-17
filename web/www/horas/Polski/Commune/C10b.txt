@@ -20,6 +20,11 @@ Postacią Tyś piękniejsza nad synów ludzkich, wdzięk rozlał się na Twoich 
 V. Z mego serca płynie piękne słowo, pieśń moją śpiewam dla Króla; mój język jest jak rylec sprawnego pisarza. Alleluja, alleluja.
 V. Po porodzeniu, Dziewico, pozostałaś nienaruszona; Bogarodzico, przyczyń się za nami. Alleluja.
 
+[Tractus]
+@:Graduale:s/\s+Al.*//s
+_
+@Commune/C11::4-9
+
 [Offertorium]
 Szczęśliwa jesteś, święta Dziewico Maryjo, i wszelkiej chwały najgodniejsza, z Ciebie bowiem narodziło się Słońce sprawiedliwości, Chrystus, nasz Bóg.
 
