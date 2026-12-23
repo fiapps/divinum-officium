@@ -2,14 +2,14 @@
 Lundi de la première semaine de l’Avent 
 
 [Lectio1]
-Lecture du Livre du Prophète Isaïe
+Du Prophète Isaïe
 !Is 1:16-18
 16 Lavez-vous, purifiez-vous, ôtez de devant Mes yeux la malice de vos pensées, cessez de faire le mal,
 17 apprenez à faire le bien, recherchez la justice, assistez l’opprimé, faites droit à l’orphelin, défendez la veuve.
-18 Et venez et attaquez-Moi, dit le Seigneur. Et si vos péchés sont comme l’écarlate, ils deviendront blancs comme la neige, et s’ils sont rouges comme le vermillon, ils seront blancs comme la laine.
+18 Et venez, discutons ensemble, dit le Seigneur. Et si vos péchés sont comme l’écarlate, ils deviendront blancs comme la neige, et s’ils sont rouges comme le vermillon, ils seront blancs comme la laine.
 
 [Responsory1]
-R. Recevez, Vierge Marie, la parole du Seigneur, qui vous est transmise par un Ange : vous concevrez et enfanterez un Dieu et un homme tout ensemble.
+R. Recevez, Vierge Marie, la parole du Seigneur, qui vous est transmise par un ange : vous concevrez et enfanterez un Dieu et un homme tout ensemble.
 * Et ainsi vous serez dite bénie entre toutes les femmes.
 V. Vous enfanterez vraiment un fils, et votre virginité n’en souffrira point de détriment : vous-concevrez, et vous serez mère toujours sans tache.
 R. Et ainsi vous serez dite bénie entre toutes les femmes.
@@ -45,7 +45,16 @@ R. Mais en ce jour-là, les montagnes distilleront la douceur, et les collines f
 R. Mais en ce jour-là, les montagnes distilleront la douceur, et les collines feront couler le lait et le miel, dit le Seigneur.
 
 [Ant 2]
-L’Ange du Seigneur * annonça à Marie, et elle conçut du Saint-Esprit, alléluia.
+L’ange du Seigneur * annonça à Marie, et elle conçut du Saint-Esprit, alléluia.
 
 [Ant 3_]
 Lève, Jérusalem, * tes yeux, et vois la puissance du Roi : voici que le Sauveur vient te délivrer de tes liens.
+
+[Ant 3]
+@:Ant 3_
+(sed rubrica cisterciensis aut rubrica praedicatorum)
+@:Ant 3C
+
+[Ant 3C]
+Jérusalem, * regarde vers l’Orient et vois, alléluia.
+

@@ -34,7 +34,7 @@ v. Seigneur, nous Vous prions d’accorder à Vos serviteurs le don de la grâce
 $Per Dominum
 
 [Invit]
-Célébrons la Nativité de la Vierge Marie : * Adorons son Fils, le Christ Seigneur.
+Célébrons la Nativité de la Vierge Marie : * Adorons le Christ, son Fils, notre Seigneur.
 
 [Lectio1]
 @Sancti/08-15t
@@ -59,16 +59,16 @@ R. Pour qu’elle même intercède pour nous auprès du Seigneur Jésus-Christ.
 
 [Responsory3]
 R. De la glorieuse Vierge Marie, célébrons la très noble naissance
-* De celle dont le Seigneur a regardé la petitesse et qui, à l’annonce de l’Ange, a conçu le Sauveur du monde.
+* De celle dont le Seigneur a regardé la petitesse et qui, à l’annonce de l’ange, a conçu le Sauveur du monde.
 V. De la bienheureuse Vierge Marie, célébrons très dévotement la Nativité.
-R. De celle dont le Seigneur a regardé la petitesse et qui, à l’annonce de l’Ange, a conçu le Sauveur du monde.
+R. De celle dont le Seigneur a regardé la petitesse et qui, à l’annonce de l’ange, a conçu le Sauveur du monde.
 &Gloria
-R. De celle dont le Seigneur a regardé la petitesse et qui, à l’annonce de l’Ange, a conçu le Sauveur du monde.
+R. De celle dont le Seigneur a regardé la petitesse et qui, à l’annonce de l’ange, a conçu le Sauveur du monde.
 
 [Lectio4]
 Sermon de S. Augustin, Évêque
 !Sermon 18 sur les Saints, le 2e sermon du dimanche de l’Annonciation
-Nous voici, mes très chers frères, au jour désiré, le jour de la bienheureuse et vénérable Marie, toujours vierge. Que notre terre, illustrée par la naissance d’une telle Vierge, se livre donc aux plus joyeux transports. Car elle est cette fleur des champs d’où est sorti le précieux lis des vallées, et c’est par son enfantement que le sort de nos premiers parents a été changé, et leur faute effacée. La sentence de malédiction prononcée contre Ève : « C’est dans la douleur que tu mettras au monde tes enfants », Marie ne l’a point subie, puisque c’est dans la joie qu’elle a enfanté le Seigneur.
+Nous voici, mes très chers frères, au jour désiré, le jour de la bienheureuse et vénérable Marie, toujours Vierge. Que notre terre, illustrée par la naissance d’une telle Vierge, se livre donc aux plus joyeux transports. Car elle est cette fleur des champs d’où est sorti le précieux lis des vallées, et c’est par son enfantement que le sort de nos premiers parents a été changé, et leur faute effacée. La sentence de malédiction prononcée contre Ève : « C’est dans la douleur que tu mettras au monde tes enfants », Marie ne l’a point subie, puisque c’est dans la joie qu’elle a enfanté le Seigneur.
 
 [Responsory4]
 R. C’est la Nativité de la glorieuse Vierge Marie, née de la race d’Abraham, de la tribu de Juda, de l’illustre famille de David :
@@ -99,11 +99,11 @@ R. Qui payant la dette de malédiction, nous a donné la bénédiction, et confo
 [Lectio7]
 Lecture du saint Évangile selon saint Matthieu
 !Mt 1:1-16
-Livre de la généalogie de Jésus-Christ, fils de David, fils d’Abraham. Abraham engendra Isaac. Isaac engendra Jacob. Et le reste.
+livre de la généalogie de Jésus-Christ, fils de David, fils d’Abraham. Abraham engendra Isaac. Isaac engendra Jacob. Et le reste.
 _
 Homélie de saint Jérôme, Prêtre
-!Livre 1 du Commentaire sur Matthieu
-Nous lisons dans Isaïe : « Qui racontera sa génération ? » De ce que saint Matthieu, au début même de son Évangile, entreprend de raconter ce qui est ineffable, au dire d’Isaïe, ne pensons pas pour cela que l’Évangéliste contredit le Prophète, car Isaïe parle de la génération divine, et saint Matthieu de l’incarnation. Or celui-ci commence par ce qui regarde la chair, afin que, par l’homme, nous commencions à connaître Dieu. « Fils de David, fils d’Abraham. » L’ordre est interverti, mais ce renversement est nécessaire. Car si l’Évangéliste avait nommé d’abord Abraham et en second lieu David, il aurait dû revenir à Abraham, pour enchaîner la suite de la généalogie.
+!livre 1 du Commentaire sur Matthieu
+Nous lisons dans Isaïe : « Qui racontera sa génération ? » De ce que saint Matthieu, au début même de son Évangile, entreprend de raconter ce qui est ineffable, au dire d’Isaïe, ne pensons pas pour cela que l’Évangéliste contredit le prophète, car Isaïe parle de la génération divine, et saint Matthieu de l’incarnation. Or celui-ci commence par ce qui regarde la chair, afin que, par l’homme, nous commencions à connaître Dieu. « Fils de David, fils d’Abraham. » L’ordre est interverti, mais ce renversement est nécessaire. Car si l’Évangéliste avait nommé d’abord Abraham et en second lieu David, il aurait dû revenir à Abraham, pour enchaîner la suite de la généalogie.
 
 [Responsory7]
 R. Bienheureuse me diront toutes les générations.

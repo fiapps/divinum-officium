@@ -1,5 +1,5 @@
 [Officium]
-En la Commération du l’apôtre St. Paul
+En la Commération du l’apôtre S. Paul
 
 [Oratio Pauli]
 Ô Dieu, qui avez instruit une multitude de nations par la prédication du bienheureux Apôtre Paul : accordez-nous, nous vous en supplions, que, célébrant sa mémoire, nous ressentions les effets de sa protection.
@@ -28,9 +28,6 @@ Tu as été l’objet du choix de Dieu, Apôtre saint Paul, tu mérites bien d�
 V. Tu as prêché la vérité, tu as enseigné aux païens la vraie foi.
 V. Grâce à toi tous les peuples ont appris à connaître le don de Dieu.
 V. Intercède pour nous auprès de Dieu qui t’as choisi.
-
-[Evangelium]
-@Sancti/06-11:Evangelium
 
 [Communio]
 !Matt 19:28-29

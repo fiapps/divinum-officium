@@ -1,5 +1,5 @@
 [Lectio1]
-Lecture du Livre de Tobie
+Du Livre de Tobie
 !Tb 2:19-21
 19 Anne, sa femme, allait tous les jours tisser de la toile et, par le travail de ses mains, elle rapportait, pour leur entretien, ce qu’elle pouvait gagner.
 20 Il arriva ainsi qu’ayant reçu un chevreau, elle l’apporta à la maison.
@@ -16,5 +16,5 @@ Lecture du Livre de Tobie
 [Lectio3]
 !Tb 3:4-6
 4 Car nous n’avons pas obéi à vos préceptes ; c’est pourquoi nous avons été livrés au pillage, à la captivité, à la mort, à la risée et à l’opprobre parmi toutes les nations au sein desquelles vous nous avez dispersés.
-5 Et maintenant, Seigneur, vos châtiments sont grands, parce que nous n’avons pas agi selon vos préceptes et que nous n’avons pas marché sincèrement devant vous.
+5 Et maintenant, Seigneur, vos jugements sont grands, parce que nous n’avons pas agi selon vos préceptes et que nous n’avons pas marché sincèrement devant vous.
 6 Et maintenant, Seigneur, traitez-moi selon votre volonté, et commandez que mon esprit soit reçu en paix, car il est meilleur pour moi de mourir que de vivre. »

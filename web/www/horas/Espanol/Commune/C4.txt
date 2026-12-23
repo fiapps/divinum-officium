@@ -80,15 +80,15 @@ $Per Dominum.
 Al Señor, Rey de los confesores, * Venid, adorémosle.
 
 [Ant Matutinum]
-Dichoso aquel varón, * que medita en la ley del Señor; su voluntad es fiel constantemente, y todas sus obras siempre prosperarán.;;1
-Dichoso este Santo, * que ha confiado en el Señor, publicó sus preceptos, y fue constituido en su santo monte.;;2
-Tú eres, Señor, mi gloria, * el que me has recibido; Tú me has exaltado, y me oíste desde tu santo monte.;;3
-El Señor ha oído a su Santo que le invocaba; * le oyó y constituyó en la paz.;;4
-Alégrense todos, * los que en ti esperan, Señor; porque Tú has bendecido al justo; le esforzaste con el escudo de la buena voluntad.;;5
-Oh Señor, Dueño nuestro, * ¡cuán admirable es tu santo nombre en toda la redondez de la tierra! porque has coronado de gloria y honor a tu Santo, y le constituiste sobre las obras de tus manos.;;8
-Señor, * este Santo habitará en tu templo; ha practicado la justicia y morará en tu monte santo.;;14
-Te pidió la vida, * y Tú, Señor, se la has concedido; le revestiste de una gran gloria y esplendor; pusiste sobre su frente una corona de piedras preciosas.;;20
-Este es * el que obtendrá la bendición del Señor; y la misericordia de Dios su Salvador, porque tal es el linaje de los que le buscan.;;23
+Dichoso aquel varón, * que medita en la ley del Señor; su voluntad es fiel constantemente, y todas sus obras siempre prosperarán.
+Dichoso este Santo, * que ha confiado en el Señor, publicó sus preceptos, y fue constituido en su santo monte.
+Tú eres, Señor, mi gloria, * el que me has recibido; Tú me has exaltado, y me oíste desde tu santo monte.
+El Señor ha oído a su Santo que le invocaba; * le oyó y constituyó en la paz.
+Alégrense todos, * los que en ti esperan, Señor; porque Tú has bendecido al justo; le esforzaste con el escudo de la buena voluntad.
+Oh Señor, Dueño nuestro, * ¡cuán admirable es tu santo nombre en toda la redondez de la tierra! porque has coronado de gloria y honor a tu Santo, y le constituiste sobre las obras de tus manos.
+Señor, * este Santo habitará en tu templo; ha practicado la justicia y morará en tu monte santo.
+Te pidió la vida, * y Tú, Señor, se la has concedido; le revestiste de una gran gloria y esplendor; pusiste sobre su frente una corona de piedras preciosas.
+Este es * el que obtendrá la bendición del Señor; y la misericordia de Dios su Salvador, porque tal es el linaje de los que le buscan.
 
 [Nocturn 2 Versum]
 V. El Señor le eligió para sacerdote suyo.
@@ -375,9 +375,9 @@ V. Su descendencia poseerá la tierra, la generación justa será bendecida.
 V. Habrá en su casa riquezas, y su generosidad durará por siempre.
 
 [Evangelium]
-Continuación + del Santo Evangelio según San Mateo
+Continuación ++ del Santo Evangelio según San Mateo
 !Mt 25:14-23
-En aquel tiempo: Dijo Jesús a sus discipulos esta parábola: Un hombre que partió para lejanas tierras hizo llamar a sus criados, y les entregó sus bienes, y a uno le entregó cinco talentos, a otro dos, y a otro uno, a cada cual según su capacidad, y emprendió el viaje. En seguida, el que había recibido cinco talentos se fue, y negociando con ellos, ganó otros cinco. De la misma suerte, aquél que había recibido dos ganó otros dos. Mas el que recibió uno fue, hizo un hoyo en la tierra y en él escondió el dinero de su Señor. Pasado mucho tiempo vuelve et amo de estos criados y ajusta cuentas con ellos. Llegándose el que habia recibido cinco talentos, presentóle otros cinco, diciendo: Señor, cinco talentos me habias entregado, he aquí otros cinco que con ellos he ganado. Respondióle su amo: Bien, siervo bueno y leal; has sido fiel en cosa de poca importancia, te confiaré lo mucho; entra en el gozo de tu Señor. Llegándose también el que había recibido dos talentos, dijo: Señor, dos talentos me habías confiado  he aqui otros dos, que he granjeado con ellos. Díjole su amo: Bien, siervo bueno, has sido fiel en lo poco, yo te confiaré lo mucho; entra en el gozo de tu Señor.
+En aquel tiempo: Dijo Jesús a sus discípulos esta parábola: Un hombre, que partía para lejanas tierras, hizo llamar a sus criados, y les entregó sus bienes, y a uno le entregó cinco talentos, a otro dos, y a otro uno, a cada cual según su capacidad, y emprendió el viaje. En seguida, el que había recibido cinco talentos, se fue, y negociando con ellos, ganó otros cinco. De la misma suerte, aquél que había recibido dos, ganó otros dos. Mas el que recibió uno, fue, hizo un hoyo en la tierra y en él escondió el dinero de su señor. Pasado mucho tiempo vuelve el amo de estos criados y ajusta cuentas con ellos. Llegándose el que había recibido cinco talentos, presentóle otros cinco, diciendo: Señor, cinco talentos me habías entregado, he aquí otros cinco que con ellos he ganado. Respondióle su amo: Bien, siervo bueno y leal; has sido fiel en cosa de poca importancia, te confiaré lo mucho; entra en el gozo de tu Señor. Llegándose también el que había recibido dos talentos, dijo: Señor, dos talentos me habías confiado, he aquí otros dos, que he granjeado con ellos. Díjole su amo: Bien, siervo bueno y leal; has sido fiel en cosa de poca importancia, te confiaré lo mucho; entra en el gozo de tu Señor.
 
 [Secreta]
 Te rogamos, Señor, que en todas partes nos alegren tus santos, para que celebrando sus méritos sintamos su patrocinio.

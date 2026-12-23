@@ -1,10 +1,5 @@
 [Officium]
-St Joseph, Époux de la Bienheureuse Vierge Marie, Confesseur
-
-[Rule]
-Gloria
-Credo
-Prefatio=Joseph=Festivitáte;
+S. Joseph, Époux de la Bienheureuse Vierge Marie, Confesseur
 
 [Introitus]
 !Ps 91:13-14

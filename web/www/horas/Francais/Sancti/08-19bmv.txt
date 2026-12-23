@@ -1,5 +1,7 @@
 [Rank]
-Cinquième jour de l’Octave de l’Assomption;;Semiduplex;;2;;vide sancti/08-15
+Cinquième jour de l’Octave de l’Assomption;;Semiduplex;;2;;vide Sancti/08-15t
+(sed rubrica 1954 aut rubrica 196)
+Cinquième jour de l’Octave de l’Assomption;;Semiduplex;;2;;vide Sancti/08-15
 
 [Lectio1]
 Du Cantique des Cantiques
@@ -32,9 +34,9 @@ Sermon de saint Bernard, Abbé
 En montant aujourd’hui dans les cieux, la glorieuse Vierge a certainement porté à son comble la joie des habitants de la cité d’en-haut. C’est elle dont la voix et le salut firent tressaillir un enfant qu’enfermaient encore les entrailles maternelles. Si l’âme d’un enfant qui n’était pas encore né, se fondit dès que Marie parla, quels ne durent pas être les transports des esprits célestes, quand il leur fut donné d’entendre sa voix, de contempler son visage, et de jouir de sa bienheureuse présence ?
 
 [Lectio4] (rubrica 1570)
-Du Sermon de Saint Jean Damascène
+Du Sermon de saint Jean Damascène
 !Discours n°2 sur la Dormition de la Mère de Dieu, vers la fin
-Nous avons reçu de l’antique tradition le récit suivant concernant la glorieuse Dormition de la bienheureuse Vierge. À ce moment-là, tous les saints Apôtres, qui parcouraient le monde pour le salut des nations, furent élevés en un instant vers les hauteurs et se réunirent à Jérusalem. Lorsqu’ils furent là, une vision angélique leur apparut et ils entendirent les chants des Puissances célestes. Ainsi, avec une gloire divine, l’âme sainte de la Vierge fut remise entre les mains de Dieu. Quant à son corps, qui avait été conçu d’une manière ineffable pour recevoir Dieu, il fut élevé par les soins des anges et par les hymnes des apôtres, puis déposé dans un tombeau à Gethsémani, où les chants des anges durèrent trois jours consécutifs.
+Nous avons reçu de l’antique tradition le récit suivant concernant la glorieuse Dormition de la bienheureuse Vierge. À ce moment-là, tous les saints Apôtres, qui parcouraient le monde pour le salut des nations, furent élevés en un instant vers les hauteurs et se réunirent à Jérusalem. Lorsqu’ils furent là, une vision angélique leur apparut et ils entendirent les chants des Puissances célestes. Ainsi, avec une gloire divine, l’âme sainte de la Vierge fut remise entre les mains de Dieu. Quant à son corps, qui avait été conçu d’une manière ineffable pour recevoir Dieu, il fut élevé par les soins des anges et par les hymnes des Apôtres, puis déposé dans un tombeau à Gethsémani, où les chants des anges durèrent trois jours consécutifs.
 
 [Lectio5]
 Comme aussi qui pourra s’imaginer combien glorieuse a été la Reine du monde dans son assomption, à pareil jour, avec quels sentiments de dévotion l’armée entière des légions célestes s’est portée à sa rencontre ? Avec quels cantiques elle a été conduite jusqu’au trône de gloire ? Qui pourra se représenter de quel visage plein de douceur et de sérénité, avec quels embrassements divins elle a été reçue par son Fils et élevée par lui au-dessus de toute créature, avec tout l’honneur que mérite une telle mère, avec toute la magnificence qui convient à un tel Fils ?
@@ -63,3 +65,13 @@ Vous voyez donc, mes très chers frères, et vous concevez maintenant, ce me sem
 [Lectio9]
 Ce sont deux vies distinctes, méditez-les vous-mêmes plus à loisir. Que nous offre-t-elle, cette vie, je ne dis pas mauvaise, injuste, criminelle, déréglée, impie, mais laborieuse et pleine de misères, agitée de craintes, harcelée de tentations, je dis cette vie innocente elle-même, telle qu’il convient de l’attribuer à Marthe ? Cette vie donc, considérez-la autant que vous en êtes capables, et méditez-la, je le répète, plus amplement que je ne le fais dans ce discours. Quant à la vie d’iniquité, ni Marie ni Marthe ne la connaissaient : elle était bien loin de cette maison et si elle y avait quelquefois été, elle en avait été chassée à l’entrée du Seigneur.
 &teDeum
+
+[Ant 1] (rubrica cisterciensis)
+@Sancti/08-16bmv
+
+[Versum 1] (rubrica cisterciensis)
+@SanctiM/08-15
+
+[Versum 2] (rubrica cisterciensis)
+@:Versum 1
+

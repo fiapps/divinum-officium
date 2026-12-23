@@ -550,7 +550,8 @@ my %_cache_latin_name;
 # Returns ($lang, $fname, $basedir, $fullpath).
 sub setupstring_layers($$) {
 
-  my ($lang, $ofname) = @_;
+  my ($calledlang, $ofname) = @_;
+  my $lang = $calledlang;
   my $fname = $ofname;
   my $basedir = our $datafolder;
 
@@ -570,7 +571,7 @@ sub setupstring_layers($$) {
   # missa uses comments and Commune files from horas dir
   $basedir =~ s/missa/horas/g
     if (index($basedir, 'missa') >= 0 && $fname =~ /Comment.txt$|C\d/)
-    || (!(-e "$basedir/$lang/$fname") && -e "$basedir/../horas/$lang/$fname");
+    || (!(-e "$basedir/$lang/$fname") && -e "$basedir/../horas/$lang/$fname" && $calledlang !~ /\.\.\/missa/);
 
   return ($lang, $fname, $basedir, "$basedir/$lang/$fname");
 }
@@ -857,8 +858,8 @@ sub setupstring($$%) {
 # it adds that office to the otherwise empty season related one
 # if flag is 1 looks for the anticipated office for vespers
 # returns the filled hash for the ofiice
-sub officestring($$;$) {
-  my ($lang, $fname, $flag) = @_;
+sub officestring($$;$%) {
+  my ($lang, $fname, $flag, %params) = @_;
 
   my $basedir = our $datafolder;
   my %s;
@@ -872,7 +873,7 @@ sub officestring($$;$) {
   if ( $fname !~ m{^Tempora[^/]*/(?:Pent|Epi)}
     || $fname =~ m{^Tempora[^/]*/Pent0[1-5]})
   {
-    %s = %{setupstring($lang, $fname)};
+    %s = %{setupstring($lang, $fname, %params)};
 
     if ($version =~ /196/ && $s{Rank} =~ /Feria.*?(III|IV) Adv/i && $day > 16) {
       $s{Rank} =~ s/;;2\.1/;;4.9/;
@@ -885,10 +886,10 @@ sub officestring($$;$) {
   $monthday = monthday($day, $month, $year, ($version =~ /196/) + 0, $flag);
 
   if (!$monthday) {
-    %s = %{setupstring($lang, $fname)};
+    %s = %{setupstring($lang, $fname, %params)};
     return \%s;
   }
-  %s = %{setupstring($lang, $fname)};
+  %s = %{setupstring($lang, $fname, %params)};
   if (!%s) { return ''; }
   my @rank = split(';;', $s{Rank});
   my $m = 0;
@@ -911,7 +912,7 @@ sub officestring($$;$) {
   }
   $rank[0] .= " $w $m";
   $s{Rank} = join(';;', @rank);
-  my %m = %{setupstring($lang, subdirname('Tempora', $version) . "$monthday.txt")};
+  my %m = %{setupstring($lang, subdirname('Tempora', $version) . "$monthday.txt", %params)};
 
   foreach my $key (keys %m) {
     $s{$key} = $m{$key};

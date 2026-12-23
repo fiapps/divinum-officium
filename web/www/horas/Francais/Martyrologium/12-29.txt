@@ -2,13 +2,13 @@
 Le 4 des calendes de janvier
 
 [Thomae]
-À Cantorbery, en Angleterre, l’anniversaire de saint Thomas, Évêque et Martyr. Pour la défense de la justice et des immunités ecclésiastiques, il fut percé d’un coup d’épée dans sa basilique par une faction d’hommes impies, et, Martyr, s’en alla vers le Christ.
+À Cantorbéry, en Angleterre, l’anniversaire de saint Thomas, Évêque et Martyr. Pour la défense de la justice et des immunités ecclésiastiques, il fut percé d’un coup d’épée dans sa basilique par une faction d’hommes impies, et, Martyr, s’en alla vers le Christ.
 
 [David]
 À Jérusalem, le saint roi et prophète David.
 
 [Trophimi]
-À Arles, en Gaule, l’anniversaire de saint Trophime, dont saint Paul fait mention dans sa seconde Épître à Timothée. Trophime, ordonné Évêque par ce même Apôtre, fut envoyé le premier à Arles pour y prêcher l’Évangile. Suivant l’expression du Pape saint Zosime, toute la Gaule reçut de la source de sa prédication les ruisseaux de la foi.
+À Arles, en Gaule, l’anniversaire de saint Trophime, dont saint Paul fait mention dans sa seconde Épître à Timothée. Trophime, ordonné évêque par ce même Apôtre, fut envoyé le premier à Arles pour y prêcher l’Évangile. Suivant l’expression du pape saint Zosime, toute la Gaule reçut de la source de sa prédication les ruisseaux de la foi.
 
 [Callisti-Felicis]
 À Rome, les saints Martyrs Calixte, Félix et Boniface.
@@ -24,3 +24,7 @@ Dans le Hiémois (en Normandie), en France, saint Évroul, Abbé et Confesseur, 
 
 [Crescentis]
 À Vienne, en Gaule, la commémoraison de saint Crescent, Évêque et Martyr, disciple du bienheureux Apôtre Paul et premier Évêque de Vienne. Son anniversaire est célébré le 5 des calendes de juillet (27 juin).
+
+[Crescentis] (rubrica 1570 aut rubrica 1617 aut rubrica 1888 aut rubrica 1906)
+À Vienne, en Gaule, saint Crescent, disciple du bienheureux Apôtre Paul et premier Évêque de cette ville.
+

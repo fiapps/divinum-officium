@@ -88,13 +88,13 @@ Dans les siècles éternels.
 Ainsi soit-il.
 
 [Ant MatutinumBMV]
-Vous êtes bénie * entre les femmes et le fruit de votre sein est béni.;;8
-Comme une myrrhe * de choix vous avez exhalé un parfum suave, ô sainte Mère de Dieu.;;18
-Devant le trône * de cette Vierge, chantez-nous souvent de doux cantiques qui nous rappellent ses saintes actions.;;23
-Comme celui de tous ceux qui possèdent la vraie joie, * notre refuge est en vous, sainte Mère de Dieu.;;86
-Réjouissez-vous, Vierge Marie : * vous seule avez détruit toutes les hérésies dans le monde entier.;;95
-Rendez-moi digne * de vous louer, ô Vierge sainte ; donnez-moi de la force contre vos ennemis.;;96
-Après l’enfantement, * ô Vierge vous êtes demeurée dans votre intégrité première ; Mère de Dieu, intercédez pour nous.;;97
+Vous êtes bénie * entre les femmes et le fruit de votre sein est béni.
+Comme une myrrhe * de choix vous avez exhalé un parfum suave, ô sainte Mère de Dieu.
+Devant le trône * de cette Vierge, chantez-nous souvent de doux cantiques qui nous rappellent ses saintes actions.
+Comme celui de tous ceux qui possèdent la vraie joie, * notre refuge est en vous, sainte Mère de Dieu.
+Réjouissez-vous, Vierge Marie : * vous seule avez détruit toutes les hérésies dans le monde entier.
+Rendez-moi digne * de vous louer, ô Vierge sainte ; donnez-moi de la force contre vos ennemis.
+Après l’enfantement, * ô Vierge vous êtes demeurée dans votre intégrité première ; Mère de Dieu, intercédez pour nous.
 
 [Lectio1]
 Des Proverbes de Salomon
@@ -169,7 +169,7 @@ V. Et comme les jours de printemps, les fleurs des rosiers et les lis des vallé
 R. Les filles de Sion l’ont vue et l’ont dite bienheureuse, et les reines l’ont louée.
 
 [Lectio6]
-Elle est la Mère de Celui qui a été engendré du Père avant tout commencement et que les Anges et les hommes reconnaissent pour le Seigneur de toutes choses. Voulez-vous savoir combien cette Vierge l’emporte sur les puissances du ciel ? Ces puissances se tiennent devant Dieu en se voilant la face, avec crainte et tremblement : Marie, elle, offre la nature humaine à Celui qu’elle a enfanté. C’est par Elle aussi que nous obtenons le pardon de nos péchés. Salut, donc, ô Mère, ô ciel, ô jeune fille, ô Vierge, ô trône ! De notre Église vous êtes l’honneur, la gloire et l’appui. Priez sans cesse pour nous Jésus, votre Fils et notre Seigneur, afin que, par vous, nous trouvions miséricorde au jour du jugement, et que nous puissions obtenir les biens réservés à ceux qui aiment Dieu, par la grâce et la bonté de notre Seigneur Jésus-Christ, à qui soient comme au Père et à l’Esprit Saint, gloire, honneur et empire, maintenant et toujours dans les siècles des siècles. Ainsi soit-il.
+Elle est la Mère de Celui qui a été engendré du Père avant tout commencement et que les anges et les hommes reconnaissent pour le Seigneur de toutes choses. Voulez-vous savoir combien cette Vierge l’emporte sur les puissances du ciel ? Ces puissances se tiennent devant Dieu en se voilant la face, avec crainte et tremblement : Marie, elle, offre la nature humaine à Celui qu’elle a enfanté. C’est par Elle aussi que nous obtenons le pardon de nos péchés. Salut, donc, ô Mère, ô ciel, ô jeune fille, ô Vierge, ô trône ! De notre Église vous êtes l’honneur, la gloire et l’appui. Priez sans cesse pour nous Jésus, votre Fils et notre Seigneur, afin que, par vous, nous trouvions miséricorde au jour du jugement, et que nous puissions obtenir les biens réservés à ceux qui aiment Dieu, par la grâce et la bonté de notre Seigneur Jésus-Christ, à qui soient comme au Père et à l’Esprit Saint, gloire, honneur et empire, maintenant et toujours dans les siècles des siècles. Ainsi soit-il.
 
 [Responsory6]
 R. Le Seigneur a aimé la fille de Jérusalem, parée de colliers :
@@ -185,7 +185,7 @@ Lecture du saint Évangile selon saint Luc
 En ce temps-là : Jésus parlant aux foules, une femme, élevant la voix d’au milieu de la foule lui dit : Heureux le sein qui vous a porté. Et le reste.
 _
 Homélie de saint Bède le Vénérable, Prêtre
-!Livre 4 chapitre 49, sur Luc 11
+!livre 4 chapitre 49, sur Luc 11
 Cette femme fit bien voir la grandeur de sa dévotion et de sa foi. Tandis que les Scribes et les Pharisiens tentent le Seigneur et blasphèment contre lui, elle reconnaît avec tant de sincérité son incarnation, elle la proclame avec tant d’assurance qu’elle confond tout à la fois la calomnie dont les principaux d’entre les Juifs tâchaient alors de noircir le Fils de Dieu, et la perfidie des hérétiques qui devaient s’élever dans la suite des temps. De même qu’à cette époque les Juifs, blasphémant contre l’ouvrage du Saint-Esprit, niaient que Jésus-Christ fût le vrai Fils de Dieu, consubstantiel au Père ; ainsi les hérétiques devaient-ils plus tard, en niant que Marie, toujours Vierge, eût par l’opération du Saint-Esprit, fourni de sa propre chair au Fils de Dieu la matière de ses membres humains, prétendre qu’il ne faut pas le reconnaître pour le vrai fils de l’homme et de la même substance que sa mère.
 
 [Responsory7]
@@ -272,11 +272,11 @@ De mon cœur jaillit un beau poème, je dis mes œuvres au Roi.
 v. Nous vous saluons, ô Mère sainte, vous qui avez mis au monde le Roi qui règne sur le ciel et la terre, dans les siècles des siècles, alléluia, alléluia.
 
 [Oratio] (ad missam)
-Accordez-nous, Seigneur, une heureuse santé de l’âme et du corps, et par la glorieuse intercession de la bienheureuse Marie toujours vierge, délivrez-nous des tristesses de la vie présente, et conduisez-nous à la joie de l’éternité.
+Accordez-nous, Seigneur, une heureuse santé de l’âme et du corps, et par la glorieuse intercession de la bienheureuse Marie toujours Vierge, délivrez-nous des tristesses de la vie présente, et conduisez-nous à la joie de l’éternité.
 $Per Dominum
 
 [Lectio]
-Lecture du livre de la Sagesse.
+Lecture du Livre de la Sagesse
 !Si 24:14-16
 Dès l’origine, avant tous les siècles, il m’a créée, et jusqu’à la fin des temps je ne cesserai d’exister ; en sa présence j’ai officié dans le saint tabernacle. Ainsi je me suis établie en Sion ; dans la cité sainte j’ai trouvé mon repos ; Jérusalem est le siège de ma puissance. J’ai poussé mes racines chez un peuple prévenu d’honneur, dans la portion du Seigneur, dans son héritage, et j’ai fixé mon séjour dans l’assemblée des saints.
 
@@ -304,7 +304,7 @@ V. Ô Vierge, Mère de Dieu, celui que l’univers entier ne peut contenir, deve
 _
 !Tractus
 Réjouissez-vous, ô Vierge Marie, à vous seule vous avez anéanti toutes les hérésies.
-V. Vous qui avez cru aux paroles de l’Archange Gabriel.
+V. Vous qui avez cru aux paroles de l’archange Gabriel.
 V. Car vous avez enfanté un Dieu et un homme, et après l’enfantement, ô Vierge, vous êtes demeurée inviolée.
 V. Mère de Dieu, intercédez pour nous.
 
@@ -318,7 +318,7 @@ En ce temps-là, Jésus parlait aux foules, quand une femme éleva la voix du mi
 Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous, vous êtes bénie entre toutes les femmes, et le fruit de vos entrailles est béni. (Alléluia.)
 
 [Secreta]
-Que par votre bonté, Seigneur, et par l’intercession de la bienheureuse Marie toujours vierge, l’offrande de ce sacrifice nous procure, pour l’éternité comme pour la vie présente, le bonheur et la paix.
+Que par votre bonté, Seigneur, et par l’intercession de la bienheureuse Marie toujours Vierge, l’offrande de ce sacrifice nous procure, pour l’éternité comme pour la vie présente, le bonheur et la paix.
 $Per Dominum
 
 [Communio]
@@ -327,3 +327,10 @@ Heureuses les entrailles de la Vierge Marie, qui ont porté le Fils du Père ét
 [Postcommunio]
 Ayant reçu ces moyens de salut, nous vous demandons, Seigneur, d’être toujours et partout assurés de la protection de la bienheureuse Vierge Marie, en l’honneur de qui nous avons offert ce sacrifice à votre Majesté.
 $Per Dominum
+
+[Ant 43] (rubrica Ordo Praedicatorum)
+De cœur et d’âme, chantons la gloire du Christ en cette sainte solennité de Marie, la très éminente Mère de Dieu.
+
+[Ant 44] (rubrica Ordo Praedicatorum)
+@:Ant 43
+

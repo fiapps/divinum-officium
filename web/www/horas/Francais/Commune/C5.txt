@@ -29,20 +29,20 @@ R. Et il ne fera pas de faux pas.
 [Lectio1]
 Du Livre de l’Ecclésiastique
 !Si 31:8-11
-8 Heureux le riche qui fut trouvé sans reproche et n’a pas couru après l’or.
-9 Qui est-il ? Nous le dirons bienheureux : parmi son peuple, il a fait des merveilles !
+8 Bienheureux l’homme qui a été trouvé sans faute, qui n’a pas couru après l’or et n’a pas mis son espoir dans l’argent et les trésors.
+9 Qui est-il ? Nous le louerons, car il a fait des merveilles dans sa vie.
 10 Qui donc fut jugé parfait dans l’épreuve ? À lui, la gloire pour toujours ! Qui donc pouvait pécher et n’a point péché, faire le mal, et ne l’a pas fait ?
 11 Ses biens s’affermiront dans le Seigneur, et l’assemblée dira ses largesses.
 
 [Lectio2]
-!Si 32:18-20 ; 32:24; 33:1-3
+!Si 32:18-20; 32:28; 33:1-3
 18 Celui qui craint le Seigneur recevra Son enseignement, et ceux qui veilleront auprès de Lui trouveront la bénédiction.
 19 Celui qui cherche la loi en sera rempli ; celui qui agit avec ruse y trouvera une pierre d’achoppement.
 20 Ceux qui craignent le Seigneur trouveront un jugement équitable, et feront briller les œuvres de justice comme une lumière.
-24 Qui se fie à la Loi est attentif aux commandements, qui met sa confiance dans le Seigneur ne connaîtra pas le déclin.
-1 À celui qui craint le Seigneur il n’arrive aucun mal : de chaque épreuve il est délivré.
-2 Un homme sage n’aura pas d’aversion pour la Loi, mais qui triche avec elle est comme une barque dans la tempête.
-3 Celui qui est intelligent se fie à la Loi, la Loi est pour lui aussi digne de foi qu’un oracle divin.
+28 Celui qui croit en Dieu est attentif à Ses commandements, et celui qui se confie en Lui ne sera pas amoindri.
+1 Aucun mal n’arrivera à celui qui craint le Seigneur. Mais dans l’épreuve, Dieu le préservera et le délivrera des maux. Le sage ne hait point les commandements ni les prescriptions de justice,
+2 et il ne sera pas ballotté comme un navire dans la tempête.
+3 L’homme sensé croit à la loi de Dieu, et la loi lui est fidèle.
 
 [Responsory2]
 R. Le juste sera fécond comme le lis :
@@ -52,12 +52,12 @@ R. Et il fleurira éternellement devant le Seigneur
 
 [Lectio3]
 !Si 34:14-20
-14 Ceux qui craignent le Seigneur auront la vie,
-15 car ils ont mis leur espérance en celui qui les sauve.
+14 Dieu prend soin de l’âme de ceux qui le craignent, et son regard les bénira.
+15 Car leur espérance est en celui qui les sauve, et les yeux de Dieu sont sur ceux qui l’aiment.
 16 Qui craint le Seigneur n’a rien à redouter, il ne s’effraie de rien, car c’est lui son espérance.
 17 Qu’elle est heureuse, l’âme qui craint le Seigneur !
 18 Sur qui prend-elle appui ? Qui est son soutien ?
-19 Ceux qui aiment le Seigneur, le Seigneur les regarde : il est bouclier puissant, appui solide, abri contre le vent brûlant et le soleil de midi, protection contre l’obstacle, secours qui préserve de la chute ;
+19 Les yeux du Seigneur sont sur ceux qui le craignent : il est bouclier puissant, appui solide, abri contre le vent brûlant et le soleil de midi, protection contre l’obstacle, secours qui préserve de la chute ;
 20 il relève l’âme, illumine le regard, donne guérison, vie et bénédiction.
 
 [Responsory3]
@@ -89,7 +89,7 @@ V. Le Seigneur l’a revêtu de la cuirasse de la foi, et il l’a paré
 R. Et aux portes du paradis, il l’a couronné.
 
 [Lectio6]
-C’est pourquoi je félicite grandement de son bonheur ce Saint, qui n’a été enlevé et n’a quitté cette cité qui est nôtre, que pour être inscrit à cette autre cité qui est celle de Dieu. Parti de l’Église d’ici-bas, il est parvenu à l’Église des premiers-nés, inscrits dans les cieux ; abandonnant les fêtes d’ici-bas, il est passé à la liturgie des Anges. Qu’il y ait en effet là-haut cité, Église et liturgie, écoutez saint Paul qui l’affirme : « Vous êtes arrivés à la cité du Dieu vivant, à la Jérusalem céleste et à l’Église des premiers-nés, inscrits dans les deux, et à la foule des myriades angéliques. »
+C’est pourquoi je félicite grandement de son bonheur ce Saint, qui n’a été enlevé et n’a quitté cette cité qui est nôtre, que pour être inscrit à cette autre cité qui est celle de Dieu. Parti de l’Église d’ici-bas, il est parvenu à l’Église des premiers-nés, inscrits dans les cieux ; abandonnant les fêtes d’ici-bas, il est passé à la liturgie des anges. Qu’il y ait en effet là-haut cité, Église et liturgie, écoutez saint Paul qui l’affirme : « Vous êtes arrivés à la cité du Dieu vivant, à la Jérusalem céleste et à l’Église des premiers-nés, inscrits dans les deux, et à la foule des myriades angéliques. »
 
 [Responsory6]
 R. Cet homme a accompli tout ce que Dieu lui a commandé, et Dieu lui a dît : Entre dans mon repos :
@@ -169,7 +169,9 @@ Dans tout le cours des siècles.
 Ainsi soit-il.
 
 [Ant 2]
-Très bien, bon serviteur, fidèle en peu de choses, parce que tu as été fidèle en peu de choses, je t’établirai sur beaucoup, entre dans la joie de ton Seigneur.
+Très bien, bon serviteur * et fidèle, parce que tu as été fidèle en peu de choses, je t’établirai sur beaucoup, entre dans la joie de ton Seigneur.
+(sed rubrica Barroux)
+Bon serviteur * et fidèle, parce que tu as été fidèle en peu de choses, je t’établirai sur beaucoup, entre dans la joie de ton Seigneur.
 
 [Lectio Prima]
 !Sg 10:10
@@ -236,14 +238,14 @@ Lecture du saint Évangile selon saint Luc
 En ce temps-là : Jésus dit à ses disciples : Ne craignez point petit troupeau ; car il a plu à votre Père de vous donner le royaume. Et le reste.
 _
 Homélie de saint Bède le Vénérable, Prêtre
-!Livre 4, Chapitre 4, sur S. Luc, 12
+!livre 4, Chapitre 4, sur S. Luc, 12
 Notre Seigneur appelle petit le troupeau des élus, soit à cause du très grand nombre des réprouvés, soit plutôt par affection pour l’humilité, car il veut que son Église, quelque développement qu’elle prenne par le nombre de ses membres, croisse néanmoins en humilité jusqu’à la fin du monde, et parvienne dans l’humilité au royaume promis. C’est pourquoi, encourageant et consolant les labeurs de cette Église à laquelle il commande de chercher uniquement le royaume de Dieu, il promet à cette même Église le royaume que lui donnera le Père dans son infinie bonté.
 
 [Lectio8 in 2 loco]
 Vendez ce que vous avez, et donnez l’aumône. » Ne craignez point, dit notre Seigneur, qu’en combattant pour le royaume de Dieu vous veniez à manquer des choses nécessaires à la vie, vendez même, pour le donner en aumône, ce que vous possédez. On accomplit dignement ce conseil quand, après avoir méprisé une fois pour toutes, ses biens pour le Seigneur, on s’adonne ensuite au travail des mains afin de pouvoir se nourrir soi-même et faire l’aumône. C’est de quoi l’Apôtre se glorifie, en disant : « Je n’ai convoité ni l’or, ni l’argent, ni le vêtement de personne, comme vous le savez vous-mêmes ; parce que, à l’égard des choses dont moi et ceux qui sont avec moi avions besoin, ces mains y ont pourvu. Je vous ai montré en tout, que c’est en travaillant ainsi qu’il faut soutenir les faibles. »
 
 [Lectio9 in 2 loco]
-Faites-vous des bourses que le temps n’use point », c’est-à-dire en répandant des aumônes, car leur récompense demeurera éternellement. Il ne faut pas interpréter ce précepte en ce sens qu’il soit défendu aux saints de conserver quelque argent pour subvenir à leurs propres besoins ou à ceux des pauvres, puisque l’Évangile nous apprend que notre Seigneur lui-même, bien qu’ayant les Anges à son service, n’a pas dédaigné, pour instruire son Église naissante, d’avoir une bourse, qu’il conservait les offrandes des fidèles, et qu’il en usait pour subvenir aux nécessités des siens ou d’autres indigents. Mais ce n’est pas à cause de ces biens qu’il faut s’attacher au service de Dieu, ce n’est pas la crainte de la pauvreté qui doit faire jamais abandonner la justice.
+Faites-vous des bourses que le temps n’use point », c’est-à-dire en répandant des aumônes, car leur récompense demeurera éternellement. Il ne faut pas interpréter ce précepte en ce sens qu’il soit défendu aux saints de conserver quelque argent pour subvenir à leurs propres besoins ou à ceux des pauvres, puisque l’Évangile nous apprend que notre Seigneur lui-même, bien qu’ayant les anges à son service, n’a pas dédaigné, pour instruire son Église naissante, d’avoir une bourse, qu’il conservait les offrandes des fidèles, et qu’il en usait pour subvenir aux nécessités des siens ou d’autres indigents. Mais ce n’est pas à cause de ces biens qu’il faut s’attacher au service de Dieu, ce n’est pas la crainte de la pauvreté qui doit faire jamais abandonner la justice.
 &teDeum
 
 [Lectio7 in 3 loco]
@@ -252,7 +254,7 @@ Lecture du saint Évangile selon saint Luc
 En ce temps-là : Jésus dit cette parabole à ses disciples : Un homme de grande naissance s’en alla en un pays lointain, pour prendre possession d’un royaume et revenir ensuite. Et le reste.
 _
 Homélie de saint Ambroise, Évêque
-!Livre 8 sur S. Luc
+!livre 8 sur S. Luc
 Il était bon et dans l’ordre que, devant appeler les Gentils et décréter la perte des Juifs qui n’avaient point voulu que le Christ régnât sur eux, le Sauveur employât d’abord cette comparaison pour éviter que l’on ne vînt à dire : Il n’avait rien donné au peuple des Juifs qui pût le rendre meilleur : comment exiger quelque chose de qui n’a rien reçu ? Ce n’est vraiment pas d’une monnaie de médiocre valeur qu’il s’agit car cette femme dont l’Évangile parle plus haut, ne trouvant pas une drachme, allume sa lampe, la cherche en promenant sa lumière, et est félicitée quand elle est retrouvée.
 
 [Lectio8 in 3 loco]
@@ -275,7 +277,7 @@ v. La bouche du juste méditera la sagesse et sa langue annoncera l’équité ;
 $Per Dominum
 
 [Lectio]
-Lecture du livre de l’Ecclésiastique.
+Lecture du Livre de la Sagesse
 !Si 31:8-11.
 Heureux l’homme qui a été trouvé sans tache, qui n’a pas couru après l’or, ni espéré dans l’argent et les trésors. Qui est-il, que nous le louions ? Car il a fait des choses admirables dans sa vie. Il a été soumis à cette épreuve et il a eu la perfection : il y aura pour lui une gloire éternelle. Il pouvait violer la loi et ne l’a pas violée, faire le mal et ne l’a pas fait. C’est pourquoi ses biens sont affermis dans le Seigneur, et toute l’assemblée des saints publiera ses bienfaits.
 

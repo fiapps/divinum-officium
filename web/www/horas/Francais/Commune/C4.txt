@@ -5,7 +5,7 @@ Commun d’un Confesseur Pontife
 Statuit
 
 [Ant Vespera]
-Voici le grand-prêtre * qui, pendant sa vie, a plu à Dieu et a été trouvé juste.
+Voici le grand prêtre * qui, pendant sa vie, a plu à Dieu et a été trouvé juste.
 Il ne s’en est pas trouvé * de semblable à lui pour conserver la loi du Très-Haut.
 C’est pourquoi, par serment, * le Seigneur l’a fait grandir pour Son peuple.
 Prêtres de Dieu, * bénissez le Seigneur ! Serviteurs du Seigneur, dites un hymne à Dieu, alléluia !
@@ -80,15 +80,15 @@ $Per Dominum.
 Le Seigneur, Roi des Confesseurs, * Venez, adorons-Le.
 
 [Ant Matutinum]
-Heureux l’homme * qui médite la loi du Seigneur : sa volonté reste constante, jour et nuit, et toutes ses œuvres toujours réussiront.;;1
-Heureux ce Saint * qui a eu confiance dans le Seigneur, a prêché le commandement du Seigneur et a été établi sur sa montagne sainte.;;2
-Vous êtes ma gloire, * et vous êtes mon soutien, Seigneur ; vous avez relevé ma tête et, du haut de votre montagne sainte, vous m’avez exaucé.;;3
-Le Seigneur * a exaucé son Saint qui l’invoquait ; le Seigneur l’a exaucé et l’a établi dans la paix.;;4
-Qu’ils se réjouissent, * tous ceux qui espèrent en vous. Seigneur ; car vous avez béni le juste et du bouclier de votre faveur vous l’avez couronné.;;5
-Seigneur, notre Maître, * qu’admirable est votre nom par toute la terre : car de gloire et d’honneur, vous avez couronné votre Saint et vous l’avez établi sur les œuvres de vos mains.;;8
-Seigneur, * ce Saint habitera dans votre tabernacle, il a pratiqué la justice et il reposera sur votre montagne sainte.;;14
-La vie qu’il vous a demandée, * vous la lui avez donnée, Seigneur, vous l’avez couvert de gloire et de splendeur, vous avez mis sur sa tête, une couronne en pierre précieuse.;;20
-Celui-ci recevra * la bénédiction du Seigneur et la miséricorde du Dieu son sauveur ; car voilà bien la génération de ceux qui cherchent le Seigneur.;;23
+Heureux l’homme * qui médite la loi du Seigneur : sa volonté reste constante, jour et nuit, et toutes ses œuvres toujours réussiront.
+Heureux ce Saint * qui a eu confiance dans le Seigneur, a prêché le commandement du Seigneur et a été établi sur sa montagne sainte.
+Vous êtes ma gloire, * et vous êtes mon soutien, Seigneur ; vous avez relevé ma tête et, du haut de votre montagne sainte, vous m’avez exaucé.
+Le Seigneur * a exaucé son Saint qui l’invoquait ; le Seigneur l’a exaucé et l’a établi dans la paix.
+Qu’ils se réjouissent, * tous ceux qui espèrent en vous. Seigneur ; car vous avez béni le juste et du bouclier de votre faveur vous l’avez couronné.
+Seigneur, notre Maître, * qu’admirable est votre nom par toute la terre : car de gloire et d’honneur, vous avez couronné votre Saint et vous l’avez établi sur les œuvres de vos mains.
+Seigneur, * ce Saint habitera dans votre tabernacle, il a pratiqué la justice et il reposera sur votre montagne sainte.
+La vie qu’il vous a demandée, * vous la lui avez donnée, Seigneur, vous l’avez couvert de gloire et de splendeur, vous avez mis sur sa tête, une couronne en pierre précieuse.
+Celui-ci recevra * la bénédiction du Seigneur et la miséricorde du Dieu son sauveur ; car voilà bien la génération de ceux qui cherchent le Seigneur.
 
 [Nocturn 2 Versum]
 V. Le Seigneur l’a choisi pour son prêtre.
@@ -101,13 +101,13 @@ R. Selon l’ordre de Melchisédech.
 [Lectio1]
 De la première Épître du bienheureux Apôtre Paul à Timothée
 !1 Tm 3:1-7
-1 Voici une parole digne de foi : si quelqu’un aspire à la responsabilité d’une communauté, c’est une belle tâche qu’il désire.
-2 Le responsable doit être irréprochable, époux d’une seule femme, un homme sobre, raisonnable, équilibré, accueillant, capable d’enseigner,
-3 ni buveur ni brutal mais bienveillant, ni querelleur ni cupide.
-4 Il faut qu’il dirige bien les gens de sa propre maison, qu’il obtienne de ses enfants l’obéissance et se fasse respecter.
-5 Car si quelqu’un ne sait pas diriger sa propre maison, comment pourrait-il prendre en charge une Église de Dieu ?
+1 Cette parole est digne de foi : si quelqu’un aspire à l’épiscopat, il désire une œuvre bonne.
+2 Il faut donc que l’évêque soit irréprochable, mari d’une seule femme, sobre, prudent, de bonne tenue, chaste, hospitalier, capable d’enseigner,
+3 ni adonné au vin, ni violent, mais modéré, ni querelleur, ni cupide, mais
+4 gouvernant bien sa propre maison et ayant des enfants soumis en toute chasteté.
+5 Car si quelqu’un ne sait pas gouverner sa propre maison, comment aurait-il soin de l’Église de Dieu ?
 6 Il ne doit pas être un nouveau converti. Sinon, aveuglé par l’orgueil, il pourrait tomber sous la même condamnation que le diable.
-7 Il faut aussi que les gens du dehors portent sur lui un bon témoignage, pour qu’il échappe au mépris des hommes et au piège du diable.
+7 Il faut aussi qu’il ait un bon témoignage de ceux du dehors, afin de ne pas tomber dans l’opprobre et dans le piège du diable.
 
 [Responsory1]
 R. Très bien, bon et fidèle serviteur, parce que tu as été fidèle pour peu de choses, je t’établirai sur beaucoup :
@@ -118,10 +118,10 @@ R. Entre dans la joie de ton Seigneur.
 [Lectio2]
 De l’Épître à Tite
 !Tt 1:7-11
-7 Il faut en effet que le responsable de communauté soit sans reproche, puisqu’il est l’intendant de Dieu. Il ne doit être ni arrogant, ni coléreux, ni buveur, ni brutal, ni avide de profits malhonnêtes,
-8 mais il doit être accueillant, ami du bien, raisonnable, juste, saint, maître de lui.
+7 Il faut en effet que l’évêque soit sans reproche, puisqu’il est l’intendant de Dieu. Il ne doit être ni arrogant, ni coléreux, ni buveur, ni brutal, ni avide de profits malhonnêtes,
+8 mais il doit être accueillant, bon, sobre, juste, saint, maître de lui.
 9 Il doit être attaché à la parole digne de foi, celle qui est conforme à la doctrine, pour être capable d’exhorter en donnant un enseignement solide, et aussi de réfuter les opposants.
-10 Car il y a beaucoup de réfractaires, des gens au discours inconsistant, des marchands d’illusion, surtout parmi ceux qui viennent du judaïsme.
+10 Car il y a beaucoup de réfractaires, de vains discoureurs et de séducteurs, surtout parmi les circoncis.
 11 Il faut fermer la bouche à ces gens qui, pour faire des profits malhonnêtes, bouleversent des maisons entières, en enseignant ce qu’il ne faut pas.
 
 [Responsory2]
@@ -134,11 +134,11 @@ R. C’est pourquoi par serment le Seigneur l’a fait grandir pour son peuple.
 !Tt 2:1-8
 1 Quant à toi, dis ce qui est conforme à l’enseignement de la saine doctrine.
 2 Que les hommes âgés soient sobres, dignes de respect, pondérés, et solides dans la foi, la charité et la persévérance.
-3 De même, que les femmes âgées mènent une vie sainte, ne soient pas médisantes ni esclaves de la boisson, et qu’elles soient de bon conseil,
-4 pour apprendre aux jeunes femmes à aimer leur mari et leurs enfants,
-5 à être raisonnables et pures, bonnes maîtresses de maison, aimables, soumises à leur mari, afin que la parole de Dieu ne soit pas exposée au blasphème.
-6 Les jeunes aussi, exhorte-les à être raisonnables
-7 en toutes choses. Toi-même, sois un modèle par ta façon de bien agir, par un enseignement sans défaut et digne de respect,
+3 De même, que les femmes âgées mènent une vie sainte, ne soient pas calomniatrices ni adonnées à trop de vin, et enseignent le bien,
+4 pour enseigner la prudence aux jeunes femmes, afin qu’elles aiment leur mari et leurs enfants,
+5 qu’elles soient prudentes, chastes, sobres, attentives aux soins du ménage, aimables, soumises à leur mari, afin que la parole de Dieu ne soit pas exposée au blasphème.
+6 De même, exhorte les jeunes gens à être sobres.
+7 En toutes choses, montre-toi toi-même un modèle de bonnes œuvres, par ton enseignement, ton intégrité et ta gravité,
 8 par la solidité inattaquable de ta parole, pour la plus grande confusion de l’adversaire, qui ne trouvera aucune critique à faire sur nous.
 
 [Responsory3]
@@ -170,7 +170,7 @@ V. J’ai trouvé David mon serviteur et je l’ai oint de mon huile sainte.
 R. Car ma main le secourra.
 
 [Lectio6]
-C’est avec raison qu’en ce jour rendu pour nous très joyeux, par le passage au ciel, de notre Bienheureux Père N., nous avons chanté ce verset du psaume : « La mémoire du juste sera éternelle. » Il est digne en effet de demeurer dans la mémoire des hommes, celui qui est passé aux joies des Anges. Une parole divine nous apprend à ne louer personne pendant sa vie, ce qui revient à dire : « Louez l’homme après sa mort, exaltez-le quand il n’est plus. » Il est plus utile de combler d’éloges la mémoire des hommes que de leur décerner la gloire pendant leur existence, cela pour une double raison : afin d’exalter surtout les mérites de la sainteté, quand la flatterie ne peut plus être le mobile de celui qui loue, et ne peut plus enorgueillir celui qui en est l’objet.
+C’est avec raison qu’en ce jour rendu pour nous très joyeux, par le passage au ciel, de notre Bienheureux Père N., nous avons chanté ce verset du psaume : « La mémoire du juste sera éternelle. » Il est digne en effet de demeurer dans la mémoire des hommes, celui qui est passé aux joies des anges. Une parole divine nous apprend à ne louer personne pendant sa vie, ce qui revient à dire : « Louez l’homme après sa mort, exaltez-le quand il n’est plus. » Il est plus utile de combler d’éloges la mémoire des hommes que de leur décerner la gloire pendant leur existence, cela pour une double raison : afin d’exalter surtout les mérites de la sainteté, quand la flatterie ne peut plus être le mobile de celui qui loue, et ne peut plus enorgueillir celui qui en est l’objet.
 
 [Responsory6]
 R. Voici celui qui devant Dieu accomplit de grandes vertus et toute la terre fut remplie de son enseignement :
@@ -211,7 +211,7 @@ Mais celui qui avait reçu cinq talents, en gagna cinq autres : il est en effet 
 
 [Capitulum Laudes]
 !Si 44:16-17
-v. Voici un grand-prêtre qui, aux jours de sa vie, a plu à Dieu et a été trouvé juste, et qui, au temps de sa colère, est devenu réconciliation.
+v. Voici un grand prêtre qui, aux jours de sa vie, a plu à Dieu et a été trouvé juste, et qui, au temps de sa colère, est devenu réconciliation.
 $Deo gratias
 
 [Hymnus Laudes]
@@ -285,10 +285,10 @@ R. Tu es prêtre * Pour l’éternité.
 Le Seigneur l’a aimé, * et l’a paré. Il l’a revêtu de la robe de gloire et l’a couronné aux portes du paradis.
 
 [Ant 3 summi Pontificis]
-Tandis qu’il était Souverain Pontife, * il n’a craint rien de terrestre, mais il s’en est allé glorieux au royaume céleste.
+Tandis qu’il était souverain pontife, * il n’a craint rien de terrestre, mais il s’en est allé glorieux au royaume céleste.
 
 [Lectio1 in 2 loco]
-Lecture du Livre de l’Ecclésiastique
+Du Livre de l’Ecclésiastique
 !Si 44:1-5
 1 Faisons l’éloge de ces hommes glorieux qui sont nos ancêtres.
 2 Le Seigneur a créé la gloire à profusion ; il manifeste sa grandeur depuis toujours.
@@ -341,7 +341,7 @@ Lecture du saint Évangile selon saint Matthieu
 !Mt 19:27-29
 En ce temps-là : Pierre dit à Jésus : Et nous, voici que nous avons tout quitté pour vous suivre : qu’y aura-t-il donc pour nous ? Et le reste.
 _
-Homélie du vénérable Prêtre Bède
+Homélie du vénérable prêtre Bède
 Il y a deux catégories d’élus dans le jugement à venir, l’un qui jugera avec le Seigneur, dont il est fait mention ici des brebis qui ont tout abandonné et l’ont suivi. L’autre est celui qui sera jugé par le Seigneur, qui n’a certes pas tout abandonné également, mais qui donnait quotidiennement des aumônes aux pauvres du Christ parmi ceux qu’il possédait. C’est pourquoi ils entendront au jugement : « Venez, vous qui êtes bénis de mon Père, recevez en héritage le Royaume préparé pour vous depuis la fondation du monde. Car j’ai eu faim, et vous m’avez donné à manger ; j’ai eu soif, et vous m’avez donné à boire. »
 
 [Lectio8 in 4 loco]
@@ -356,7 +356,7 @@ Faites, nous vous en prions, Dieu tout-puissant, que la vénérable solennité d
 $Per Dominum
 
 [Lectio]
-Lecture du livre de l’Ecclésiastique.
+Lecture du Livre de la Sagesse
 !Si 44:16-27; 45, 3-20.
 Voici le grand pontife qui, pendant sa vie, a plu à Dieu et a été trouvé juste, et au temps de la colère il est devenu la réconciliation. Il ne s’en est pas trouvé de semblable dans l’observance de la loi du Très-Haut. C’est pourquoi le Seigneur a juré de le faire croître dans son peuple. Il a béni en lui toutes les nations, et a confirmé en lui son alliance. Il l’a reconnu par ses bénédictions, il lui a continué sa miséricorde ; et lui-même a trouvé grâce aux yeux du Seigneur. Il l’a glorifié devant les rois et lui a donné une couronne de gloire. Il a établi avec lui une alliance éternelle et lui a donné le sacerdoce suprême. Il l’a rendu heureux dans la gloire pour exercer le sacerdoce, louer son nom et lui offrir un digne encens en agréable odeur.
 

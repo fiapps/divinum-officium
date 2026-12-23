@@ -73,15 +73,15 @@ Minden időben.
 Ámen.
 
 [Ant Matutinum]
-O how lovely and glorious * is the generation of the chaste.;;8
-Sing for us again and again before this maiden's bed * the tender idylls of the play.;;18
-Return, return, O Shulammith * Return, return, that we may look upon thee.;;23
-A te ékességeddel és * szépségeddel, indúlj meg, járj szerencsésen és országolj;;44
-Nem inog meg, Isten lakik benne, Isten már hajnalban is védelmezi;;45
-Many waters cannot * quench love.;;47
-Barna a bőröm, * de azért szép vagyok Jeruzsálem lányai, ezért szeret a király, és vezet be lakosztályába;;95
-Draw me after thee * we will run after the savour of thy good ointments; thy name is as oil poured forth.;;96
-Come, Bride of Christ, * and take the everlasting crown which the Lord hath prepared for thee.;;97
+O how lovely and glorious * is the generation of the chaste.
+Sing for us again and again before this maiden's bed * the tender idylls of the play.
+Return, return, O Shulammith * Return, return, that we may look upon thee.
+A te ékességeddel és * szépségeddel, indúlj meg, járj szerencsésen és országolj
+Nem inog meg, Isten lakik benne, Isten már hajnalban is védelmezi
+Many waters cannot * quench love.
+Barna a bőröm, * de azért szép vagyok Jeruzsálem lányai, ezért szeret a király, és vezet be lakosztályába
+Draw me after thee * we will run after the savour of thy good ointments; thy name is as oil poured forth.
+Come, Bride of Christ, * and take the everlasting crown which the Lord hath prepared for thee.
 
 [Nocturn 2 Versum]
 V. Isten jelenlétével védelmezi.
@@ -248,9 +248,9 @@ V. Szereted az igazságot és gyűlölöd a gonoszságot, azért kent föl tége
 V. Kelj útra ékességedben és szépségedben, haladj szerencsével és diadalmaskodjál.
 
 [Evangelium]
-Evangélium + szent Máté Apostol kőnyvéből
-!Mt 25, 1-13
-v. A mennyek országa hasonlít a tíz szűzhöz, akik fogták lámpásukat, és a vőlegény elé mentek.  Öt balga volt közülük, öt pedig okos.  A balgák lámpásukat ugyan elvitték, de olajat nem vittek bele.  Az okosak lámpásukkal együtt olajat is vittek korsójukban.  A vőlegény késett, így valamennyien elálmosodtak és elaludtak.  Éjfélkor kiáltás hallatszott: Itt a vőlegény, menjetek ki elébe! -  Erre a szüzek mind fölkeltek, és rendbe hozták lámpásukat.  A balgák kérték az okosakat: Adjatok egy kis olajat! Lámpásunk kialvóban van. -  Nem adunk - felelték az okosak -, mert akkor nem lesz elég se nekünk, se nektek. Menjetek inkább az árusokhoz és vegyetek magatoknak.  Míg odavoltak vásárolni, megérkezett a vőlegény, és akik készen voltak, bevonultak vele a menyegzőre. Ezzel az ajtó bezárult.  Később megérkezett a többi szűz is. Beszóltak: Uram, Uram, nyiss ki nekünk!  De ő így válaszolt: Bizony mondom nektek, nem ismerlek benneteket.  Legyetek hát éberek, mert nem tudjátok sem a napot, sem az órát.
+Evangélium ++ szent Máté Apostol kőnyvéből
+!Mt 25:1-13
+v. A mennyek országa hasonlít a tíz szűzhöz, akik fogták lámpásukat, és a vőlegény elé mentek. Öt balga volt közülük, öt pedig okos. A balgák lámpásukat ugyan elvitték, de olajat nem vittek bele. Az okosak lámpásukkal együtt olajat is vittek korsójukban. A vőlegény késett, így valamennyien elálmosodtak és elaludtak. Éjfélkor kiáltás hallatszott: Itt a vőlegény, menjetek ki elébe! - Erre a szüzek mind fölkeltek, és rendbe hozták lámpásukat. A balgák kérték az okosakat: Adjatok egy kis olajat! Lámpásunk kialvóban van. - Nem adunk - felelték az okosak -, mert akkor nem lesz elég se nekünk, se nektek. Menjetek inkább az árusokhoz és vegyetek magatoknak. Míg odavoltak vásárolni, megérkezett a vőlegény, és akik készen voltak, bevonultak vele a menyegzőre. Ezzel az ajtó bezárult. Később megérkezett a többi szűz is. Beszóltak: Uram, Uram, nyiss ki nekünk! De ő így válaszolt: Bizony mondom nektek, nem ismerlek benneteket. Legyetek hát éberek, mert nem tudjátok sem a napot, sem az órát.
 
 [Offertorium]
 !Zsolt 44, 15-16

@@ -15,7 +15,7 @@ Sainte Marie, priez pour nous.
 Sainte Mère de Dieu, priez pour nous.
 Sainte Vierge des Vierges, priez pour nous.
 Saint Michel, priez pour nous.
-Tous les saints Anges et Archanges, priez pour nous.
+Tous les saints anges et archanges, priez pour nous.
 Tous les saints ordres des Esprits bienheureux, priez pour nous.
 _
 Saint Jean-Baptiste, priez pour nous.
@@ -105,7 +105,7 @@ Daignez nous pardonner, nous vous en supplions, écoutez-nous.
 Daignez nous faire grâce, nous vous en supplions, écoutez-nous.
 Daignez nous conduire à une véritable pénitence, nous vous en supplions, écoutez-nous.
 Daignez gouverner et conserver votre Église sainte, nous vous en supplions, écoutez-nous.
-Daignez maintenir dans votre sainte religion le Souverain Pontife et tous les ordres de la hiérarchie ecclésiastique, nous vous en supplions, écoutez-nous.
+Daignez maintenir dans votre sainte religion le souverain pontife et tous les ordres de la hiérarchie ecclésiastique, nous vous en supplions, écoutez-nous.
 Daignez abaisser les ennemis de la sainte Église, nous vous en supplions, écoutez-nous.
 Daignez établir une paix et une concorde véritables entre les rois et les princes chrétiens, nous vous en supplions, écoutez-nous.
 Daignez accorder à tout le peuple chrétien la paix et l’unité, nous vous en supplions, écoutez-nous.
@@ -190,13 +190,13 @@ R. Car nous avons espéré en Vous.
 V. Revêtez Vos prêtres de justice.
 R. Et comblez vos fidèles de joie.
 (deinde dicitur)
-V. Prions pour notre très Saint Père le Pape~
+V. Prions pour notre très Saint Père le pape~
 r. N.
 R. Que le Seigneur le garde, qu’Il lui prête vie, et le rende heureux sur la terre, et ne le livre point à la haine de ses ennemis.
-V. Prions aussi pour notre Évêque ~
+V. Prions aussi pour notre évêque ~
 r. N.
 R. Donnez-lui la fermeté et faites-le paître son troupeau dans Votre force, Seigneur, dans la majesté de Votre nom.
-/:À Rome le verset précédent est omis ; partout ailleurs, le nom de l’Ordinaire du lieu est inséré à la lettre N. Si le Saint-Siège ou le Siège de l’Évêque du lieu est vacant, les V. et R. appropriés, l’un, l’autre ou les deux selon les circonstances, sont omis.:/
+/:À Rome le verset précédent est omis ; partout ailleurs, le nom de l’Ordinaire du lieu est inséré à la lettre N. Si le Saint-Siège ou le Siège de l’évêque du lieu est vacant, les V. et R. appropriés, l’un, l’autre ou les deux selon les circonstances, sont omis.:/
 (sed rubrica tridentina omittitur)
 V. Seigneur sauvez le roi.
 R. Et exaucez nous au jour où nous Vous invoquons.
@@ -270,7 +270,7 @@ R. Et effacez tous mes péchés.
 V. Mon Dieu, créez en moi un cœur pur.
 R. Et renouvelez l’esprit de justice au fond de mon âme.
 V. Ne me rejetez pas de Votre présence.
-R. Et ne retirez pas de moi Votre Saint Esprit.
+R. Et ne retirez pas de moi Votre Saint-Esprit.
 V. Rendez-moi la joie de Votre assistance salutaire.
 R. Et fortifiez-moi par un esprit qui me fasse faire le bien d’une volonté pleine et parfaite.
 

@@ -3,7 +3,7 @@ Fête de Tous les Saints
 
 [Ant Vespera]
 Je vis une grande troupe * que personne ne pouvait compter, de toutes les nations, qui était debout devant le trône.
-Et tous les Anges * se tenaient debout autour du trône, et ils tombèrent sur leurs faces devant le trône, et ils adorèrent Dieu.
+Et tous les anges * se tenaient debout autour du trône, et ils tombèrent sur leurs faces devant le trône, et ils adorèrent Dieu.
 Vous nous avez rachetés, * Seigneur Dieu, par votre sang, de toute tribu, de toute langue, de tout peuple et de toute nation, et vous avez fait de nous un royaume pour notre Dieu.
 Bénissez le Seigneur, * vous tous ses élus ; célébrez des jours de réjouissance, et rendez-lui gloire.
 Qu’une hymne * soit chantée par tous ses Saints, par les fils d’Israël, par le peuple qui l’approche : cette gloire est pour tous ses Saints.
@@ -46,36 +46,41 @@ Dans les siècles éternels.
 Ainsi soit-il.
 
 [HymnusM Vespera]
-{:H-PlacareChriste:}v. Christ, rédempteur de tous les hommes, 
-Protégez vos serviteurs,
+{:H-PlacareChriste:}v. Ô Christ, Rédempteur de tous les hommes,
+Protégez Vos serviteurs,
 Apaisé par les saintes prières
-De la bienheureuse Vierge Marie.
+De la bienheureuse Marie toujours Vierge.
 _
-Et vous, troupes bienheureuses
-Des esprits célestes,
-Repoussez les maux passés,
+Et vous, phalanges bienheureuses
+Des Esprits célestes,
+Éloignez de nous les maux passés,
 Présents et à venir.
 _
-Prophètes du juge éternel
+Prophètes du Juge éternel
 Et Apôtres du Seigneur,
-Nous vous supplions humblement, 
-Sauvez-nous par vos prières.
+Nous vous en supplions humblement,
+Obtenez-nous le salut par vos prières.
 _
-Illustres martyrs de Dieu, 
-Glorieux confesseurs,
-Par votre intercession 
+Illustres Martyrs de Dieu,
+Glorieux Confesseurs,
+Par vos prières,
 Conduisez-nous au ciel.
 _
-Chœurs des vierges saintes 
-Et de tous les moines,
-De concert avec tous les saints, 
-Unissez-nous au Christ.
+Chœur des saintes Vierges
+Et de tous les Moines,
+De concert avec tous les Saints,
+Faites de nous les compagnons du Christ.
 _
-* Gloire à la Trinité ! 
-Unissez vos voix aux nôtres,
-Pour que nous lui rendions avec allégresse 
-Le juste tribut de nos louanges.
-Ainsi-soit-il.
+Éloignez le peuple infidèle
+Des terres des croyants,
+Afin que nous rendions avec allégresse
+Au Christ les louanges qui Lui sont dues.
+_
+* Gloire au Père inengendré,
+Et à Son Fils unique,
+Ainsi qu’au Saint-Esprit,
+Dans les siècles éternels.
+Ainsi soit-il.
 
 [Ant 1_]
 Anges, * Archanges, Trônes et Dominations, Principautés et Puissances, Vertus des cieux, Chérubins et Séraphins, Patriarches et Prophètes, saints Docteurs de Sa loi, Apôtres, tous les Martyrs du Christ, saints Confesseurs, Vierges du Seigneur, Anachorètes, et tous les Saints, intercédez pour nous.
@@ -99,38 +104,38 @@ Seigneur, l’espérance des Saints * et leur tour forte ; vous avez donné un h
 Vous qui aimez le Seigneur, * réjouissez-vous dans le Seigneur et célébrez la mémoire de sa sanctification.;;96
 
 [Lectio1]
-Du livre de l’Apocalypse de l’Apôtre saint Jean
+Du Livre de l’Apocalypse du bienheureux Apôtre Jean
 !Ap 4:2-8
-2 Aussitôt je fus ravi en esprit, et voici qu’un trône était dressé dans le ciel, et sur ce trône quelqu’un était assis.
+2 Et voici qu’un trône était dressé dans le ciel, et sur ce trône quelqu’un était assis.
 3 Celui qui était assis avait un aspect semblable à la pierre de jaspe et de sardoine, et le trône était entouré d’un arc-en-ciel, d’une apparence semblable à l’émeraude.
 4 Autour du trône étaient vingt-quatre trônes, et sur ces trônes vingt-quatre vieillards assis, revêtus de vêtements blancs, avec des couronnes d’or sur leurs têtes.
 5 Du trône sortent des éclairs, des voix et des tonnerres, et sept lampes ardentes brûlent devant le trône : ce sont les sept Esprits de Dieu.
-6 En face du trône, il y a comme une mer de verre semblable à du cristal, et devant le trône et autour du trône, quatre animaux remplis d’yeux devant et derrière.
+6 En face du trône, il y a comme une mer de verre semblable à du cristal, et au milieu du trône et autour du trône, quatre animaux remplis d’yeux devant et derrière.
 7 Le premier animal ressemble à un lion, le second à un jeune taureau, le troisième a comme la face d’un homme, et le quatrième ressemble à un aigle qui vole.
 8 Ces quatre animaux ont chacun six ailes. Ils sont couverts d’yeux tout à l’entour et au dedans, et ils ne cessent jour et nuit de dire : « Saint, saint, saint est le Seigneur, le Dieu Tout-Puissant, qui était, qui est et qui vient ! »
 
 [Lectio2]
 !Ap 5:1-8
 1 Puis je vis dans la main droite de Celui qui était assis sur le trône un livre écrit en-dedans et en-dehors, et scellé de sept sceaux.
-2 Et je vis un Ange puissant qui criait d’une voix forte : « Qui est digne d’ouvrir le livre et d’en rompre les sceaux ? »
-3 Et personne ni dans le ciel, ni sur la terre, ne pouvait ouvrir le livre ni le regarder.
+2 Et je vis un ange puissant qui criait d’une voix forte : « Qui est digne d’ouvrir le livre et d’en rompre les sceaux ? »
+3 Et personne ni dans le ciel, ni sur la terre, ni sous la terre, ne pouvait ouvrir le livre ni le regarder.
 4 Et moi je pleurais beaucoup de ce qu’il ne se trouvait personne qui fût digne d’ouvrir le livre, ni de le regarder.
-5 Alors un des vieillards me dit : « Ne pleure point : voici que le lion de la tribu de Juda, le rejeton de David a vaincu, de manière à pouvoir ouvrir le livre et ses sept sceaux. »
+5 Alors un des vieillards me dit : « Ne pleure point : voici que le lion de la tribu de Juda, le rejeton de David a vaincu, de manière à pouvoir ouvrir le livre et en rompre les sept sceaux. »
 6 Et je vis, et voici qu’au milieu du trône et des quatre animaux, et au milieu des vieillards, un Agneau était debout : il semblait avoir été immolé. Il avait sept cornes et sept yeux, qui sont les sept Esprits de Dieu envoyés par toute la terre.
 7 Il vint, et reçut le livre de la main droite de Celui qui était assis sur le trône.
-8 Quand il eut reçu le livre, les quatre animaux et les vingt-quatre vieillards se prosternèrent devant l’Agneau, tenant chacun une harpe et des coupes d’or pleines de parfums, qui sont les prières des saints.
+8 Quand il eut ouvert le livre, les quatre animaux et les vingt-quatre vieillards se prosternèrent devant l’Agneau, tenant chacun une harpe et des coupes d’or pleines de parfums, qui sont les prières des saints.
 
 [Lectio3]
 !Ap 5:9-14
-9 Et ils chantaient un cantique nouveau, en disant : « Vous êtes digne de recevoir le livre et d’en ouvrir les sceaux, car vous avez été immolé et vous avez racheté pour Dieu, par votre sang, des hommes de toute tribu, de toute langue, de tout peuple et de toute nation,
-10 et vous les avez faits rois et prêtres, et ils régneront sur la terre. »
-11 Puis je vis, et j’entendis autour du trône, autour des animaux et des vieillards, la voix d’une multitude d’Anges, et leur nombre était des myriades et des milliers de milliers.
-12 Ils disaient d’une voix forte : « L’Agneau qui a été immolé est digne de recevoir la puissance, la richesse, la sagesse, la force, l’honneur, la gloire et la bénédiction. »
-13 Et toutes les créatures qui sont dans le ciel, sur la terre, sous la terre et dans la mer, et toutes les choses qui s’y trouvent, je les entendis qui disaient : « À Celui qui est assis sur le trône et à l’Agneau, louange, honneur, gloire et puissance dans les siècles des siècles ! »
-14 Et les quatre animaux disaient : « Amen ! » Et les vieillards se prosternèrent et adorèrent Celui qui vit aux siècles des siècles.
+9 Et ils chantaient un cantique nouveau, en disant : « Vous êtes digne, Seigneur, de recevoir le livre et d’en ouvrir les sceaux, car vous avez été immolé et vous nous avez rachetés pour Dieu, par votre sang, de toute tribu, de toute langue, de tout peuple et de toute nation,
+10 et vous avez fait de nous pour notre Dieu un royaume et des prêtres, et nous régnerons sur la terre. »
+11 Puis je vis, et j’entendis autour du trône, autour des animaux et des vieillards, la voix d’une multitude d’anges, et leur nombre était des milliers de milliers.
+12 Ils disaient d’une voix forte : « L’Agneau qui a été immolé est digne de recevoir la puissance, la divinité, la sagesse, la force, l’honneur, la gloire et la bénédiction. »
+13 Et toutes les créatures qui sont dans le ciel, sur la terre, sous la terre et dans la mer, et toutes les choses qui s’y trouvent, je les entendis qui disaient : « À Celui qui est assis sur le trône et à l’Agneau, bénédiction, honneur, gloire et puissance dans les siècles des siècles ! »
+14 Et les quatre animaux disaient : « Amen ! » Et les vingt-quatre vieillards se prosternèrent et adorèrent Celui qui vit aux siècles des siècles.
 
 [Responsory3]
-R. En présence des Anges, je vous chanterai des hymnes :
+R. En présence des anges, je vous chanterai des hymnes :
 * J’adorerai vers votre saint temple, et je glorifierai votre nom, Seigneur.
 V. À cause de votre miséricorde et de votre vérité, parce que vous avez élevé par-dessus tout la grandeur de votre nom saint.
 R. J’adorerai vers votre saint temple, et je glorifierai votre nom, Seigneur.
@@ -154,11 +159,11 @@ Lecture du saint Évangile selon saint Matthieu
 En ce temps-là : Jésus, voyant la foule, monta sur la montagne, et lorsqu’il se fut assis, les disciples s’approchèrent de lui. Et le reste.
 _
 Homélie de saint Augustin, Évêque
-!Livre 1 sur le Sermon du Seigneur sur la montagne, peu après le début
+!livre 1 sur le Sermon du Seigneur sur la montagne, peu après le début
 Si l’on demande ce que signifie la montagne, on peut bien dire qu’elle signifie des préceptes de justice plus élevés, parce que ceux qui avaient été donnés aux Juifs étaient inférieurs. C’est toutefois le même Dieu qui, réglant avec un ordre admirable l’économie des temps, a donné, par ses saints Prophètes et par ses autres serviteurs, des préceptes moins parfaits à un peuple qu’il fallait encore contenir au moyen de la crainte, et, par son Fils, des préceptes plus parfaits, à un peuple qu’il convenait d’affranchir au moyen de la charité. Si de moindres commandements sont donnés à des âmes moins parfaites, et de plus grands à de plus parfaites ils sont toujours donnés par Celui qui est le seul à bien savoir fournir au genre humain le remède approprié à la diversité de ses besoins.
 
 [Lectio8]
-Et il ne faut pas s’étonner que le même Dieu, créateur du ciel et de la terre, donne, en vue du royaume des cieux, de plus grands préceptes, après en avoir donné de moindres pour celui de la terre. C’est de cette justice plus grande, que le Prophète a dit : « Votre justice est comme les montagnes de Dieu. » Et c’est ce que figure très bien la montagne où cette justice est enseignée par l’unique et seul Maître capable d’enseigner des choses si sublimes. Or il enseigne étant assis, ce qui appartient à la dignité du magistère. Et ses disciples s’approchent de lui : rapprochés de Jésus par la volonté d’accomplir ses préceptes, il fallait bien qu’ils fussent aussi plus près pour entendre ses paroles. « Et ouvrant sa bouche, il les instruisait, disant… » Cette périphrase de l’écrivain sacré : « Et ouvrant sa bouche » semble avertir, en retardant son début, que le discours doit avoir une certaine étendue. À moins encore que ce ne soit pour rappeler que celui qui ouvre en ce moment la bouche, a lui-même ouvert, dans l’ancien Testament, la bouche des Prophètes.
+Et il ne faut pas s’étonner que le même Dieu, créateur du ciel et de la terre, donne, en vue du royaume des cieux, de plus grands préceptes, après en avoir donné de moindres pour celui de la terre. C’est de cette justice plus grande, que le prophète a dit : « Votre justice est comme les montagnes de Dieu. » Et c’est ce que figure très bien la montagne où cette justice est enseignée par l’unique et seul Maître capable d’enseigner des choses si sublimes. Or il enseigne étant assis, ce qui appartient à la dignité du magistère. Et ses disciples s’approchent de lui : rapprochés de Jésus par la volonté d’accomplir ses préceptes, il fallait bien qu’ils fussent aussi plus près pour entendre ses paroles. « Et ouvrant sa bouche, il les instruisait, disant… » Cette périphrase de l’écrivain sacré : « Et ouvrant sa bouche » semble avertir, en retardant son début, que le discours doit avoir une certaine étendue. À moins encore que ce ne soit pour rappeler que celui qui ouvre en ce moment la bouche, a lui-même ouvert, dans l’ancien Testament, la bouche des Prophètes.
 
 [Lectio9]
 Or, que dit-il ? « Bienheureux les pauvres d’esprit, parce qu’à eux appartient le royaume des cieux. » Nous lisons dans l’Écriture, au sujet de la convoitise des biens temporels : « Tout est vanité et présomption d’esprit. » Présomption d’esprit veut dire orgueil et arrogance. On dit même vulgairement des superbes qu’ils ont de l’enflure d’esprit, et avec raison, puisque le vent est aussi appelé esprit ou souffle, comme nous le voyons dans ce verset d’un Psaume : « Feu, grêle, neige, glace, souffles des tempêtes. » Qui ne sait qu’on appelle les orgueilleux des gens bouffis, comme qui dirait gonflés de vent ? De là encore ce mot de l’Apôtre : « La science enfle, mais la charité édifie. » C’est pourquoi par ces pauvres en esprit, sont justement désignés ceux qui sont humbles et qui craignent Dieu, c’est-à-dire qui n’ont point en eux cet esprit d’enflure.
@@ -166,7 +171,7 @@ Or, que dit-il ? « Bienheureux les pauvres d’esprit, parce qu’à eux appart
 
 [Capitulum Laudes]
 !Ap 7:2-3
-v. Moi Jean, je vis un autre Ange qui montait de l’Orient et portait le signe du Dieu vivant ; et il cria d’une voix forte aux quatre autres Anges, auxquels il a été donné de nuire à la terre et à la mer, disant : Ne nuisez ni à la terre, ni à la mer, ni aux arbres, jusqu’à ce que nous ayons mis le sceau sur le front des serviteurs de notre Dieu.
+v. Moi Jean, je vis un autre ange qui montait de l’Orient et portait le signe du Dieu vivant ; et il cria d’une voix forte aux quatre autres anges, auxquels il a été donné de nuire à la terre et à la mer, disant : Ne nuisez ni à la terre, ni à la mer, ni aux arbres, jusqu’à ce que nous ayons mis le sceau sur le front des serviteurs de notre Dieu.
 $Deo gratias
 
 [Hymnus Laudes]
@@ -175,7 +180,7 @@ Secourez ceux que vous avez rachetés ;
 Vierge, mère de la clémence,
 Obtenez le salut à vos humbles serviteurs.
 _
-Et vous, Anges qu’on compte par milliers,
+Et vous, anges qu’on compte par milliers,
 Assemblée des Patriarches,
 Troupe des Prophètes au chant inspiré,
 Implorez le pardon pour les coupables.
@@ -197,7 +202,7 @@ Et vous demandent les dons du ciel.
 _
 Puissance, honneur, louange, gloire
 Soit à Dieu le Père,
-Avec le Fils et l’Esprit-Saint,
+Avec le Fils et l’Esprit Saint,
 Dans les siècles des siècles.
 Ainsi soit-il.
 
@@ -218,3 +223,20 @@ $Deo gratias
 
 [Ant 3]
 Oh ! Qu’il est glorieux le royaume * dans lequel tous les Saints se réjouissent avec le Christ ; vêtus de robes blanches, ils suivent l’Agneau partout où il va.
+
+[Ant 1]
+@:Ant 1_
+(sed rubrica cisterciensis)
+@:Ant 1C
+
+[Ant 1C]
+Sauveur du monde, * sauvez-nous tous ; sainte Mère de Dieu, Marie toujours Vierge, priez pour nous ; par les prières aussi des saints Apôtres, Martyrs et Confesseurs, et des saintes Vierges, nous demandons humblement d’être délivrés de tous les maux et de mériter de jouir de tous les biens, maintenant et toujours.
+
+[Ant 2C]
+Vous êtes bienheureux, * vous tous, saints de Dieu, qui avez mérité de participer aux puissances célestes et de jouir de la gloire de l’éternelle clarté ; c’est pourquoi nous vous prions de vous souvenir de nous et de daigner intercéder pour nous auprès du Seigneur notre Dieu.
+
+[Responsory Vespera 1] (rubrica cisterciensis)
+Répons. Vraiment bienheureuse est notre mère l’Église, que l’honneur de la faveur divine illumine ainsi, que le sang glorieux des martyrs victorieux orne, * Que revêt la blanche virginité de l’inviolable confession.
+V. Parmi ses fleurs, ni les roses ni les lis ne manquent.
+R. Que revêt la blanche virginité de l’inviolable confession.
+

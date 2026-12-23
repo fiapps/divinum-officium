@@ -65,7 +65,7 @@ R. Afin que nous soyons rendus dignes des promesses du Christ.
 Votre âme * sera percée d’un glaive dit Siméon à Marie.
 
 [Oratio]
-Ô Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de votre passion :
+Ô Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que vénérant le souvenir du glaive qui la transperça et de sa passion, par l’intercession des glorieux mérites et des prières de tous les Saints demeurés fidèlement au pied de la Croix, nous recueillions les heureux fruits de votre passion :
 $Qui vivis
 
 [Commemoratio 1]
@@ -112,22 +112,22 @@ Je suis comme un homme qui n’a pas de force, gisant sans vie parmi les morts.;
 Il m’a rempli d’amertume, il m’a enivré d’absinthe.;;108
 
 [Nocturn 1 Versum]
-V. Il m’a rendu désolé.
-R. Et épuisé de chagrin tout le jour.
+V. Il m’a rendue désolée.
+R. Accablée de chagrin tout le jour.
 
 [Nocturn 2 Versum]
 V. Mon visage est enflé de pleurs.
-R. Et sur mes paupières repose l’ombre de la mort.
+R. Et mes paupières se sont obscurcies.
 
 [Nocturn 3 Versum]
 V. Ô Dieu, j’ai exposé ma vie devant toi.
-R. Tu as recueilli mes larmes dans ta vue.
+R. Tu as placé mes larmes devant toi.
 
 [Lectio1]
 Du Prophète Isaïe
 !Is 53:1-5
 1 Qui a cru à ce que nous avons entendu, et à qui le bras du Seigneur a-t-il été révélé ?
-2 Il s’élèvera devant Lui comme un arbrisseau, et comme un rejeton qui sort d’une terre desséchée. Il n’a ni beauté ni éclat : nous L’avons vu, et Il n’avait pas d’apparence, et nous L’avons méconnu.
+2 Il s’élèvera devant Lui comme un arbrisseau, et comme une racine qui sort d’une terre desséchée. Il n’a ni beauté ni éclat : nous L’avons vu, et Il n’avait pas d’apparence, et nous L’avons désiré.
 3 Il était méprisé, le dernier des hommes, un homme de douleurs, qui connaît la souffrance. Son visage était caché, Il était méprisé, et nous n’avons fait aucun cas de Lui.
 4 Vraiment Il a porté nos langueurs, et Il S’est chargé Lui-même de nos douleurs, et nous L’avons considéré comme un lépreux, comme un homme frappé de Dieu et humilié.
 5 Et cependant Il a été blessé pour nos iniquités, Il a été brisé pour nos crimes. Le châtiment qui nous procure la paix est tombé sur Lui, et nous avons été guéris par Ses meurtrissures.
@@ -135,15 +135,15 @@ Du Prophète Isaïe
 [Responsory1]
 R. Mon Bien-Aimé est blanc et vermeil, oui, Il est tout à fait charmant ;
 * Car Sa vue respire entièrement l’amour, et éveille l’amour en retour. Sa Tête est inclinée, Ses Mains sont étendues, et Son Côté est ouvert.
-V. Vierge et Mère, Vous L’avez regardé avec des yeux pleins de tendresse, et là, Vous avez vu non seulement que Votre Fils était frappé, mais que le monde était sauvé.
+V. Vierge et Mère, Vous L’avez regardé avec des yeux pleins de tendresse, et là, Vous avez vu non seulement l’ecchymose des blessures, mais surtout le salut du monde.
 R. Car Sa vue respire entièrement l’amour, et éveille l’amour en retour. Sa Tête est inclinée, Ses Mains sont étendues, et Son Côté est ouvert.
 
 [Lectio2]
 !Is 53:6-9
 6 Nous étions tous errants comme des brebis, chacun s’était détourné sur sa propre voie, et le Seigneur a placé sur Lui l’iniquité de nous tous.
-7 Il a été offert parce que Lui-même l’a voulu, et Il n’a pas ouvert la bouche. Comme une brebis qu’on mène à la boucherie, comme un agneau devant celui qui le tond, Il a gardé le silence et Il n’a pas ouvert la bouche.
-8 Il a été enlevé par l’angoisse et le jugement. Qui racontera Sa génération ? Car Il a été retranché de la terre des vivants. Je L’ai frappé pour les crimes de Mon peuple.
-9 Et Il donnera les impies pour prix de Sa sépulture, et les riches pour prix de Sa mort, parce qu’Il n’a pas commis d’iniquité, et que le mensonge n’a pas été dans Sa bouche.
+7 Il a été offert parce que Lui-même l’a voulu, et Il n’a pas ouvert la bouche. Comme une brebis Il sera mené à l’abattoir, et comme un agneau devant celui qui le tond, Il restera muet et n’ouvrira pas la bouche.
+8 Il a été enlevé de l’angoisse et du jugement. Qui racontera Sa génération ? Car Il a été retranché de la terre des vivants. Je L’ai frappé pour les crimes de Mon peuple.
+9 Et Il donnera les impies pour prix de Sa sépulture, et le riche pour prix de Sa mort, parce qu’Il n’a pas commis d’iniquité, et que la tromperie n’a pas été dans Sa bouche.
 
 [Responsory2]
 R. Ses mains sont comme des anneaux, percées des pointes des clous,
@@ -159,11 +159,11 @@ R. Ornées du prix du salut de l’homme, comme s’il s’agissait de jacinthes
 
 [Responsory3]
 R. Jésus aimait Jean parce que son don singulier de pureté le rendait plus digne d’amour.
-* Il l’a choisi pour être une vierge à Lui, et il reste vierge pour toujours.
+* Choisi vierge par Lui, il demeura vierge pour toujours.
 V. À la fin, lorsqu’il mourait sur la Croix, il lui confia sa mère, vierge à vierge.
-R. Il l’a choisi pour être une vierge à Lui, et il reste vierge pour toujours.
+R. Choisi vierge par Lui, il demeura vierge pour toujours.
 &Gloria
-R. Il l’a choisi pour être une vierge à Lui, et il reste vierge pour toujours.
+R. Choisi vierge par Lui, il demeura vierge pour toujours.
 
 [Lectio4]
 Sermon de saint Bernard, Abbé
@@ -177,7 +177,7 @@ V. Oh, quelle douleur au cœur était la tienne à ce moment-là, ô Mère !
 R. Et Il inclina sa tête, et rendit l’âme.
 
 [Lectio5]
-La violence de la douleur a donc transpercé votre âme, et ce n’est pas sans raison que nous vous proclamons plus que martyre, puisque le sentiment de la compassion a surpassé en vous toutes les souffrances que peut endurer le corps. Ne fut-elle pas pour vous plus qu’un glaive, cette parole qui traversa réellement votre âme et « atteignit jusqu’à la division de l’âme et de l’esprit » : « Femme, voilà ton fils » ? Quel échange ! Jean vous est donné à la place de Jésus, le serviteur au lieu du Seigneur, le disciple au lieu du Maître, le fils de Zébédée pour le Fils de Dieu, un homme à la place du vrai Dieu ! À cette parole, comment votre âme si aimante n’aurait-elle pas été transpercée, quand son souvenir seul déchire nos cœurs, bien qu’ils soient de pierre et d’airain ?
+La violence de la douleur a donc transpercé votre âme, et ce n’est pas sans raison que nous vous proclamons plus que martyre, puisque le sentiment de la compassion a surpassé en vous toutes les souffrances que peut endurer le corps. Ne fut-elle pas pour vous plus qu’un glaive, cette parole qui traversa réellement votre âme et « atteignit jusqu’à la division de l’âme et de l’esprit » : « Femme, voilà ton fils » ? Quel échange ! Jean vous est donné à la place de Jésus, le serviteur au lieu du Seigneur, le disciple au lieu du Maître, le fils de Zébédée pour le Fils de Dieu, un simple homme à la place du vrai Dieu ! À cette parole, comment votre âme si aimante n’aurait-elle pas été transpercée, quand son souvenir seul déchire nos cœurs, bien qu’ils soient de pierre et de fer ?
 
 [Responsory5]
 R. La souffrance du Seigneur était
@@ -201,7 +201,7 @@ Lecture du saint Évangile selon saint Jean
 !Jn 19:25-27
 En ce temps-là : Étaient debout près de la croix de Jésus, sa mère, et la sœur de sa mère, Marie, femme de Cléophas, et Marie-Madeleine. Et le reste.
 _
-Homélie de Saint Augustin, Évêque
+Homélie de saint Augustin, Évêque
 !Traité 119 sur Jean
 Voilà bien l’heure dont Jésus parlait, quand, au moment de changer l’eau en vin, il disait à sa Mère : « Femme, qu’y a-t-il entre toi et moi ? mon heure n’est point encore venue. » Il prédisait cette heure qui n’était pas encore venue, cette heure où, sur le point de mourir, il devait reconnaître celle qui lui avait donné la vie du corps. Alors il se préparait à faire une œuvre divine ; aussi semblait-il ne pas connaître la Mère, non de sa divinité, mais de son humanité, et la repoussait-il. Maintenant, il souffre dans son corps, et dans les sentiments d’une humaine affection, il recommande celle dans le sein de laquelle il s’est fait homme. Nous trouvons ici un sujet d’instruction. Le Sauveur fait lui-même ce qu’il nous enseigne : précepteur plein de bonté, il apprend à ses disciples, par son exemple, tout le soin que des enfants pieux doivent prendre des auteurs de leurs jours. Le bois auquel se trouvaient cloués ses membres mourants était comme une chaire où notre Maître se faisait entendre et nous donnait ses leçons.
 
@@ -266,7 +266,7 @@ La gloire du paradis.
 Ainsi soit-il.
 
 [Ant 2]
-Lorsque Jésus eut vu * Sa Mère, et le disciple qu’Il aimait, Il dit à Sa Mère : Femme, voilà Ton fils. Ensuite Il dit au disciple : Voilà ta Mère.
+Lorsque Jésus eut vu * Sa Mère debout près de la Croix, et le disciple qu’Il aimait, Il dit à Sa Mère : Femme, voilà Ton fils. Ensuite Il dit au disciple : Voilà ta Mère.
 
 [Commemoratio 2]
 !Commémoraison du vendredi de la Passion 
@@ -317,12 +317,12 @@ v. Qui racontera Sa génération ? Car Il a été retranché de la terre des viv
 $Deo gratias
 
 [Responsory Breve Nona]
-R.br. Ô Dieu, Ma vie * Je Vous l’ai exposée.
-R. Ô Dieu, Ma vie * Je Vous l’ai exposée.
+R.br. Ô Dieu, ma vie * Je Vous l’ai exposée.
+R. Ô Dieu, ma vie * Je Vous l’ai exposée.
 V. Vous avez mis Mes larmes en Votre présence.
 R. Je Vous l’ai exposée.
 &Gloria
-R. Ô Dieu, Ma vie * Je Vous l’ai exposée.
+R. Ô Dieu, ma vie * Je Vous l’ai exposée.
 
 [Commemoratio 3]
 !Commémoraison du vendredi de la Passion 

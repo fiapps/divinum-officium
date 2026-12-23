@@ -53,15 +53,15 @@ La lumière éternelle * brillera pour Vos saints, Seigneur et leur durée sera 
 Le Seigneur, Roi des Apôtres, * Venez, adorons-Le, alléluia.
 
 [Ant Matutinum]
-Les justes se lèveront en grande assurance contre ceux qui les ont mis dans l’angoisse, alléluia.;;18
-;;33
-;;44
-Voyez comment ils ont été comptés parmi les fils de Dieu, et partagent le sort des Saints.;;46
-;;60
-;;63
-Une lumière perpétuelle brillera pour vos Saints, Seigneur, et une éternité de jours, allelúia.;;74
-;;96
-;;98
+Les justes se lèveront en grande assurance contre ceux qui les ont mis dans l’angoisse, alléluia.
+
+
+Voyez comment ils ont été comptés parmi les fils de Dieu, et partagent le sort des Saints.
+
+
+Une lumière perpétuelle brillera pour vos Saints, Seigneur, et une éternité de jours, allelúia.
+
+
 
 [Nocturn 2 Versum]
 V. Une lumière perpétuelle brillera pour vos Saints, alléluia.
@@ -99,9 +99,9 @@ R. Et une éternité de jours, alléluia, alléluia.
 
 [Responsory5]
 R. Avec une grande force les Apôtres rendaient
-* témoignage à la résurrection de Jésus-Christ Notre- Seigneur, alléluia, alléluia.
-V. Remplis en vérité de l’Esprit-Saint, ils prêchaient avec confiance la parole de Dieu.
-R. témoignage à la résurrection de Jésus-Christ Notre- Seigneur, alléluia, alléluia.
+* Témoignage à la résurrection de Jésus-Christ Notre Seigneur, alléluia, alléluia.
+V. Remplis en vérité de l’Esprit Saint, ils prêchaient avec confiance la parole de Dieu.
+R. Témoignage à la résurrection de Jésus-Christ Notre Seigneur, alléluia, alléluia.
 
 [Responsory6]
 R. Voici les agnelets tout nouveaux, qui ont porté le message, alléluia, maintenant ils sont arrivés aux sources de la vie,

@@ -4,8 +4,8 @@ Les Ss. Apôtres Pierre et Paul
 [Ant Vespera]
 Pierre et Jean * montaient au temple pour la prière de la neuvième heure.
 De l’argent et de l’or, * je n’en ai pas ; mais ce que j’ai, je te le donne.
-L’Ange dit à Pierre : * Prends ton vêtement autour de toi, et suis-moi.
-Le Seigneur a envoyé * son Ange et m’a soustrait à la main d’Hérode, alléluia.
+L’ange dit à Pierre : * Prends ton vêtement autour de toi, et suis-moi.
+Le Seigneur a envoyé * son ange et m’a soustrait à la main d’Hérode, alléluia.
 Tu es Pierre, * et sur cette pierre je bâtirai mon Église.
 
 [Hymnus Vespera]
@@ -46,7 +46,7 @@ $Oremus
 $Per Dominum
 
 [Lectio1]
-Des Actes des Apôtres.
+Des Actes des Apôtres
 !Ac 3:1-5
 1 Or Pierre et Jean montaient au temple pour la prière de la neuvième heure.
 2 Et voilà qu’on portait un homme qui était boiteux dès le sein de sa mère, et chaque jour on le posait à la porte du temple, appelée la Belle, afin qu’il demandât l’aumône à ceux qui entraient dans le temple.
@@ -57,7 +57,7 @@ Des Actes des Apôtres.
 [Lectio2]
 !Ac 3:6-10
 6 Mais Pierre dit : De l’argent et de l’or, je n’en ai pas, mais ce que j’ai, je te le donne : Au nom de Jésus-Christ de Nazareth, lève-toi et marche.
-7 Et lui ayant pris la main droite, il se leva ; et aussitôt ses jambes et les plantes de ses pieds s’affermirent.
+7 Et lui ayant pris la main droite, il le releva ; et aussitôt ses jambes et les plantes de ses pieds s’affermirent.
 8 Et, s’élançant, il se dressa debout et il marchait ; et il entra avec eux dans le temple, marchant, sautant et louant Dieu.
 9 Et tout le peuple le vit marchant et louant Dieu.
 10 Ainsi, reconnaissant que c’était celui-là même qui était assis à la Belle Porte du temple, pour demander l’aumône, ils furent étonnés et hors d’eux-mêmes de ce qui lui était arrivé.
@@ -68,8 +68,8 @@ Des Actes des Apôtres.
 12 Ce que voyant, Pierre dit au peuple : Hommes d’Israël, pourquoi vous étonnez-vous de ceci, ou pourquoi nous regardez-vous, comme si c’était par notre vertu ou par notre puissance que nous avons fait marcher cet homme ?
 13 Le Dieu d’Abraham, le Dieu d’Isaac et le Dieu de Jacob, le Dieu de nos pères a glorifié son Fils Jésus, que vous avez, vous, livré et renié devant Pilate, quand il jugeait lui-même de le renvoyer.
 14 Car c’est vous qui avez renié le Saint et le juste, et qui avez demandé qu’on vous remît un meurtrier :
-15 vous avez même tué l’auteur de la vie, que Dieu ressuscité d’entre les morts, ce dont nous sommes témoins.
-16 Or c’est par la foi en son nom, que son nom a affermi cet homme que vous voyez et connaissez, et c’est la foi qui vient par lui qui a opéré en votre présence cette entière guérison.
+15 vous avez même tué l’Auteur de la vie, que Dieu a ressuscité d’entre les morts, ce dont nous sommes témoins.
+16 Or c’est par la foi en son nom que son nom a affermi cet homme que vous voyez et connaissez, et c’est la foi qui vient par lui qui a opéré devant vous tous cette entière guérison.
 
 [Lectio4]
 Sermon de saint Léon, Pape
@@ -88,7 +88,7 @@ Ce sont là tes pères et tes vrais pasteurs qui, pour t’introduire dans le ro
 [Responsory5]
 R. Lève-toi, Pierre, et revêts-toi de tes vêtements, reçois la force pour le salut des Nations :
 * Car les chaînes sont tombées de tes mains.
-V. Un Ange du Seigneur se présenta, et une lumière brilla dans la prison, et frappant Pierre au côté, il l’éveilla, disant : Lève-toi promptement.
+V. Un ange du Seigneur se présenta, et une lumière brilla dans la prison, et frappant Pierre au côté, il l’éveilla, disant : Lève-toi promptement.
 R. Car les chaînes sont tombées de tes mains.
 
 [Lectio6]
@@ -100,12 +100,12 @@ D’ailleurs, il s’accordait on ne peut mieux avec le plan de l’œuvre divin
 R. Et c’est pourquoi il vous a confié les clefs du royaume des cieux.
 
 [Lectio7]
-Lecture du saint Évangile selon saint Matthieu.
+Lecture du saint Évangile selon saint Matthieu
 !Mt 16:13-19
 En ce temps-là : Jésus vint aux environs de Césarée de Philippe, et il interrogeait ses disciples, disant : Quel est celui que les hommes disent être le Fils de l’homme ? Et le reste.
 _
-Homélie de saint Jérôme, Prêtre.
-!Livre 3. Commentaire sur Matthieu, chapitre 16
+Homélie de saint Jérôme, Prêtre
+!livre 3. Commentaire sur Matthieu, chapitre 16
 C’est avec justesse que le Sauveur demande : « Quel est celui que les hommes disent être le Fils de l’homme ? » Ceux qui ne voient en lui rien de plus que le Fils de l’homme, sont en effet des hommes ; mais ceux qui reconnaissent sa divinité, sont appelés des dieux et non pas des hommes. « Les disciples répondirent : Les uns (disent que c’est) Jean-Baptiste ; d’autres, Élie. » Je m’étonne que certains interprètes se demandent la cause de ces erreurs, et cherchent à établir, par de longues discussions, pourquoi les uns ont pensé que notre Seigneur Jésus-Christ était Jean-Baptiste, les autres Élie, d’autres Jérémie ou quelqu’un des Prophètes, puisqu’ils ont pu se tromper en le prenant pour Élie et Jérémie, tout comme Hérode se trompa en le prenant pour Jean-Baptiste, quand il disait : « Ce Jean, à qui j’ai fait trancher la tête, est ressuscité d’entre les morts, et c’est pour cela que des miracles s’opèrent par lui. »
 
 [Responsory7]
@@ -170,3 +170,14 @@ $Deo gratias
 
 [Ant 3]
 Aujourd’hui * Simon Pierre est monté sur le gibet de la croix, alléluia : aujourd’hui le porte-clefs du royaume s’en est allé joyeux vers le Christ : aujourd’hui l’Apôtre Paul, lumière de la terre, ayant incliné la tête, a souffert le martyre pour le nom du Christ et a été couronné, alléluia.
+
+[Versum 0]
+V. Tu es Pierre.
+R. Et, sur cette pierre, je bâtirai mon Église.
+
+[Responsory Vespera 1] (rubrica cisterciensis aut rubrica praedicatorum)
+R. Le centurion Corneille, homme religieux et craignant Dieu, vit manifestement un ange de Dieu qui lui disait :
+* Corneille, envoie chercher Simon, surnommé Pierre ; lui te dira ce qu’il faut que tu fasses.
+V. Comme Corneille, qui n’était pas encore régénéré dans le Christ, avait prié, un ange lui apparut, disant :
+R. Corneille, envoie chercher Simon, surnommé Pierre ; lui te dira ce qu’il faut que tu fasses.
+

@@ -60,7 +60,7 @@ $Per eumdem
 Le souverain Roi de gloire, * Adorons le Christ.
 
 [Ant Matutinum]
-Un peu * au-dessous des Anges, il a été abaissé, il est couronné de gloire et d’honneur, et établi sur les œuvres des mains de Dieu.;;8
+Un peu * au-dessous des anges, il a été abaissé, il est couronné de gloire et d’honneur, et établi sur les œuvres des mains de Dieu.;;8
 Le Seigneur a découvert * des lieux sombres et épais, et, dans son temple, tous diront : Gloire.;;28
 Vous êtes plus brillant de beauté * que les enfants des hommes, la grâce est répandue sur vos lèvres.;;44
 Vous avez fait briller une lumière * d’une manière admirable du haut des montagnes éternelles : ils ont été troublés, tous les insensés de cœur.;;75
@@ -77,10 +77,10 @@ R. Vous l’avez établi sur les œuvres de vos mains.
 
 [Nocturn 3 Versum]
 V. Grande est sa gloire grâce à Votre salut.
-R. Vous l’avez couvert de gloire et d’un grand éclat.
+R. Vous le couvrirez de gloire et d’un grand éclat.
 
 [Lectio1]
-De la deuxième Épître de l’Apôtre saint Pierre
+De la deuxième Épître du bienheureux Apôtre Pierre
 !2 Pe 1:10-14
 10 Mes frères, appliquez-vous davantage à rendre certaines par vos bonnes œuvres votre vocation et votre élection, car agissant ainsi, vous ne pécherez jamais. 
 11 Et par ce moyen, vous sera largement donnée l’entrée du royaume éternel de notre Seigneur et Sauveur Jésus-Christ. 
@@ -97,7 +97,7 @@ R. Et la gloire du Seigneur sur toi s’est levée.
 [Lectio2]
 !2 Pe 1:15-17
 15 Mais j’aurai soin que vous puissiez souvent, même après ma mort, vous rappeler le souvenir de ces choses. 
-16 En effet, ce n’est point en vous attachant à d’ingénieuses fictions que nous vous avons fait connaître la puissance et l’avènement de notre Seigneur Jésus-Christ, mais c’est après avoir été les spectateurs de sa majesté. 
+16 En effet, ce n’est point en nous attachant à d’ingénieuses fictions que nous vous avons fait connaître la puissance et la présence de notre Seigneur Jésus-Christ, mais c’est après avoir été les spectateurs de sa majesté.
 17 Car il reçut de Dieu le Père honneur et gloire lorsque, descendant de la gloire magnifique, vint à lui cette voix : « Celui-ci est mon Fils bien-aimé, en qui j’ai mis mes complaisances : écoutez-le. »
 
 [Responsory2]
@@ -127,10 +127,10 @@ Sermon de saint Léon, Pape
 Le Seigneur découvre sa gloire devant les témoins qu’il a choisis, et cette forme corporelle, qui lui est commune avec le reste des hommes, il la fait briller d’une telle splendeur, que « son visage est éblouissant comme le soleil, et son vêtement aussi blanc que la neige ». Dans cette transfiguration, il avait sans doute pour but principal d’ôter du cœur de ses disciples le scandale de la croix, et de faire que l’ignominie volontaire de sa mort ne pût déconcerter ceux devant qui se serait découverte l’excellence de sa dignité cachée. Mais il n’avait pas moins en vue de fonder l’espérance de la sainte Église, en sorte que le corps entier du Christ, ayant connu quelle transformation lui était réservée, chacun des membres pût se promettre de partager la gloire dont le chef aurait brillé par avance.
 
 [Responsory4]
-R. Ils seront enivrés de l’abondance de votre maison :
-* Et vous les abreuverez du torrent de vos délices.
+R. Ils ont été enivrés de l’abondance de votre maison :
+* Et vous les avez abreuvés du torrent de vos délices.
 V. Parce qu’en vous est une source de vie, et que dans votre lumière nous verrons la lumière.
-R. Et vous les abreuverez du torrent de vos délices.
+R. Et vous les avez abreuvés du torrent de vos délices.
 
 [Lectio5]
 Mais voulant affermir les Apôtres et les élever à une science parfaite, le Seigneur renferma encore une autre instruction dans ce miracle. Car Moïse et Élie, autrement la Loi et les Prophètes, apparurent s’entretenant avec lui. Cette réunion de cinq personnes accomplissait très exactement ce que dit l’Écriture : « Sur la parole de deux ou trois témoins, tout est avéré. » Quoi de mieux établi, quoi de plus certain qu’une chose que la trompette de l’ancien Testament et celle du nouveau annoncent de concert, qu’une chose au sujet de laquelle les instruments des témoignages antiques s’accordent avec la doctrine évangélique ? En effet, les livres des deux alliances s’accordent parfaitement ensemble, et celui qu’autrefois les figures avaient annoncé sous le voile de leurs mystères, se montre aujourd’hui à découvert dans la splendeur de sa gloire.
@@ -240,7 +240,7 @@ $Deo gratias
 [Responsory Breve Sexta]
 R.br. De gloire et d’honneur, Seigneur, Vous l’avez couronné, * Alléluia, alléluia.
 R. De gloire et d’honneur, Seigneur, Vous l’avez couronné, * Alléluia, alléluia.
-V. Et Vous Lui avez donné pouvoir sur les œuvres de Vos mains,
+V. Et Vous Lui avez donné pouvoir sur les œuvres de Vos mains.
 R. Alléluia, alléluia.
 &Gloria
 R. De gloire et d’honneur, Seigneur, Vous l’avez couronné, * Alléluia, alléluia.
@@ -259,3 +259,8 @@ R. Sa gloire est grande, grâce à Votre secours, * Alléluia, alléluia.
 
 [Ant 3]
 Entendant cela, * les disciples tombèrent sur leur face et furent saisis d’une frayeur extrême : mais Jésus s’approcha et les toucha et Il leur dit : Levez-vous et ne craignez point, alléluia.
+
+[Versum 0]
+V. Envoyez votre lumière et votre vérité.
+R. Elles m’ont guidé et conduit à votre montagne sainte et dans vos tabernacles.
+

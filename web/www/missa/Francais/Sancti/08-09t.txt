@@ -1,5 +1,5 @@
 [Officium]
-Vigile de St Laurent, Martyr
+Vigile de S. Laurent, Martyr
 
 [Introitus]
 !Ps 111:9
@@ -23,11 +23,6 @@ Je vous rendrai grâces, ô Seigneur roi, et je vous louerai, Dieu mon sauveur. 
 !Ps 111:9; 111:2
 Il répand ses largesses, il donne aux pauvres : sa justice demeure d’âge en âge.
 V. Sa race sera puissante sur la terre : la descendance des juste sera bénie.
-
-[Evangelium]
-Sequéntia ++ sancti Evangélii secúndum Matthǽum.
-!Matt 16:24-27
-En ce temps-là :, Jésus dit à ses disciples : Si quelqu’un veut venir après moi, qu’il renonce à lui-même, et qu’il porte sa croix, et qu’il me suive. Car celui qui voudra sauver sa vie, la perdra ; mais celui qui perdra sa vie à cause de moi, la trouvera. Que sert à l’homme de gagner le monde entier, s’il perd son âme ? Ou qu’est-ce que l’homme donnera en échange de son âme ? Car le Fils de l’homme viendra dans la gloire de son Père avec ses anges, et alors il rendra à chacun selon ses œuvres.
 
 [Offertorium]
 !Job 16:20

@@ -91,7 +91,7 @@ Du ciel, de la terre et des enfers,
 Désormais soumis à votre empire,
 Fléchissent le genou devant votre majesté.
 _
-Les Anges tremblent en voyant
+Les anges tremblent en voyant
 Renversé le sort des mortels :
 La chair pèche, la chair purifie,
 Un Dieu règne dans la chair d’un Dieu.
@@ -140,11 +140,11 @@ R. Mon Dieu et votre Dieu, alléluia.
 [Lectio1]
 Commencement du Livre des Actes des Apôtres
 !Ac 1:1-5
-1 J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a fait et enseigné depuis le commencement 
-2 jusqu’au jour où, après avoir donné Ses ordres par le Saint-Esprit, aux Apôtres qu’Il avait choisis, Il fut enlevé au ciel.
+1 J’ai fait un premier récit, ô Théophile, de tout ce que Jésus a commencé à faire et à enseigner,
+2 jusqu’au jour où, après avoir donné ses ordres par le Saint-Esprit aux Apôtres qu’il avait choisis, il fut enlevé au ciel.
 3 C’est à eux qu’il s’est présenté vivant après sa Passion. Il leur en a donné bien des preuves, puisque, pendant quarante jours, il leur est apparu et leur a parlé du royaume de Dieu.
 4 Au cours d’un repas qu’il prenait avec eux, il leur donna l’ordre de ne pas quitter Jérusalem, mais d’y attendre que s’accomplisse la promesse du Père. Il déclara : « Cette promesse, vous l’avez entendue de ma bouche :
-5 alors que Jean a baptisé avec l’eau, vous, c’est dans l’Esprit Saint que vous serez baptisés d’ici peu de jours. »
+5 car Jean a baptisé dans l’eau, mais vous, vous serez baptisés dans l’Esprit Saint d’ici peu de jours. »
 
 [Responsory1]
 R. Après sa passion, pendant quarante jours, il leur apparaissait et leur parlait du royaume de Dieu, alléluia : 
@@ -154,7 +154,7 @@ R. Puis, devant leurs yeux, il s’éleva, alléluia : et une nuée le déroba �
 
 [Lectio2]
 !Ac 1:6-9
-6 Ainsi réunis, les Apôtres l’interrogeaient : « Seigneur, est-ce maintenant le temps où tu vas rétablir le royaume pour Israël ? »
+6 Ainsi réunis, les Apôtres l’interrogeaient : « Seigneur, est-ce maintenant le temps où tu vas rétablir le royaume d’Israël ? »
 7 Jésus leur répondit : « Il ne vous appartient pas de connaître les temps et les moments que le Père a fixés de sa propre autorité.
 8 Mais vous allez recevoir une force quand le Saint-Esprit viendra sur vous. Vous serez alors mes témoins à Jérusalem, dans toute la Judée et la Samarie, et jusqu’aux extrémités de la terre. »
 9 Après ces paroles, tandis que les Apôtres le regardaient, il s’éleva, et une nuée vint le soustraire à leurs yeux.
@@ -169,7 +169,7 @@ R. Son rayonnement est dans les nuées du ciel, et son nom demeure éternellemen
 !Ac 1:10-14
 10 Et comme ils fixaient encore le ciel où Jésus s’en allait, voici que, devant eux, se tenaient deux hommes en vêtements blancs,
 11 qui leur dirent : « Galiléens, pourquoi restez-vous là à regarder vers le ciel ? Ce Jésus qui a été enlevé au ciel d’auprès de vous, viendra de la même manière que vous l’avez vu s’en aller vers le ciel. »
-12 Alors, ils retournèrent à Jérusalem depuis le lieu-dit « Mont des Oliviers » qui en est proche – la distance de marche ne dépasse pas ce qui est permis le jour du sabbat.
+12 Alors ils retournèrent à Jérusalem depuis le mont appelé des Oliviers, qui est proche de Jérusalem, à la distance d’un chemin de sabbat.
 13 À leur arrivée, ils montèrent dans la chambre haute où ils se tenaient habituellement : c’était Pierre, Jean, Jacques et André, Philippe et Thomas, Barthélemy et Matthieu, Jacques fils d’Alphée, Simon le Zélote, et Jude fils de Jacques.
 14 Tous, d’un même cœur, étaient assidus à la prière, avec des femmes, avec Marie la mère de Jésus, et avec ses frères.
 
@@ -193,7 +193,7 @@ V. Si je ne m’en vais pas, le Paraclet ne viendra pas : c’est après mon asc
 R. Je prie pour vous le Père de vous garder lui-même, alléluia, alléluia.
 
 [Lectio5]
-Et c’est ainsi que les bienheureux Apôtres et tous les disciples, d’abord effrayés de la mort sur la croix et fort hésitants dans leur foi à la résurrection, ont été à ce point affermis par l’évidence de la vérité qu’à la vue du Seigneur s’en allant dans les hauteurs du ciel, non seulement ils n’ont pas éprouvé de tristesse, mais ils ont même été remplis de joie. Et certes bien grand et ineffable était leur motif de se réjouir quand, en présence d’une sainte multitude, on voyait la nature humaine monter plus haut en dignité que toutes les créatures célestes, pour dépasser les ordres angéliques et s’élever au-dessus des Archanges. Elle ne devait connaître de terme aux sublimités de son élévation qu’une fois reçue par le Père éternel, associée à sa gloire, sur le trône de celui dont elle partage la nature en qualité de Fils.
+Et c’est ainsi que les bienheureux Apôtres et tous les disciples, d’abord effrayés de la mort sur la croix et fort hésitants dans leur foi à la résurrection, ont été à ce point affermis par l’évidence de la vérité qu’à la vue du Seigneur s’en allant dans les hauteurs du ciel, non seulement ils n’ont pas éprouvé de tristesse, mais ils ont même été remplis de joie. Et certes bien grand et ineffable était leur motif de se réjouir quand, en présence d’une sainte multitude, on voyait la nature humaine monter plus haut en dignité que toutes les créatures célestes, pour dépasser les ordres angéliques et s’élever au-dessus des archanges. Elle ne devait connaître de terme aux sublimités de son élévation qu’une fois reçue par le Père éternel, associée à sa gloire, sur le trône de celui dont elle partage la nature en qualité de Fils.
 
 [Responsory5]
 R. Que votre cœur ne se trouble pas ; je vais au Père, et quand j’aurai été enlevé d’au milieu de vous, je vous enverrai, alléluia,
@@ -239,7 +239,7 @@ R. Vous marchez sur les ailes des vents, alléluia.
 R. Vous marchez sur les ailes des vents, alléluia.
 
 [Lectio9]
-Écoutons ce que le Sauveur commande à ses disciples, après leur avoir reproché leur endurcissement : « Allez dans tout l’univers, et prêchez l’Évangile à toute créature. » Est-ce à dire, mes frères, que le saint Évangile dût être annoncé aux choses inanimées, ou aux animaux dépourvus de raison, et que ce soit à leur sujet que cette parole ait été dite aux disciples : « Prêchez à toute créature ? » Mais c’est l’homme qui est désigné ici par ces mots : toute créature. L’homme a, en effet, quelque chose de toute créature. L’être lui est commun avec les pierres, la vie avec les arbres, la sensibilité avec les animaux, et l’intelligence avec les Anges. Si donc l’homme a quelque chose de commun avec toute créature, on peut dire, en quelque sorte, que l’homme est toute créature, et par conséquent l’Évangile est prêché à toute créature, lorsqu’il est prêché à l’homme seul.
+Écoutons ce que le Sauveur commande à ses disciples, après leur avoir reproché leur endurcissement : « Allez dans tout l’univers, et prêchez l’Évangile à toute créature. » Est-ce à dire, mes frères, que le saint Évangile dût être annoncé aux choses inanimées, ou aux animaux dépourvus de raison, et que ce soit à leur sujet que cette parole ait été dite aux disciples : « Prêchez à toute créature ? » Mais c’est l’homme qui est désigné ici par ces mots : toute créature. L’homme a, en effet, quelque chose de toute créature. L’être lui est commun avec les pierres, la vie avec les arbres, la sensibilité avec les animaux, et l’intelligence avec les anges. Si donc l’homme a quelque chose de commun avec toute créature, on peut dire, en quelque sorte, que l’homme est toute créature, et par conséquent l’Évangile est prêché à toute créature, lorsqu’il est prêché à l’homme seul.
 &teDeum
 
 [Capitulum Laudes]
@@ -312,3 +312,21 @@ _
 $Oremus
 Accordez à notre prière, Dieu tout-puissant, puisque nous croyons qu’aujourd’hui Votre Fils unique, notre Rédempteur, est monté aux cieux, que nous habitions aussi en esprit au céleste séjour.
 $Per eumdem
+
+[Nocturn 1 Versum]
+@:Versum 1
+
+[Versum 1]
+@:Versum 1_
+(sed rubrica praedicatorum)
+@:Versum 1OP
+
+[Versum 1OP]
+V. Votre magnificence est élevée, alléluia.
+R. Au-dessus des cieux, ô Dieu, alléluia.
+
+[Versum 3]
+@:Versum 1
+(sed rubrica tridentina)
+@:Versum 2
+

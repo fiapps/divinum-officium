@@ -1,11 +1,5 @@
 [Officium]
-St Joseph, Artisan
-
-[Rule]
-proper
-Gloria
-Credo
-Prefatio=Joseph=Solemnitáte;
+S. Joseph, Artisan
 
 [Introitus]
 !Sap. 10:17

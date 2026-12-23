@@ -5,7 +5,7 @@ Le 18 des calendes de janvier
 L’octave de l’Immaculée Conception de la Bienheureuse Vierge Marie. 
 
 [Irenaei-Antonii]
-À Rome, les saints Irénée, Antoine, Théodore, Saturnin, Victor, et dix-sept autres Martyrs, qui souffrirent pour le Christ durant la persécution de Valérien.
+À Rome, les saints Irénée, Antoine, Théodore, Saturnin, Victor, et dix-sept autres martyrs, qui souffrirent pour le Christ durant la persécution de Valérien.
 
 [Faustini-Lucii]
 En Afrique, la passion des saints Faustin, Lucius, Candide, Célien, Marc, Janvier et Fortunat.
@@ -21,3 +21,7 @@ Au pays des Ibériens, au-delà du Pont-Euxin, sainte Chrétienne, servante, qui
 
 [Eusebii]
 À Verceil, l’ordination de saint Eusèbe, Évêque et Martyr.
+
+[Eusebii] (rubrica 1888 aut rubrica 1906)
+Le même jour, l’ordination de saint Eusèbe, Évêque de Verceil, dont l’anniversaire est mentionné aux calendes d’août (1er août) et dont la fête, par ordre du pape Benoît XIII, se célèbre le jour suivant.
+

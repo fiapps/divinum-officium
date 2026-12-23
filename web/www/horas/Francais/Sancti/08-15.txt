@@ -47,7 +47,7 @@ $Per eumdem
 Ant. Aujourd’hui * la Vierge Marie est montée au ciel : réjouissez-vous, car elle règne avec le Christ pour l’éternité.
 _
 V. La sainte Mère de Dieu a été élevée.
-R. Au-dessus des chœurs des Anges dans le royaume céleste.
+R. Au-dessus des chœurs des anges dans le royaume céleste.
 _
 $Oremus
 Dieu éternel et tout-puissant, Vous avez élevé, en son corps et en son âme, à la gloire du ciel, Marie, la Vierge immaculée, mère de Votre Fils : faites, nous Vous en prions, que, sans cesse tendus vers les choses d’en-haut, nous méritions d’avoir part à sa gloire.
@@ -86,8 +86,8 @@ Dans sa providence.
 Ainsi soit-il.
 
 [Ant Matutinum]
-Elle a été élevée * au-dessus des chœurs des Anges, la sainte Mère de Dieu, dans le royaume céleste.;;8
-Les portes du paradis * nous ont été ouvertes grâce à vous, qui aujourd’hui triomphez glorieuse avec les Anges.;;18
+Elle a été élevée * au-dessus des chœurs des anges, la sainte Mère de Dieu, dans le royaume céleste.;;8
+Les portes du paradis * nous ont été ouvertes grâce à vous, qui aujourd’hui triomphez glorieuse avec les anges.;;18
 Vous êtes bénie * entre les femmes et le fruit de votre sein est béni.;;23
 Dans votre dignité * et votre beauté, avancez, avancez avec succès et régnez.;;44
 Le Très-Haut * a sanctifié sa demeure.;;45
@@ -97,7 +97,7 @@ Les cieux annoncent * sa justice et tous les peuples voient sa gloire.;;96
 Chantez au Seigneur * un chant nouveau : car il a fait des merveilles en vous, ô Marie.;;97
 
 [Lectio1]
-Du livre de la Genèse
+Du Livre de la Genèse
 !Gn 3:9-15
 9 Alors le Seigneur Dieu appela Adam, et lui dit : Où êtes-vous ?
 10 Adam lui répondit : J’ai entendu votre voix dans le paradis, et j’ai eu peur, parce que j’étais nu ; c’est pourquoi je me suis caché.
@@ -105,7 +105,7 @@ Du livre de la Genèse
 12 Adam lui répondit : La femme que Vous m’avez donnée pour compagne m’a présenté du fruit de cet arbre, et j’en ai mangé.
 13 Le Seigneur dit à la femme : Pourquoi avez-vous fait cela ? Elle répondit : Le serpent m’a trompée ; et j’ai mangé.
 14 Alors le Seigneur Dieu dit au serpent : Parce que tu as fait cela, tu es maudit entre tous les animaux et toutes les bêtes de la terre : tu ramperas sur le ventre, et tu mangeras la terre tous les jours de ta vie.
-15 Je mettrai une inimitié entre toi et la femme, entre ta race et la sienne. Elle te brisera la tête, et tu tâcheras de la mordre par le talon.
+15 Je mettrai une inimitié entre toi et la femme, entre ta race et la sienne. Elle te brisera la tête, et tu lui tendras des embûches au talon.
 
 [Lectio2]
 De la première Épître du bienheureux Apôtre Paul aux Corinthiens
@@ -113,10 +113,10 @@ De la première Épître du bienheureux Apôtre Paul aux Corinthiens
 20 Le Christ est ressuscité des morts, le premier parmi ceux qui se sont endormis dans la mort. 
 21 La mort étant venue par un homme, c’est aussi par un homme qu’est venue la résurrection des morts. 
 22 De même, en effet, que tous meurent en Adam, tous aussi revivront dans le Christ. 
-23 Mais chacun à son rang : pour commencer, le Christ, ensuite ceux qui seront au Christ, lors de son Avènement. 
-24 Puis ce sera la fin, lorsqu’il remettra la royauté à Dieu le Père, après avoir détruit toute Principauté, Domination et Puissance. 
+23 Mais chacun à son rang : pour commencer, le Christ, ensuite ceux qui sont au Christ, qui ont cru lors de son avènement.
+24 Puis ce sera la fin, lorsqu’il remettra la royauté à Dieu le Père, après avoir détruit toute principauté, pouvoir et puissance.
 25 Car il faut qu’il règne jusqu’à ce qu’il ait placé tous les ennemis sous ses pieds. 
-26 Le dernier ennemi détruit, c’est la Mort.
+26 Le dernier ennemi qui sera détruit, c’est la mort.
 
 [Lectio3]
 !1 Co 15:53-57
@@ -124,7 +124,7 @@ De la première Épître du bienheureux Apôtre Paul aux Corinthiens
 54 Quand ce qui est mortel aura revêtu l’immortalité, alors se réalisera la parole de l’Écriture : « La mort a été engloutie dans la victoire. 
 55 Où est-elle, ô Mort, ta victoire ? Où est-il, ô Mort, ton aiguillon ? » 
 56 L’aiguillon de la mort, c’est le péché ; la puissance du péché, c’est la Loi. 
-57 Grâce soit donc à Dieu, qui nous donne la victoire par notre Seigneur Jésus-Christ !
+57 Grâce soit donc à Dieu, qui nous a donné la victoire par notre Seigneur Jésus-Christ !
 
 [Responsory4]
 R. Le Seigneur a aimé la fille de Jérusalem, parée de colliers :
@@ -133,9 +133,9 @@ V. La reine s’est tenue debout à votre droite, dans un vêtement d’or, couv
 R. Et les filles de Sion, la voyant, l’ont proclamée la plus heureuse, disant : C’est un parfum répandu que votre nom.
 
 [Lectio6]
-Des Actes du Pape Pie XII
+Des Actes du pape Pie XII
 _
-L’Église universelle a, tout au long des siècles, manifesté sa foi dans l’Assomption corporelle de la bienheureuse vierge Marie et les Évêques du monde entier ont demandé, dans un accord presque unanime, que soit définie comme dogme de la foi divine et catholique cette vérité basée sur les saintes Écritures, profondément enracinée dans le cœur des fidèles et en parfaite harmonie avec les autres vérités révélées. Aussi, le Souverain Pontife Pie XII, accédant aux vœux de l’Église entière, a décidé de proclamer solennellement ce privilège de la bienheureuse vierge Marie. C’est pourquoi le 1er novembre de l’année du grand jubilé 1950, à Rome, sur la place Saint-Pierre, entouré d’une assemblée nombreuse de cardinaux de la sainte Église romaine, et d’Évêques venus même de régions lointaines, en présence d’une multitude immense de fidèles, aux applaudissements du monde catholique tout entier, il proclama de sa parole infaillible l’Assomption corporelle de la bienheureuse vierge Marie au ciel en ces termes : « Après avoir maintes fois adressé à Dieu nos prières suppliantes, après avoir invoqué la lumière de l’Esprit de vérité, pour la gloire du Dieu tout puissant qui a daigné accorder à la vierge Marie les largesses de sa particulière bienveillance, pour l’honneur de son Fils, roi immortel des siècles et vainqueur du péché et de la mort, pour augmenter la gloire de son auguste Mère et pour la joie et l’allégresse de toute l’Église, par l’autorité de notre Seigneur Jésus-Christ, des bienheureux Apôtres Pierre et Paul et par la Nôtre, Nous le proclamons, déclarons et définissons : l’Assomption en corps et en âme dans la gloire céleste de l’immaculée Mère de Dieu, toujours vierge, Marie, à la fin du cours de sa vie terrestre, est un dogme divinement révélé. »
+L’Église universelle a, tout au long des siècles, manifesté sa foi dans l’Assomption corporelle de la bienheureuse vierge Marie et les évêques du monde entier ont demandé, dans un accord presque unanime, que soit définie comme dogme de la foi divine et catholique cette vérité basée sur les saintes Écritures, profondément enracinée dans le cœur des fidèles et en parfaite harmonie avec les autres vérités révélées. Aussi, le souverain pontife Pie XII, accédant aux vœux de l’Église entière, a décidé de proclamer solennellement ce privilège de la bienheureuse vierge Marie. C’est pourquoi le 1er novembre de l’année du grand jubilé 1950, à Rome, sur la place Saint-Pierre, entouré d’une assemblée nombreuse de cardinaux de la sainte Église romaine, et d’évêques venus même de régions lointaines, en présence d’une multitude immense de fidèles, aux applaudissements du monde catholique tout entier, il proclama de sa parole infaillible l’Assomption corporelle de la bienheureuse vierge Marie au ciel en ces termes : « Après avoir maintes fois adressé à Dieu nos prières suppliantes, après avoir invoqué la lumière de l’Esprit de vérité, pour la gloire du Dieu tout puissant qui a daigné accorder à la vierge Marie les largesses de sa particulière bienveillance, pour l’honneur de son Fils, roi immortel des siècles et vainqueur du péché et de la mort, pour augmenter la gloire de son auguste Mère et pour la joie et l’allégresse de toute l’Église, par l’autorité de notre Seigneur Jésus-Christ, des bienheureux Apôtres Pierre et Paul et par la Nôtre, Nous le proclamons, déclarons et définissons : l’Assomption en corps et en âme dans la gloire céleste de l’immaculée Mère de Dieu, toujours Vierge, Marie, à la fin du cours de sa vie terrestre, est un dogme divinement révélé. »
 
 [Lectio7]
 Lecture du saint Évangile selon saint Luc
@@ -195,7 +195,7 @@ Ainsi soit-il.
 Ant. Quelle est celle-ci * qui s’avance comme l’aurore se levant, belle comme la lune, pure comme le soleil, terrible comme une armée rangée en bataille ?
 _
 V. La sainte Mère de Dieu a été élevée.
-R. Au-dessus des chœurs des Anges dans le royaume céleste.
+R. Au-dessus des chœurs des anges dans le royaume céleste.
 _
 $Oremus
 Dieu éternel et tout-puissant, Vous avez élevé, en son corps et en son âme, à la gloire du ciel, Marie, la Vierge immaculée, mère de votre Fils : faites, nous Vous en prions, que, sans cesse tendus vers les choses d’en-haut, nous méritions d’avoir part à sa gloire.
@@ -214,3 +214,7 @@ $Deo gratias
 !Jdt 15:10
 v. Vous êtes la gloire de Jérusalem, Vous êtes la joie d’Israël, Vous êtes l’honneur de notre peuple.
 $Deo gratias
+
+[Ant 3]
+@Sancti/08-15t
+

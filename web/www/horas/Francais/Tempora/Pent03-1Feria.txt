@@ -1,8 +1,8 @@
 [Officium]
-Feria secunda infra Hebdomadam III post Octavam Pentecostes
+Lundi de la 3e semaine après l’Octave de la Pentecôte
 
 [Responsory1_]
-R. Souvenez-vous, Seigneur, de votre alliance, et dites à l’Ange exterminateur : “Que ta main s’arrête désormais”, 
+R. Souvenez-vous, Seigneur, de votre alliance, et dites à l’ange exterminateur : “Que ta main s’arrête désormais”, 
 * Afin que la terre ne soit pas dévastée, et que vous ne causiez la perte de toute âme vivante.
 V. C’est moi qui ai péché, moi qui ai agi de façon inique ; ceux-là sont des brebis, qu’ont-ils fait ? Que s’éloigne votre fureur, Seigneur, de votre peuple,
 R. Afin que la terre ne soit pas dévastée, et que vous ne causiez la perte de toute âme vivante.
@@ -23,3 +23,10 @@ V. Regardez, Seigneur, de votre sanctuaire et du haut de votre habitation des ci
 R. Sur cette maison, jour et nuit.
 &Gloria
 R. Sur cette maison, jour et nuit.
+
+[Responsory1C]
+R. David pleura Saül et ses fils d’une grande lamentation, et dit : Comment sont tombés les vaillants dans la bataille,
+* Et ont péri les armes de guerre ! Nobles d’Israël, pleurez.
+V. Montagnes de Gelboé, que ni rosée ni pluie ne descendent sur vous, où sont tombés tant de blessés :
+R. Et ont péri les armes de guerre ! Nobles d’Israël, pleurez.
+

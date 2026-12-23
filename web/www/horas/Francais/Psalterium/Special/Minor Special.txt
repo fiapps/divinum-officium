@@ -44,7 +44,7 @@ $Deo gratias
 
 [Dominica NonaOP]
 !1 Jn 5:7
-v. Il y en a trois qui rendent témoignage dans le ciel : le Père, le Verbe, et l’Esprit-Saint, et ces trois sont un.
+v. Il y en a trois qui rendent témoignage dans le ciel : le Père, le Verbe, et l’Esprit Saint, et ces trois sont un.
 $Deo gratias
 
 [Responsory breve Dominica Nona]
@@ -67,7 +67,7 @@ $Deo gratias
 [Responsory breve Feria Tertia]
 R.br. Guérissez mon âme, * Car j’ai péché contre Vous.
 R. Guérissez mon âme, * Car j’ai péché contre Vous.
-V. J’ai dit : Seigneur, ayez pitié de moi
+V. J’ai dit : Seigneur, ayez pitié de moi.
 R. Car j’ai péché contre Vous.
 &Gloria
 R. Guérissez mon âme, * Car j’ai péché contre Vous.
@@ -104,13 +104,13 @@ R. Délivrez-moi, Seigneur, * Et ayez pitié de moi.
 
 [Adv Tertia]
 !Jr 23:5
-v. Voici, les jours viennent, dit le Seigneur, et Je susciterai un Germe juste ; un Roi régnera et sera sage, et Il pratiquera l’équité et la justice dans le pays.
+v. Voici, les jours viennent, dit le Seigneur, et Je susciterai à David un Germe juste ; un Roi régnera et sera sage, et Il pratiquera l’équité et la justice dans le pays.
 $Deo gratias
 
 [Responsory breve Adv Tertia]
 R.br. Venez nous délivrer, * Seigneur, Dieu des vertus.
 R. Venez nous délivrer, * Seigneur, Dieu des vertus.
-V. Montrez- nous votre face, et nous serons sauvés.
+V. Montrez-nous votre face, et nous serons sauvés.
 R. Seigneur, Dieu des vertus.
 &Gloria
 R. Venez nous délivrer, * Seigneur, Dieu des vertus.
@@ -217,7 +217,7 @@ R. D’un bouclier.
 R. Sa vérité t’entourera * D’un bouclier.
 
 [Versum Quad Nona]
-V. Dieu a ordonné à ses Anges.
+V. Dieu a ordonné à ses anges.
 R. De te garder dans toutes tes voies.
 
 [Quad5 Tertia_]
@@ -243,7 +243,7 @@ R. Et mon unique de la main du chien.
 
 [Quad5 Sexta_]
 !Jr 17:18
-v. Que ceux qui me persécutent soient confondus, et que je ne sois pas confondu moi-même ; qu’ils aient peur, et que je n’aie pas peur ; faites venir sur eux le jour du malheur, et brisez-les d’un double brisement.
+v. Que ceux qui me persécutent soient confondus, et que je ne sois pas confondu moi-même ; qu’ils aient peur, et que je n’aie pas peur ; faites venir sur eux le jour du malheur, et brisez-les d’un double brisement, Seigneur notre Dieu.
 $Deo gratias
 
 [Responsory breve Quad5 Sexta]
@@ -369,7 +369,7 @@ Dans les siècles des siècles.
 Ainsi soit-il.
 
 [Hymnus Tertia]
-v. Esprit-Saint, substance unique
+v. Esprit Saint, substance unique
 Avec le Père et le Fils,
 Daignez à cette heure, descendre en nous
 Et vous répandre dans nos cœurs.
@@ -453,6 +453,8 @@ $Deo gratias
 R.br. Entre vos mains, Seigneur, * Je remets mon esprit.
 R. Entre vos mains, Seigneur, * Je remets mon esprit.
 V. C’est vous qui nous avez rachetés, Seigneur, Dieu de vérité.
+(sed rubrica Ordo Praedicatorum dicitur)
+V. C’est vous qui m’avez racheté, Seigneur, Dieu de vérité.
 R. Je remets mon esprit.
 &Gloria1
 R. Entre vos mains, Seigneur, * Je remets mon esprit.
@@ -463,3 +465,234 @@ R. Sous l’ombre de vos ailes, protégez-nous.
 
 [Ant 4]
 Sauvez-nous, * Seigneur, durant la veille, gardez-nous durant le sommeil ; afin que nous puissions veiller avec Jésus-Christ, et que nous reposions dans la paix.
+
+[Ant 4 Asc]
+Alléluia. Le Christ montant dans les hauteurs, alléluia, a emmené captive la captivité, alléluia, alléluia.
+
+[Ant 4 Pasch]
+Alléluia. Le Seigneur est ressuscité, alléluia, comme Il vous l’avait dit, alléluia, alléluia.
+
+[Ant 4 Pent]
+Alléluia. L’Esprit Paraclet, alléluia, vous enseignera toutes choses, alléluia, alléluia.
+
+[Ant 4 Quad]
+Veillez sur nous, * Sauveur éternel, de peur que le tentateur rusé ne nous surprenne ; car Vous êtes devenu notre secours éternel.
+
+[Ant 4 Quad3]
+Au milieu de la vie, nous sommes dans la mort : qui chercher pour secours, sinon Vous, Seigneur, justement irrité à cause de nos péchés ? * Dieu saint, Dieu fort, saint et miséricordieux Sauveur, ne nous livrez pas à la mort amère.
+V. Ne nous rejetez pas au temps de la vieillesse ; quand nos forces déclineront, ne nous abandonnez pas, Seigneur. Dieu saint, Dieu fort, saint et miséricordieux Sauveur, ne nous livrez pas à la mort amère.
+
+[Ant 4 Quad5]
+Ô Roi glorieux au milieu de vos saints, toujours digne de louanges et pourtant ineffable : Vous êtes en nous, Seigneur, et votre saint Nom a été invoqué sur nous ; ne nous abandonnez pas, notre Dieu, afin qu’au jour du jugement Vous daigniez nous placer parmi vos saints et vos élus, ô Roi béni.
+
+[Hymnus Completorium Asc] (rubrica Ordo Praedicatorum)
+@:Hymnus Completorium Pasch:1-20
+Soyez notre joie,
+Vous qui serez notre récompense ;
+Qu’en Vous soit notre gloire
+Dans tous les siècles des siècles.
+_
+* Gloire à Vous, Seigneur,
+Qui montez au-dessus des astres,
+Avec le Père et le Saint-Esprit,
+Dans les siècles éternels.
+Ainsi soit-il.
+
+[Hymnus Completorium Pasch] (rubrica Ordo Praedicatorum)
+v. Ô Jésus, notre Rédemption,
+Notre amour et notre désir,
+Dieu, Créateur de toutes choses,
+Fait homme à la fin des temps,
+_
+Quelle miséricorde Vous a donc vaincu,
+Pour que Vous preniez sur Vous nos crimes
+Et souffriez une mort cruelle
+Afin de nous arracher à la mort ?
+_
+Vous avez pénétré dans les prisons des enfers,
+Vous avez racheté Vos captifs ;
+Victorieux, dans la splendeur de Votre triomphe,
+Vous siégez à la droite du Père.
+_
+Que cette même miséricorde Vous presse
+De triompher de nos maux par Votre pardon,
+Et, comblant nos désirs,
+De nous rassasier de la vue de Votre Face.
+_
+Nous Vous en supplions, Créateur de toutes choses,
+Dans cette joie pascale,
+Défendez Votre peuple
+Contre tous les assauts de la mort.
+_
+* Gloire à Vous, Seigneur,
+Qui êtes ressuscité d’entre les morts,
+Avec le Père et le Saint-Esprit,
+Dans les siècles éternels.
+Ainsi soit-il.
+
+[Hymnus Completorium Pent] (rubrica Ordo Praedicatorum)
+@:Hymnus Completorium Pasch:1-20
+Ces cœurs récemment consacrés,
+Vous les avez remplis de Votre grâce ;
+Pardonnez-nous maintenant nos péchés,
+Et donnez-nous des jours paisibles.
+_
+* Louange au Père et au Fils,
+Ainsi qu’au saint Paraclet ;
+Et que le Fils nous envoie
+Le don du Saint-Esprit.
+Ainsi soit-il.
+
+[Hymnus Completorium Quad]
+Ô Christ, qui êtes la lumière et le jour,
+Vous dissipez les ténèbres de la nuit ;
+Nous Vous croyons Lumière née de la Lumière,
+Vous qui annoncez la bienheureuse lumière.
+_
+Nous Vous en supplions, Seigneur très saint,
+Défendez-nous durant cette nuit ;
+Qu’en Vous nous trouvions notre repos,
+Accordez-nous une nuit paisible.
+_
+Qu’un lourd sommeil ne nous accable point,
+Que l’ennemi ne nous surprenne point,
+Et que la chair, consentant à ses séductions,
+Ne nous rende coupables à Vos yeux.
+_
+Que nos yeux se livrent au sommeil,
+Mais que notre cœur veille toujours auprès de Vous ;
+Que Votre droite protège
+Vos serviteurs qui Vous aiment.
+_
+Ô notre Défenseur, jetez les yeux sur nous,
+Repoussez ceux qui nous tendent des pièges ;
+Gouvernez Vos serviteurs,
+Que Vous avez rachetés au prix de Votre Sang.
+_
+Souvenez-Vous de nous, Seigneur,
+Accablés sous le poids de ce corps ;
+Vous qui êtes le Défenseur de notre âme,
+Venez à notre secours, Seigneur.
+_
+Daignez nous l’accorder, Père tout-puissant,
+Par Jésus-Christ, Notre-Seigneur,
+Qui règne éternellement avec Vous
+Dans l’unité du Saint-Esprit.
+Ainsi soit-il.
+
+[Hymnus Completorium Quad5]
+@:Hymnus Completorium Quad
+
+[Responsory Completorium OP Quad]
+R. En paix, tout ensemble, * Je dormirai et me reposerai.
+V. Si je donne le sommeil à mes yeux et l’assoupissement à mes paupières.
+R. Je dormirai et me reposerai.
+&Gloria1
+R. En paix, tout ensemble, * Je dormirai et me reposerai.
+
+[Responsory Pasch NonaC_]
+V. Ils reconnurent le Seigneur, alléluia.
+R. À la fraction du pain, alléluia.
+
+[Responsory Pasch NonaM]
+@:Versum Pasch Sexta
+(sed rubrica cisterciensis)
+@:Responsory Pasch NonaC_
+
+[Responsory Quad TertiaC_]
+V. Il dira au Seigneur : Vous êtes mon soutien et mon refuge.
+R. Mon Dieu, j’espérerai en Lui.
+
+[Responsory Quad TertiaM]
+@:Responsory Quad TertiaM_
+(sed rubrica cisterciensis)
+@:Responsory Quad TertiaC_
+
+[Responsory Quad TertiaOP]
+R. Ô Dieu, faites-moi partager le sort de tous ceux qui Vous craignent.
+* Et de ceux qui gardent vos commandements.
+V. Regardez vers moi, et ayez pitié de moi, selon votre justice envers ceux qui aiment votre nom.
+R. Et de ceux qui gardent vos commandements.
+&Gloria
+R. Ô Dieu, faites-moi partager le sort de tous ceux qui Vous craignent.
+_
+V. Il dira au Seigneur : Vous êtes mon soutien.
+R. Et mon refuge, mon Dieu.
+
+[Responsory Quad3 TertiaOP]
+R. Il m’est bon, Seigneur, que Vous m’ayez humilié.
+* La loi de votre bouche m’est plus précieuse que des milliers de pièces d’or et d’argent.
+V. Vos mains m’ont fait et façonné ; donnez-moi l’intelligence afin que j’apprenne vos commandements.
+R. La loi de votre bouche m’est plus précieuse que des milliers de pièces d’or et d’argent.
+&Gloria
+R. Il m’est bon, Seigneur, que Vous m’ayez humilié.
+_
+@:Responsory Quad TertiaOP:8-9
+
+[Responsory Quad5 SextaC_]
+V. Des témoins iniques * se sont levés contre Moi.
+R. Et l’iniquité s’est menti à elle-même.
+
+[Responsory Quad5 SextaM]
+@:Versum Quad5 Tertia
+(sed rubrica cisterciensis)
+@:Responsory Quad5 SextaC_
+
+[Responsory Quad5 TertiaC_]
+V. Ils se sont partagé Mes vêtements.
+R. Et ils ont tiré ma robe au sort.
+
+[Responsory Quad5 TertiaM]
+@:Responsory Quad5 TertiaM_
+(sed rubrica cisterciensis)
+@:Responsory Quad5 TertiaC_
+
+[Responsory breve Pasch Tertia]
+@:Responsory breve Pasch Tertia_
+(sed rubrica praedicatorum)
+@:Responsory breve Pasch TertiaOP_
+
+[Responsory breve Pasch TertiaOP_]
+R.br. Le Seigneur est ressuscité, * Alléluia, alléluia.
+R. Le Seigneur est ressuscité, * Alléluia, alléluia.
+V. Comme Il vous l’avait dit.
+R. Alléluia, alléluia.
+&Gloria
+R. Le Seigneur est ressuscité, * Alléluia, alléluia.
+
+[Responsory breve Quad5 NonaOP]
+R. Les princes m’ont persécuté sans cause, et mon cœur a tremblé devant vos paroles.
+* Je me réjouirai de vos paroles.
+V. Comme celui qui trouve un riche butin. Je me réjouirai de vos paroles.
+R. Les princes m’ont persécuté sans cause, et mon cœur a tremblé devant vos paroles.
+
+[Responsory breve Quad5 Nona_]
+R.br. Ne perdez pas avec les impies, * Ô Dieu, mon âme.
+R. Ne perdez pas avec les impies, * Ô Dieu, mon âme.
+V. Ni ma vie avec les hommes de sang.
+R. Ô Dieu, mon âme.
+&Gloria
+R. Ne perdez pas avec les impies, * Ô Dieu, mon âme.
+
+[Responsory breve Quad5 Sexta_]
+R.br. De la gueule du lion * Délivrez-moi, Seigneur.
+R. De la gueule du lion * Délivrez-moi, Seigneur.
+V. Et des cornes du buffle, délivrez ma faiblesse.
+R. Délivrez-moi, Seigneur.
+&Gloria
+R. De la gueule du lion * Délivrez-moi, Seigneur.
+
+[Responsory breve Quad5 TertiaOP]
+@:Responsory breve Quad5 Tertia_:2-3 s/\* // s/V\./*/
+V. Sauvez-moi de la gueule du lion, et ma faiblesse des cornes des licornes :
+@:Responsory breve Quad5 Tertia_:3 s/V.//
+@:Responsory breve Quad5 Tertia_:2 s/\* //
+
+[Responsory breve Quad5 Tertia_]
+R.br. Arrachez au glaive, * Ô Dieu, mon âme.
+R. Arrachez au glaive, * Ô Dieu, mon âme.
+V. Et ma vie de l’atteinte du Chien.
+R. Ô Dieu, mon âme.
+&Gloria
+R. Arrachez au glaive, * Ô Dieu, mon âme.
+

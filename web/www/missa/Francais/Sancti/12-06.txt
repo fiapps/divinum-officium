@@ -1,5 +1,5 @@
 [Officium]
-St Nicolas Evêque et Confesseur
+S. Nicolas Evêque et Confesseur
 
 [Introitus]
 !Eccli 45:30
@@ -24,9 +24,6 @@ Mes Frères : Souvenez-vous de vos guides, qui vous ont prêché la parole de Di
 V. L’ennemi n’aura jamais l’avantage sur lui et le fils d’iniquité ne pourra lui nuire. Alléluia, alléluia.
 !Ps 91:13.
 Le juste fleurira comme le palmier, et il se multipliera comme le cèdre du Liban. Alléluia.
-
-[Evangelium]
-@Commune/C4:Evangelium
 
 [Offertorium]
 !Ps 88:25

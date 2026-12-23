@@ -4,6 +4,14 @@ In Festis Beatae Mariae Virginis
 [Missa]
 Salve Sancta Parens
 
+[Rule]
+Psalmi Dominica
+Antiphonas horas
+Doxology=Nat
+Gloria
+Credo
+Prefatio=Maria=Feast
+
 [Ant VesperaBMV]
 His left hand is under my head, * and his right hand doth embrace me.;;112
 O Holy Mother of God, thou art become beautiful * and gentle in thy gladness.;;147
@@ -88,13 +96,13 @@ To Father and to Paraclete.
 Amen.
 
 [Ant MatutinumBMV]
-Blessed art thou among women, * and blessed is the fruit of thy womb.;;8
-O Holy Mother of God * thou hast yielded a pleasant odor like the best myrrh.;;18
-Sing for us again and again before this maiden's bed * the tender idylls of the play.;;23
-O Holy Mother of God * all we who dwell in thee are in gladness.;;86
-Joy to thee, * O Virgin Mary, thou hast trampled down all the heresies in the whole world.;;95
-Holy Virgin, my praise by thee accepted be; * give me strength against thine enemies.;;96
-After thy delivery thou still remainest a virgin; * undefiled Mother of God, pray for us.;;97
+Blessed art thou among women, * and blessed is the fruit of thy womb.
+O Holy Mother of God * thou hast yielded a pleasant odor like the best myrrh.
+Sing for us again and again before this maiden's bed * the tender idylls of the play.
+O Holy Mother of God * all we who dwell in thee are in gladness.
+Joy to thee, * O Virgin Mary, thou hast trampled down all the heresies in the whole world.
+Holy Virgin, my praise by thee accepted be; * give me strength against thine enemies.
+After thy delivery thou still remainest a virgin; * undefiled Mother of God, pray for us.
 
 [Lectio1]
 Lesson from the book of Proverbs
@@ -301,7 +309,7 @@ V. Still a virgin, you brought forth God and man; and after childbirth you remai
 V. O Mother of God, intercede for us.
 
 [Evangelium]
-Continuation + of the Holy Gospel according to Luke
+Continuation ++ of the Holy Gospel according to Luke
 !Luke 11:27-28
 At that time, as Jesus was speaking to the multitudes, a certain woman from the crowd lifted up her voice and said to Him, Blessed is the womb that bore You, and the breasts that nursed You. But He said, Rather, blessed are they who hear the word of God and keep it.
 

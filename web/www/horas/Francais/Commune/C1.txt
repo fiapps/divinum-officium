@@ -78,15 +78,15 @@ Et à jamais dans tous les siècles.
 Amen.
 
 [Ant Matutinum]
-Dans toute la terre, * leur voix s’est répandue, et leurs paroles jusqu’aux confins du monde.;;18
-Les justes ont crié, * et le Seigneur les a exaucés.;;33
-Vous les établirez * princes sur toute la terre ; ils se souviendront de votre nom, Seigneur.;;44
-Les princes du peuple * se sont réunis au Dieu d’Abraham.;;46
-Vous avez donné un héritage * à ceux qui craignent votre nom, Seigneur.;;60
-Ils ont annoncé * les œuvres de Dieu, et ils ont compris les choses qu’il a faites.;;63
-Elle sera élevée * la puissance des justes. Alléluia.;;74
-Une lumière s’est levée * pour le juste, alléluia : une joie pour les hommes droits de cœur. Alléluia.;;96
-Ils gardaient * les témoignages du Seigneur et ses préceptes. Alléluia.;;98
+Dans toute la terre, * leur voix s’est répandue, et leurs paroles jusqu’aux confins du monde.
+Les justes ont crié, * et le Seigneur les a exaucés.
+Vous les établirez * princes sur toute la terre ; ils se souviendront de votre nom, Seigneur.
+Les princes du peuple * se sont réunis au Dieu d’Abraham.
+Vous avez donné un héritage * à ceux qui craignent votre nom, Seigneur.
+Ils ont annoncé * les œuvres de Dieu, et ils ont compris les choses qu’il a faites.
+Elle sera élevée * la puissance des justes, alléluia.
+Une lumière s’est levée * pour le juste, alléluia : une joie pour les hommes droits de cœur, alléluia.
+Ils gardaient * les témoignages du Seigneur et ses préceptes, alléluia.
 
 [Nocturn 2 Versum]
 V. Vous les établirez princes sur toute la terre.
@@ -94,7 +94,7 @@ R. Ils se souviendront de votre nom, Seigneur.
 
 [Nocturn 3 Versum]
 V. Vos amis ont été grandement honorés, ô Dieu.
-R. Leur puissance a été puissamment affermie.
+R. Leur principauté a été grandement affermie.
 
 [Lectio1]
 De la première Épître du bienheureux Apôtre Paul aux Corinthiens
@@ -113,10 +113,10 @@ R. Soyez donc prudents comme les serpents, et simple, comme les colombes.
 
 [Lectio2]
 !1 Co 4:6-9
-6 Au reste, mes frères, j’ai personnifié ces choses en moi et en Apollos à cause de vous, afin que vous appreniez, par notre exemple, à ne pas, contrairement à ce que je vous ai écrit, vous enfler d’orgueil l’un contre l’autre pour autrui. 
+6 Au reste, mes frères, j’ai personnifié ces choses en moi et en Apollos à cause de vous, afin que vous appreniez, par notre exemple, à ne pas, au-delà de ce qui est écrit, vous enfler d’orgueil l’un contre l’autre pour autrui.
 7 Car qui te distingue ? Et qu’as-tu que tu n’aies reçu ? Que si tu l’as reçu, pourquoi t’en glorifies-tu, comme si tu ne l’avais pas reçu ? 
 8 Déjà vous êtes rassasiés, déjà vous êtes riches, vous régnez sans nous ; et plaise à Dieu que vous régniez en effet, afin que nous régnions avec vous. 
-9 Car il me semble que Dieu nous a présentés, nous, comme les derniers des Apôtres, comme destinés à la mort, puisque nous sommes donnés en spectacle au monde, aux anges et aux hommes.
+9 Car il me semble que Dieu nous a présentés, nous les Apôtres, comme les derniers, comme destinés à la mort, puisque nous sommes donnés en spectacle au monde, aux anges et aux hommes.
 
 [Responsory2]
 R. Prenez mon joug sur vous, dit le Seigneur, et apprenez de moi que je suis doux et humble de cœur :
@@ -127,10 +127,10 @@ R. Car mon joug est doux, et mon fardeau léger.
 [Lectio3]
 !1 Co 4:10-15
 10 Nous sommes, nous, insensés à cause du Christ, mais vous, vous êtes sages dans le Christ. Nous sommes faibles et vous forts ; vous êtes honorés, mais nous méprisés. 
-11 Jusqu’à cette heure, nous souffrons et la faim et la soif, nous sommes nus, déchirés à coups de poing, et nous n’avons pas de demeure stable. 
+11 Jusqu’à cette heure, nous souffrons et la faim et la soif, nous sommes nus, frappés à coups de poing, et nous n’avons pas de demeure stable.
 12 Nous nous fatiguons, travaillant de nos mains. On nous maudit, et nous bénissons ; on nous persécute, et nous le supportons ;
 13 on nous blasphème, et nous prions ; nous sommes devenus jusqu’à présent comme les ordures du monde et les balayures rejetées de tous.
-14 Ce n’est point pour vous donner de la confusion que j’écris ceci, mais je vous avertis comme mes fils très chers. 
+14 Ce n’est point pour vous faire honte que j’écris ceci, mais je vous avertis comme mes fils très chers.
 15 Car, eussiez-vous dix mille maîtres dans le Christ, vous n’avez cependant pas plusieurs pères, puisque c’est moi qui, par l’Évangile, vous ai engendrés en Jésus-Christ.
 
 [Responsory3]
@@ -147,7 +147,7 @@ Sermon de saint Grégoire, Pape
 Il est écrit : « L’Esprit du Seigneur a orné les cieux. » Les ornements des cieux sont les vertus des prédicateurs de l’Évangile. Ces ornements, saint Paul les énumère en ces termes : « À l’un est donnée par l’Esprit la parole de sagesse ; à un autre la parole de science, selon le même Esprit ; à un autre la foi, par le même Esprit ; à un autre, la grâce de guérir par le même Esprit ; à un autre, la vertu d’opérer des miracles ; à un autre, la prophétie ; à un autre, le discernement des esprits ; à un autre, le don des langues diverses ; à un autre, l’interprétation des discours. Or, tous ces dons, c’est le seul et même Esprit qui les opère, les distribuant à chacun comme il veut. »
 
 [Responsory4]
-R. Je vis des hommes assemblés, ayant des vêtements splendides, et l’Ange du Seigneur me parla, disant :
+R. Je vis des hommes assemblés, ayant des vêtements splendides, et l’ange du Seigneur me parla, disant :
 * Ceux-ci sont des hommes saints, devenus les amis de Dieu.
 V. Je vis un ange de Dieu, fort, et volant au milieu du ciel, il criait d’une voix puissante et proclamait.
 R. Ceux-ci sont des hommes saints, devenus les amis de Dieu.
@@ -162,7 +162,7 @@ V. Lorsque les hommes vous haïront, vous éloigneront, vous injurieront, et rej
 R. Réjouissez-vous et tressaillez de joie, car votre récompense est grande dans les cieux.
 
 [Lectio6]
-Quelle était, avant qu’il reçût le Saint-Esprit, la faiblesse et la crainte du Pasteur de l’Église dont nous entourons le tombeau sacré, la servante qui se tenait à la porte du grand-prêtre nous le dira si nous l’interrogeons. Tremblant à la voix d’une femme, Pierre a renié la vie par crainte de la mort. Il a renié son Maître avant qu’il fût élevé de terre, tandis que le larron a confessé sa divinité en le voyant suspendu à la croix. Or, cet homme si lâche, comment se comporte-t-il, après la venue de l’Esprit-Saint ? Nous allons l’apprendre. Les princes des prêtres et les anciens du peuple sont réunis en conseil. Après avoir fait battre de verges les Apôtres Pierre et Jean, ils leur intiment l’ordre de ne plus jamais parler au nom de Jésus. Pierre répond avec une autorité que rien ne saurait ébranler : « Il faut obéir à Dieu plutôt qu’aux hommes. »
+Quelle était, avant qu’il reçût le Saint-Esprit, la faiblesse et la crainte du pasteur de l’Église dont nous entourons le tombeau sacré, la servante qui se tenait à la porte du grand prêtre nous le dira si nous l’interrogeons. Tremblant à la voix d’une femme, Pierre a renié la vie par crainte de la mort. Il a renié son Maître avant qu’il fût élevé de terre, tandis que le larron a confessé sa divinité en le voyant suspendu à la croix. Or, cet homme si lâche, comment se comporte-t-il, après la venue de l’Esprit Saint ? Nous allons l’apprendre. Les princes des prêtres et les anciens du peuple sont réunis en conseil. Après avoir fait battre de verges les Apôtres Pierre et Jean, ils leur intiment l’ordre de ne plus jamais parler au nom de Jésus. Pierre répond avec une autorité que rien ne saurait ébranler : « Il faut obéir à Dieu plutôt qu’aux hommes. »
 
 [Responsory6]
 R. Ceux-ci sont des triomphateurs et des amis de Dieu ; méprisant les ordres des princes, ils ont mérité d’éternelles récompenses :
@@ -178,7 +178,7 @@ Lecture du saint Évangile selon saint Matthieu
 En ce temps-là : Pierre dit à Jésus : Et nous, voici que nous avons tout quitté pour vous suivre : qu’y aura-t-il donc pour nous ? Et le reste.
 _
 Homélie de saint Jérôme, Prêtre
-!Livre 3 sur S. Matthieu, chapitre 19
+!livre 3 sur S. Matthieu, chapitre 19
 Confiance admirable ! Pierre était pêcheur, il était loin d’être riche, il gagnait sa vie par le travail de ses mains, et cependant il dit avec la plus grande assurance : « Nous avons tout quitté. » Et, comme tout quitter ne suffit pas, il ajoute ce qui est parfait : « Et nous vous avons suivi. » Nous avons fait ce que vous avez commandé, que nous donnerez-vous en récompense ? Jésus leur répondit : « Je vous dis en vérité que pour vous qui m’avez suivi, lorsqu’au temps de la régénération le Fils de l’homme sera assis sur le trône de sa gloire, vous serez aussi assis sur douze trônes et vous jugerez les douze tribus d’Israël. » Le Sauveur ne dit pas : « vous qui avez tout quitté », car cela le philosophe Cratès l’a fait, et une foule d’autres ont méprisé les richesses, mais il dit : « vous qui m’avez suivi », ce qui est le propre des Apôtres et des fidèles.
 
 [Responsory7]
@@ -219,12 +219,12 @@ Vous qui avez quitté * tout et qui m’avez suivi, vous recevrez le centuple et
 v. Les Apôtres sortirent du sanhédrin, joyeux d’avoir été jugés dignes de souffrir des opprobres pour le nom de Jésus.
 
 [Responsory Breve Tertia]
-R.br. Dans toute la terre, * leur voix s’est répandue.
-R. Dans toute la terre, * leur voix s’est répandue.
+R.br. Dans toute la terre * Leur voix s’est répandue.
+R. Dans toute la terre * Leur voix s’est répandue.
 V. Et leurs paroles jusqu’aux confins du monde.
 R. Leur voix s’est répandue.
 &Gloria
-R. Dans toute la terre, * leur voix s’est répandue.
+R. Dans toute la terre * Leur voix s’est répandue.
 
 [Capitulum Sexta]
 !Ac 5:12
@@ -240,12 +240,12 @@ R. Sur toute la terre.
 R. Vous les établirez princes * Sur toute la terre.
 
 [Responsory Breve Nona]
-R.br. Ils ont été grandement honorés * Vos amis, Ô Dieu.
-R. Ils ont été grandement honorés * Vos amis, Ô Dieu.
-V. Leur puissance a été puissamment affermie.
-R. Vos amis, Ô Dieu.
+R.br. Ils ont été grandement honorés * Vos amis, ô Dieu.
+R. Ils ont été grandement honorés * Vos amis, ô Dieu.
+V. Leur principauté a été grandement affermie.
+R. Vos amis, ô Dieu.
 &Gloria
-R. Ils ont été grandement honorés * Vos amis, Ô Dieu.
+R. Ils ont été grandement honorés * Vos amis, ô Dieu.
 
 [Ant Vespera 3]
 Le Seigneur a juré * il ne s’en repentira point : vous êtes prêtre pour l’éternité.;;109
@@ -255,7 +255,7 @@ Allant, ils allaient * et pleuraient, jetant leurs semences.;;125
 Elle a été puissamment affermie, * leur puissance, et ils ont été grandement honorés, vos amis, ô Dieu.;;138
 
 [Ant 3]
-Soyez courageux * dans la guerre ; combattez contre l’ancien serpent, et vous recevrez le royaume éternel. Alléluia.
+Soyez courageux * dans la guerre ; combattez contre l’ancien serpent, et vous recevrez le royaume éternel, alléluia.
 
 [Lectio4 in 2 loco]
 De l’Exposition du quatre-vingt-sixième Psaume par saint Augustin, Évêque d’Hippone
@@ -263,10 +263,10 @@ De l’Exposition du quatre-vingt-sixième Psaume par saint Augustin, Évêque d
 Sa fondation est sur les montagnes saintes ; le Seigneur aime les portes de Sion. » Pourquoi la ville a-t-elle douze fondations, et en elles les noms des Prophètes et des Apôtres de l’Agneau ? Parce que leur autorité est la fondation sur laquelle notre faiblesse repose. Pourquoi sont-elles les portes ? Parce que par elles nous entrons dans le royaume de Dieu, puisqu’ils nous l’ont prêché, et quand nous entrons par leur prédication, nous entrons par le Christ, qui est Lui-même la Porte. Et, alors qu’il est écrit que la ville a douze portes, et, de nouveau, que le Christ est la seule Porte, le Christ est les douze, car Il est en tous les douze et donc douze Apôtres furent choisis. Il y a un grand mystère dans la signification de ce nombre douze : « Vous, dit le Seigneur, vous siégerez sur douze trônes, jugeant les douze tribus d’Israël. »
 
 [Lectio5 in 2 loco]
-Si donc il y a là douze trônes de jugement, Paul, en tant qu’il est le treizième Apôtre, n’a pas où s’asseoir, ni quoi juger. Néanmoins, il a dit de lui-même qu’il jugera non seulement les hommes, mais aussi les Anges. « Ne savez-vous pas, dit-il, que nous jugerons les Anges ? », c’est-à-dire les anges déchus. Alors ils auraient pu lui répondre : Pourquoi te vantes-tu d’être un juge ? Car où est ton siège ? Le Seigneur a dit qu’il y aura douze trônes pour les douze Apôtres. L’un des douze, même Judas, est effectivement tombé, mais saint Matthias est choisi pour prendre sa place, car pour les douze trônes, il y en a encore douze pour y siéger. D’abord, trouve où tu t’assiéras, et ensuite prétends être un juge. Voyons donc ce que signifient ces douze trônes. Par eux est signifié en mystère le monde entier, puisque l’Église sera à travers toute la terre, d’où ce bâtiment est appelé à être construit ensemble dans le Christ.
+Si donc il y a là douze trônes de jugement, Paul, en tant qu’il est le treizième Apôtre, n’a pas où s’asseoir, ni quoi juger. Néanmoins, il a dit de lui-même qu’il jugera non seulement les hommes, mais aussi les anges. « Ne savez-vous pas, dit-il, que nous jugerons les anges ? », c’est-à-dire les anges déchus. Alors ils auraient pu lui répondre : Pourquoi te vantes-tu d’être un juge ? Car où est ton siège ? Le Seigneur a dit qu’il y aura douze trônes pour les douze Apôtres. L’un des douze, même Judas, est effectivement tombé, mais saint Matthias est choisi pour prendre sa place, car pour les douze trônes, il y en a encore douze pour y siéger. D’abord, trouve où tu t’assiéras, et ensuite prétends être un juge. Voyons donc ce que signifient ces douze trônes. Par eux est signifié en mystère le monde entier, puisque l’Église sera à travers toute la terre, d’où ce bâtiment est appelé à être construit ensemble dans le Christ.
 
 [Lectio6 in 2 loco]
-C’est pourquoi il est dit qu’il y aura douze trônes, car de tous les coins viendront des hommes à juger, tout comme il est dit que la ville a douze portes, parce que de tous les coins entreront dans la ville les nations de ceux qui sont sauvés. Ainsi, pas seulement les douze et l’apôtre Paul, mais tous, autant que seront juges, ont part à ces douze trônes, signifiant ainsi qu’ils jugeront tous les hommes, de même que tous ceux qui entrent dans la ville ont part à ses douze portes. Car il y a quatre coins du monde, l’Est, et l’Ouest, et le Nord, et le Sud, dont ces quatre coins sont souvent mentionnés dans les Écritures. Des quatre vents seront rassemblés les élus, comme le dit le Seigneur dans l’Évangile : « Et il enverra ses anges avec un grand son de trompette ; et ils rassembleront ses élus des quatre vents, depuis une extrémité des cieux jusqu’à l’autre. » Ainsi, de tous les coins, l’Église est-elle rassemblée ; et comment sont-ils appelés ? Partout ils sont appelés dans la Trinité, car ils sont appelés d’aucune autre manière que par le baptême en leur Nom du Père, et du Fils, et du Saint-Esprit. Or, quatre multiplié par trois donne douze.
+C’est pourquoi il est dit qu’il y aura douze trônes, car de tous les coins viendront des hommes à juger, tout comme il est dit que la ville a douze portes, parce que de tous les coins entreront dans la ville les nations de ceux qui sont sauvés. Ainsi, pas seulement les douze et l’Apôtre Paul, mais tous, autant que seront juges, ont part à ces douze trônes, signifiant ainsi qu’ils jugeront tous les hommes, de même que tous ceux qui entrent dans la ville ont part à ses douze portes. Car il y a quatre coins du monde, l’Est, et l’Ouest, et le Nord, et le Sud, dont ces quatre coins sont souvent mentionnés dans les Écritures. Des quatre vents seront rassemblés les élus, comme le dit le Seigneur dans l’Évangile : « Et il enverra ses anges avec un grand son de trompette ; et ils rassembleront ses élus des quatre vents, depuis une extrémité des cieux jusqu’à l’autre. » Ainsi, de tous les coins, l’Église est-elle rassemblée ; et comment sont-ils appelés ? Partout ils sont appelés dans la Trinité, car ils sont appelés d’aucune autre manière que par le baptême en leur Nom du Père, et du Fils, et du Saint-Esprit. Or, quatre multiplié par trois donne douze.
 
 [Lectio7 in 2 loco]
 Lecture du saint Évangile selon saint Matthieu
@@ -278,8 +278,19 @@ Homélie de saint Bède le Vénérable, Prêtre
 Parfait est celui-là, qui s’en allant vend tout ce qu’il possède et le donne aux pauvres, puis vient suivre le Christ, car il aura un trésor inépuisable dans les cieux. D’où, sur l’interrogation de Pierre, la bonne parole de Jésus pour de telles gens : En vérité, je vous le dis, vous qui m’avez suivie à la régénération, quand le Fils de l’homme sera assis sur le trône de sa gloire, vous aussi, vous serez assis sur douze trônes, jugeant les douze tribus d’Israël. En effet, il a appris à ceux qui travaillent, dans cette vie, en son nom, à espérer une récompense dans l’autre, c’est-à-dire dans la régénération, puisqu’en ressuscitant, nous aurons été régénérés pour une vie immortelle, nous qui avons été engendrés à une vie caduque et mortelle.
 
 [Lectio8 in 2 loco]
-Et c’est bien juste récompense, que ceux qui auront ici-bas méprisé pour le Christ la gloire de l’humaine grandeur, soient là-haut juges particulièrement glorifiés par le Christ et siègent avec lui, eux que rien n’a pu détourner de suivre ses traces. Mais que personne ne pense cependant que seuls les douze apôtres Matthias ayant été élu à la place du traître Judas seront alors juges pas plus qu’il n’y aura que douze tribus d’Israël à être jugées, autrement la tribu de Lévi, qui est la treizième, resterait non jugée.
+Et c’est bien juste récompense, que ceux qui auront ici-bas méprisé pour le Christ la gloire de l’humaine grandeur, soient là-haut juges particulièrement glorifiés par le Christ et siègent avec lui, eux que rien n’a pu détourner de suivre ses traces. Mais que personne ne pense cependant que seuls les douze Apôtres Matthias ayant été élu à la place du traître Judas seront alors juges pas plus qu’il n’y aura que douze tribus d’Israël à être jugées, autrement la tribu de Lévi, qui est la treizième, resterait non jugée.
 
 [Lectio9 in 2 loco]
-Et Paul, qui est le treizième Apôtre sera-t-il privé du droit de juger, quand lui-même a dit : « Ne savez- vous pas que, devant juger les Anges, nous jugerons plus encore les choses du siècle ? » Car il faut savoir que tous ceux qui, à l’exemple des Apôtres, auront quitté tous leurs biens et auront suivi le Christ, ceux-là viendront avec lui en qualité de juges de même que tout le genre humain sera jugé. En effet, les Écritures usant fréquemment du nombre douze pour signifier l’universalité, les douze trônes des Apôtres désignent la multitude de tous les juges, et les douze tribus d’Israël l’universalité de ceux qui doivent être jugés.
+Et Paul, qui est le treizième Apôtre sera-t-il privé du droit de juger, quand lui-même a dit : « Ne savez- vous pas que, devant juger les anges, nous jugerons plus encore les choses du siècle ? » Car il faut savoir que tous ceux qui, à l’exemple des Apôtres, auront quitté tous leurs biens et auront suivi le Christ, ceux-là viendront avec lui en qualité de juges de même que tout le genre humain sera jugé. En effet, les Écritures usant fréquemment du nombre douze pour signifier l’universalité, les douze trônes des Apôtres désignent la multitude de tous les juges, et les douze tribus d’Israël l’universalité de ceux qui doivent être jugés.
 &teDeum
+
+[HymnusMMatutinumUS]
+Nous Vous en supplions maintenant, ô Rédempteur,
+Daignez admettre en leur compagnie
+Vos humbles serviteurs qui Vous prient,
+Pour les siècles éternels.
+
+[Versum 0]
+V. Vous avez donné un héritage.
+R. À ceux qui craignent votre nom, Seigneur.
+

@@ -1,5 +1,5 @@
 [Officium]
-Sts Félix et Adauctus, Martyrs
+Ss. Félix et Adauctus, Martyrs
 
 [Oratio]
 Nous adressons, Seigneur, de suppliantes prières à votre majesté, à l’effet d’obtenir que, nous donnant dans la fête de vos Saints un continuel sujet de joie, vous nous fassiez aussi trouver dans leurs prières une perpétuelle assistance.
@@ -15,11 +15,6 @@ La Sagesse a rendu aux saints le salaire de leurs travaux, elle les conduisit pa
 Les âmes des Justes sont dans la main de Dieu : et le tourment de la mort ne les touchera pas.
 V. Aux yeux des insensés, ils ont paru mourir : mais ils sont dans la paix. Alléluia, alléluia.
 V. Les justes brilleront et étincelleront éternellement comme les feux qui courent à travers les roseaux. Alléluia.
-
-[Evangelium]
-Sequéntia ++ sancti Evangélii secúndum Lucam.
-!Luc 10:16-20
-En ce temps-là : Jésus dit à ses disciples : Celui qui vous écoute, m’écoute ; celui qui vous méprise, me méprise. Et celui qui me méprise, méprise Celui qui m’a envoyé. Or les soixante-douze revinrent avec joie, disant : Seigneur, les démons même nous sont soumis en votre nom. Et il leur dit : Je voyais Satan tomber du Ciel comme la foudre. Voici que je vous ai donné le pouvoir de fouler aux pieds les serpents, et les scorpions, et toute la puissance de l’ennemi ; et rien ne pourra vous nuire. Cependant, ne vous réjouissez pas de ce que les esprits vous sont soumis ; mais réjouissez-vous de ce que vos noms sont écrits dans les Cieux.
 
 [Offertorium]
 !Ps 31:11

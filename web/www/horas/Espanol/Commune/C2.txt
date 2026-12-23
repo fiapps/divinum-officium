@@ -53,15 +53,15 @@ $Per Dominum
 Al Señor, Rey de los mártires, * Venid, adorémosle.
 
 [Ant Matutinum]
-En la ley del Señor * tuvo puesta su voluntad día y noche.;;1
-Anunciando * los preceptos del Señor, fue admitido en su monte santo.;;2
-Con mi voz * clamé al Señor; y me atendió desde su monte santo.;;3
-Hijos de los hombres, * sabed que el Señor ha hecho admirable a su santo.;;4
-Señor, como un escudo * le rodeaste con tu amor.;;5
-En toda la tierra * le coronaste de gloria y honor.;;8
-El Señor es justo, * y ama la justicia; tiene ante sus ojos la equidad.;;10
-Morará * en vuestro celestial tabernáculo; descansará en vuestro monte santo.;;14
-Pusiste, Señor, * sobre su frente una corona de piedras preciosas.;;20
+En la ley del Señor * tuvo puesta su voluntad día y noche.
+Anunciando * los preceptos del Señor, fue admitido en su monte santo.
+Con mi voz * clamé al Señor; y me atendió desde su monte santo.
+Hijos de los hombres, * sabed que el Señor ha hecho admirable a su santo.
+Señor, como un escudo * le rodeaste con tu amor.
+En toda la tierra * le coronaste de gloria y honor.
+El Señor es justo, * y ama la justicia; tiene ante sus ojos la equidad.
+Morará * en vuestro celestial tabernáculo; descansará en vuestro monte santo.
+Pusiste, Señor, * sobre su frente una corona de piedras preciosas.
 
 [Nocturn 2 Versum]
 V. Has puesto, Señor, en su cabeza.
@@ -324,7 +324,7 @@ V. Lo has prevenido con venturosas bendiciones.
 V. Has puesto en su cabeza una corona de piedras preciosas.
 
 [Evangelium]
-Continuación + del Santo Evangelio según San Lucas
+Continuación ++ del Santo Evangelio según San Lucas
 !Lc 14:26-33
 En aquel tiempo: Dijo Jesús a las turbas: Si alguien viene a mí, y no aborrece a su padre y a su madre, a su mujer y a sus hijos, a sus hermanos y hermanas, y aun su propia vida, no puede ser mi discípulo. Quien no carga con su cruz, y me sigue, no puede ser mi discípulo. Porque ¿quién de vosotros, queriendo edificar una torre, no se sienta primero a calcular los gastos y ver si tiene con qué acabarla. No sea que, después de echar los cimientos, y no pudiendo concluirla, todos los que lo vean comiencen a burlarse de él, diciendo: Ved ahí un hombre que ha comenzado a edificar y no ha podido rematar. O ¿qué rey, saliendo a guerrear con otro rey, no se sienta primero para examinar si será capaz con diez mil hombres de hacer frente al que con veinte mil viene contra él? Y si no, mientras él está lejos todavía, despacha una embajada para negociar la paz. Así, pues, el que de vosotros no renuncia a todo lo que posee, no puede ser mi discípulo.
 

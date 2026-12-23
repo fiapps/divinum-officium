@@ -1,0 +1,142 @@
+[Ant 2]
+Jésus, sachant * que son heure était venue de passer de ce monde au Père, ayant aimé les siens qui étaient dans le monde, les aima jusqu’à la fin, alléluia.
+
+[Ant 3]
+Voici que Je suis * avec vous tous les jours, jusqu’à la consommation des siècles, dit le Seigneur, alléluia.
+
+[Ant Laudes]
+@:Ant Vespera
+
+[Ant Vespera]
+J’ai désiré d’un grand désir * manger cette Pâque avec vous, avant de souffrir.
+Venez, * mangez de mon pain, et buvez du vin que j’ai mélangé pour vous.
+Ma chair * est vraiment une nourriture, et mon Sang est vraiment un breuvage.
+Oh ! combien bon * et suave est votre Esprit, Seigneur, alléluia.
+Je me réjouirai * au sujet de mon peuple, lorsque Je leur aurai fait du bien de tout mon cœur et de toute mon âme.
+
+[Capitulum Laudes]
+!Ep 3:8-9
+v. Mes frères : À moi, le moindre de tous les saints, cette grâce a été donnée d’annoncer aux nations les richesses insondables du Christ et de mettre en lumière devant tous quelle est l’économie du mystère caché depuis les siècles en Dieu, qui a créé toutes choses.
+
+[Capitulum Nona]
+!So 3:14-15
+v. Loue, fille de Sion ; jubile, Israël ; réjouis-toi et exulte de tout ton cœur, fille de Jérusalem : le Seigneur, roi d’Israël, est au milieu de toi.
+
+[Capitulum Sexta]
+!Is 16:12
+v. Ainsi parle le Seigneur : Voici que Je ferai couler sur Jérusalem comme un fleuve de paix et comme un torrent débordant la gloire des nations, que vous sucerez ; vous serez portés sur le sein et caressés sur les genoux.
+$Deo gratias
+
+[Capitulum Tertia]
+@:Capitulum Laudes
+
+[Capitulum Vespera]
+@:Capitulum Laudes
+
+[Hymnus Laudes]
+v. Du Cœur de Jésus a jailli
+L’Oblation dont le Golgotha
+Fut une fois témoin et que mille fois
+Renouvellent aujourd’hui nos autels.
+_
+Ô Victime digne des cieux,
+Par qui est rendue au Dieu souverain
+Une louange digne de Sa grandeur,
+Telle qu’on n’en saurait concevoir de plus haute !
+_
+Lui-même aussi rend en notre nom
+De dignes actions de grâces
+Pour les dons immenses
+Dont Dieu nous comble.
+_
+Intercesseur, Il désarme
+La juste colère du Juge,
+En effaçant nos crimes
+Qu’Il a lavés dans Son Sang.
+_
+Enfin, par Sa prière, Il nous obtient
+L’abondance de tous les biens ;
+Riche Lui-même, Il obtient de Son Père,
+Riche en toutes choses, tout ce qu’Il demande.
+_
+Ô doux Cœur de Jésus,
+Source de tant de bienfaits,
+Apprenez à nos cœurs
+À Vous aimer du plus profond d’eux-mêmes.
+Ainsi soit-il.
+
+[Hymnus Vespera]
+v. Demeurant avec tant d’amour sur nos autels,
+Le Christ possède d’immenses richesses,
+Et ces trésors, Il brûle de les répandre
+Sur les peuples qu’Il a rachetés.
+_
+Ô océan inépuisable de bienfaits,
+Ouvert à tous et débordant de toutes parts !
+Viens y puiser, ô homme,
+Des trésors véritables et impérissables.
+_
+Viens, toi qui brûles de piété
+Et qui désires une ferveur plus grande ;
+Le Cœur embrasé de Jésus allumera en toi
+Des feux nouveaux.
+_
+Viens enfin, pécheur, et demande humblement
+Ton pardon ; Jésus fera couler de tes yeux
+Des larmes abondantes, qui effaceront
+Les noirs péchés de ta vie.
+_
+Ô Trinité bienfaisante, recevez nos continuelles actions de grâces,
+Vous qui, dans notre exil, nous nourrissez d’un aliment céleste,
+Jusqu’à ce que le banquet éternel
+Rassasie les bienheureux.
+Ainsi soit-il.
+
+[Oratio]
+Seigneur Jésus-Christ, qui, répandant les richesses de votre amour envers les hommes, avez institué le sacrement de l’Eucharistie, accordez-nous, nous Vous en prions, de pouvoir aimer votre Cœur très aimant et toujours user dignement d’un si grand sacrement :
+$Qui vivis
+
+[Responsory Breve Sexta]
+R.br. Ils seront enivrés de l’abondance de votre maison, * Alléluia, alléluia.
+R. Ils seront enivrés de l’abondance de votre maison, * Alléluia, alléluia.
+V. Et Vous les abreuverez au torrent de vos délices.
+R. Alléluia, alléluia.
+&Gloria
+R. Ils seront enivrés de l’abondance de votre maison, * Alléluia, alléluia.
+
+[Responsory Breve Tertia]
+R.br. Du bon trésor de son Cœur Il tire le bien. * Alléluia, alléluia.
+R. Du bon trésor de son Cœur Il tire le bien. * Alléluia, alléluia.
+V. Remplissant nos cœurs de nourriture et de joie.
+R. Alléluia, alléluia.
+&Gloria
+R. Du bon trésor de son Cœur Il tire le bien. * Alléluia, alléluia.
+
+[Responsory Nona]
+R.br. J’enivrerai l’âme des prêtres de biens abondants. * Alléluia, alléluia.
+R. J’enivrerai l’âme des prêtres de biens abondants. * Alléluia, alléluia.
+V. Et mon peuple sera comblé de mes biens, alléluia.
+R. Alléluia, alléluia.
+&Gloria
+R. J’enivrerai l’âme des prêtres de biens abondants. * Alléluia, alléluia.
+
+[Versum 2]
+V. La charité du Christ nous presse, alléluia.
+R. À aimer en retour son Cœur, alléluia.
+
+[Versum 3]
+V. La charité du Christ nous presse, alléluia.
+R. À aimer en retour son Cœur, alléluia.
+
+[Versum Nona]
+V. La charité du Christ nous presse, alléluia.
+R. À aimer en retour son Cœur, alléluia.
+
+[Versum Sexta]
+V. J’enivrerai l’âme des prêtres de biens abondants, alléluia.
+R. Et mon peuple sera comblé de mes biens, alléluia.
+
+[Versum Tertia]
+V. Ils seront enivrés de l’abondance de votre maison, alléluia.
+R. Et Vous les abreuverez au torrent de vos délices, alléluia.
+

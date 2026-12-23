@@ -1,11 +1,6 @@
 [Officium]
 2e dimanche après l’Épiphanie
 
-[Rule]
-Gloria
-Credo
-Prefatio=Trinitate
-
 [Introitus]
 !Ps 65:4
 v. Que la terre vous adore, ô Dieu, et chante en votre honneur, qu’elle dise un hymne à votre nom, ô Très-Haut.
@@ -28,7 +23,7 @@ Mes Frères : nous avons des dons différents selon la grâce qui nous a été 
 Le Seigneur envoya sa parole et il les guérit, et les arracha à la mort.
 V. Qu’ils louent le Seigneur pour sa miséricorde et pour les merveilles en faveur des enfants des hommes. Alleluia, alleluia.
 !Ps 148:2
-Louez le Seigneur, vous tous ses Anges ; louez-le, toutes ses puissances. Alléluia.
+Louez le Seigneur, vous tous ses anges ; louez-le, toutes ses puissances. Alléluia.
 
 [Evangelium]
 Lecture du Saint Évangile selon saint Jean.

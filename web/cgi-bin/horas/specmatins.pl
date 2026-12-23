@@ -285,7 +285,7 @@ sub psalmi_matutinum {
   my ($w, $c) = getantmatutinum($lang);
 
   if ($w) {
-    @psalmi = split("\n", $w);
+    @psalmi = @$w;
     $comment = $c;
     $prefix .= ' ' . translate('et Psalmi', $lang);
   }
@@ -792,7 +792,10 @@ sub lectio : ScriptFunc {
   my %w = (columnsel($lang)) ? %winner : %winner2;
   my $lect = '';
 
-  if ($w{"Lectio$num"} && $num % ($rule =~ /12 lectiones/i ? 4 : 3) == 1) {
+  if ( $w{"Lectio$num"}
+    && $num % ($rule =~ /12 lectiones/i ? 4 : 3) == 1
+    && !($num == 9 && $rule =~ /12 lectiones/i && !exists($w{"Lectio10"})))
+  {
     my $n =
         $winner =~ /^Sancti/ ? 'Proprio Sanctorum'
       : $winner =~ /^Tempora/ ? 'Proprio de Tempore'
@@ -835,7 +838,7 @@ sub lectio : ScriptFunc {
 
       if ($version =~ /monastic/i && $rule =~ /12 lectiones/i) {
         $w{"Lectio$num"} = lectiones_ex3_fiunt4(\%scrip, $num);
-        setbuild2("Lectiones ex 3 fiunt 4") if $num == 1;
+        setbuild2("Lectiones I nocturno ex 3 fiunt 4") if $num == 1;
       } else {
         $w{"Lectio$num"} = $scrip{"Lectio$num"};
 
@@ -1016,6 +1019,13 @@ sub lectio : ScriptFunc {
 
     # but not in Tridentinum Duplex II. vel I. classis
     && ($version !~ /trident/i || $rank < 5)
+
+    # also not for Monastic in summer when Scripture is not read on weekdays
+    && ( $version !~ /monastic/i
+      || $dayofweek == 0
+      || $month >= 11
+      || $dayname[0] !~ /Pasc|Pent/i
+      || initiarule($month, $day, $year))
   ) {
 
     # Since there is occuring Scripture and no proper Lessons assigned in the Proprium Sanctorum or from the Commune
@@ -1027,10 +1037,10 @@ sub lectio : ScriptFunc {
     }
 
     if ($version =~ /monastic/i && $rule =~ /12 lectiones/i && ($version !~ /1963/ || $rule =~ /Lectio1 tempora/i)) {
-      $lect = lectiones_ex3_fiunt4(\%scrip, $num);
-      setbuild2("Lectiones ex 3 fiunt 4") if $num == 1;
+      setbuild1(",,,Lectiones in I Nocturno", "de Scriptura occurrente (ex 3 fiunt 4)")
+        if ($lect = lectiones_ex3_fiunt4(\%scrip, $num)) && $num == 1;
     } else {
-      setbuild2("Lectiones in I nocturno de Scriptura occurrente") if ($lect = $scrip{"Lectio$num"}) && $num == 1;
+      setbuild1(",,,Lectiones in I Nocturno", "de Scriptura occurrente") if ($lect = $scrip{"Lectio$num"}) && $num == 1;
     }
 
     # More elegent fix #3932 and also #5033/#5027:
@@ -1088,7 +1098,7 @@ sub lectio : ScriptFunc {
   # Issue 5027 No. 5: Acknowledgement of this contraction for Tridentine version (trial)
   if ( $version !~ /1960|Cist/i
     && $num == 8
-    && ($rule =~ /Contract8/i || $version =~ /Trident/i)
+    && ($rule =~ /Contract8/i || $version =~ /^Trident/i)
     && !exists($winner{Responsory9})
     && (exists($winner{Lectio93}) || $homilyflag || ($version !~ /Monastic/i && tempora_lesson_last($homilyflag, 7))))
   {
@@ -1981,10 +1991,11 @@ sub getantmatutinum {
     $target = 19;                  # Target lines (Monastic default)
 
     if ($winner{Rule} =~ /3 lectio/i) {    # in Monastic infra Octavam (with Ferial psalms)
+      $flag = 0;
       my $i = $dayofweek;
       $i -= 3 if $i > 3;
       if ($version =~ /cist/i) { $i = 1; }
-      @nocturns = ($i, 0);                 # Versicle for 1st Nocturn dep. on $dayofweek; No V&R for 2nd Noct.
+      @nocturns = ($i || 1);               # Versicle for 1st Nocturn dep. on $dayofweek; No V&R for 2nd Noct.
       $target = 14;
     }
   } elsif ($version =~ /Trident/i && $rank >= 2 && $winner =~ /Sancti/i) {
@@ -1995,21 +2006,28 @@ sub getantmatutinum {
   my ($wprop, $cprop) = getproprium('Ant Matutinum', $lang, $flag);
   return unless $wprop;
 
-  my $w = $wprop;    # for Backwards compatibility pass through if target is met
   my @wprop = split("\n", $wprop);
-  my @w = ();
 
   if (@wprop < $target) {
-    foreach my $noc (@nocturns) {
-      $ppN = @wprop if @wprop < $ppN;           # limit psalm lines in if exceeded
-      push(@w, shift(@wprop)) for 1 .. $ppN;    # pass-through psalm lines for nocturn if they exist
-      last unless $noc;                         # for 3 lectio, no versicle to be appended;
+    my ($wps, $cps) = getproprium('Psalmi Matutinum', $lang, 1);
 
-      my ($vers, $cvers) = getproprium("Nocturn $noc Versum", $lang, 1);
-      my @vers = split("\n", $vers);
-      push(@w, @vers);                          # add "interspersed" Versicle
+    if (my (@psalms) = split(" ", $wps =~ s/\s*$//r)) {
+      @wprop = map {    # insert psalm numbers if needed
+        unless (($wprop[$_] =~ /;;\d+/)) {
+          $wprop[$_] . ";;$psalms[$_]";
+        } else {
+          $wprop[$_];
+        }
+      } 0 .. $#psalms;
     }
-    $w = join("\n", @w);
+
+    for (0 .. $#nocturns) {    # insert Versicles
+      my ($vers, $cvers) = getproprium("Nocturn $nocturns[$_] Versum", $lang, 1);
+      my $i = ($_ + 1) * $ppN + $_ * 2;
+      $i = @wprop if ($i > @wprop);
+      splice(@wprop, $i, 0, split("\n", $vers));
+    }
   }
-  return ($w, $cprop);
+
+  return (\@wprop, $cprop);
 }

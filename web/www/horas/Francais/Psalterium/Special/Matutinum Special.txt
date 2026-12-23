@@ -76,7 +76,7 @@ _
 Bannissons loin de nous la tiédeur,
 Levons-nous tous, levons-nous sans retard,
 Du sein de la nuit, invoquons le Seigneur,
-C’est le Prophète-roi qui nous parle et nous presse.
+C’est le prophète-roi qui nous parle et nous presse.
 _
 Dieu entendra notre prière,
 Il nous tendra une main secourable,
@@ -172,7 +172,7 @@ _
 Nous élevons vers vous et nos cœurs et nos mains
 Au- milieu de nos veilles :
 C’est le prophète-roi qui nous conseille,
-C’est l’apôtre saint Paul qui nous donne l’exemple.
+C’est l’Apôtre saint Paul qui nous donne l’exemple.
 _
 Vous voyez, ô Seigneur, le mal que nous avons commis,
 Nous confessons encore tous les crimes cachés,
@@ -320,7 +320,7 @@ Mais que, favorisés de la vue de Dieu,
 Nous goûtions les délices du Paradis.
 _
 * Au Père, au Fils
-Et à vous, Esprit-Saint,
+Et à vous, Esprit Saint,
 Soient à jamais dans tous les siècles,
 Comme il fut toujours, la gloire.
 Ainsi soit-il.
@@ -486,7 +486,7 @@ R. Ô Dieu, * Par Votre Nom sauvez-moi.
 V. Et rendez-moi justice par Votre puissance.
 R. Par Votre Nom sauvez-moi.
 &Gloria
-R.br. Ô Dieu, * Par Votre Nom sauvez-moi.
+R. Ô Dieu, * Par Votre Nom sauvez-moi.
 
 [MM LB3]
 !Sg 1:1-2
@@ -557,8 +557,8 @@ R. Effacez les péchés de votre peuple.
 v. Car un petit enfant nous est né, et un fils nous a été donné ; Il portera sur Son épaule la marque de Sa principauté ; et Il sera appelé Admirable, Conseiller, Dieu, Fort, Père du siècle futur, Prince de la paix.
 $Deo gratias
 _
-V. Le Seigneur a fait connaître, alléluia.
-R. Son salut, alléluia.
+V. Toutes les extrémités de la terre ont vu, alléluia.
+R. Le salut de notre Dieu, alléluia.
 
 [MM Capitulum Quad]
 !Is 1:16-18
@@ -593,3 +593,20 @@ $Deo gratias
 _
 V. Le Seigneur est ressuscité, alléluia.
 R. Comme il vous l’a dit, alléluia.
+
+[Invit Quad5]
+@:Invit Quad5_
+(sed rubrica Praedicatorum aut rubrica cisterciensis nisi feria 1)
+@:Invit Quad5 OP
+
+[Invit Quad5 OP]
+Adorons le Seigneur, * Qui nous a rachetés par la Croix.
+
+[Nocturn 2 Versum Feria6]
+V. Le Seigneur est grand dans Sion.
+R. Et élevé au-dessus de tous les peuples.
+
+[Nocturn 2 Versum Sabbato]
+V. Il a envoyé sa parole, et les a guéris.
+R. Et Il les a arrachés à leur ruine.
+

@@ -1,12 +1,8 @@
 [Officium]
-Jour octave de St Jean Baptiste
+Jour octave de S. Jean-Baptiste
 
 [Rank]
 In Octava S. Joannis Baptistæ;;Duplex;;3;;vide Sancti/06-24
-
-[Rule]
-vide C1;
-9 lectiones
 
 [Commemoratio 2]
 !Commemoratio Octavæ Ss. Petri et Pauli

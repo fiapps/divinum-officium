@@ -31,15 +31,15 @@ $Per Dominum
 Le Roi pour qui tous vivent, * Venez, adorons-Le.
 
 [Ant Matutinum]
-Rendez droit, * Seigneur mon Dieu, devant moi votre chemin.;;5
-Revenez, * Seigneur, et délivrez mon âme : car il n’y a personne qui se souvienne de Vous dans la mort.;;6
-De peur qu’il ne ravisse * mon âme comme un lion, s’il n’y a personne pour me délivrer et me sauver.;;7
-Dans un lieu de pâturages * Il m’a établi.;;22
-Des fautes * et des égarements de ma jeunesse, ne vous souvenez pas, Seigneur.;;24
-Je le crois, * je verrai la bonté du Seigneur sur la terre des vivants.;;26
-Daignez, * Seigneur, me secourir ; Seigneur, vite, à mon aide.;;39
-Guérissez, Seigneur, mon âme, car j’ai péché contre Vous.;;40
-Elle a soif, * mon âme, du Dieu de vie : quand pourrai-je aller voir la face de Dieu ?;;41
+Rendez droit, * Seigneur mon Dieu, devant moi votre chemin.
+Revenez, * Seigneur, et délivrez mon âme : car il n’y a personne qui se souvienne de Vous dans la mort.
+De peur qu’il ne ravisse * mon âme comme un lion, s’il n’y a personne pour me délivrer et me sauver.
+Dans un lieu de pâturages * Il m’a établi.
+Des fautes * et des égarements de ma jeunesse, ne vous souvenez pas, Seigneur.
+Je le crois, * je verrai la bonté du Seigneur sur la terre des vivants.
+Daignez, * Seigneur, me secourir ; Seigneur, vite, à mon aide.
+Guérissez, Seigneur, mon âme, car j’ai péché contre Vous.
+Elle a soif, * mon âme, du Dieu de vie : quand pourrai-je aller voir la face de Dieu ?
 
 [Nocturn 1 Versum]
 V. Des portes de l’enfer.
@@ -193,10 +193,10 @@ R. Délivrez-moi, Seigneur, de la mort éternelle, en ce jour redoutable.
 * Quand les cieux seront ébranlés, ainsi que la terre ; * Alors que Vous viendrez juger ce monde par le feu. 
 V. Je deviens tremblant, et je crains devant le jugement qui doit venir et la colère à venir. 
 R. Quand les cieux seront ébranlés, ainsi que la terre.
-V. Ce jour-là sera jour de colère, de malheur et de misère, et plein d’amertume
+V. Ce jour-là sera jour de colère, de malheur et de misère, un grand jour, plein d’amertume.
 R. Alors que Vous viendrez juger ce monde par le feu.
 $Requiem
-R. Délivrez-moi, Seigneur, de la mort éternelle, en ce jour redoutable, Quand les cieux seront ébranlés, ainsi que la terre ; * Alors que Vous viendrez juger ce monde par le feu.
+R. Délivrez-moi, Seigneur, de la mort éternelle, en ce jour redoutable, * Quand les cieux seront ébranlés, ainsi que la terre ; * Alors que Vous viendrez juger ce monde par le feu.
 
 [Responsory91]
 R. Délivrez-moi, Seigneur, des chemins de l’enfer, vous qui avez brisé les portes d’airain et visité l’enfer, et donné, pour vous voir, la lumière à 
@@ -223,7 +223,7 @@ Que tout ce qui respire * loue le Seigneur.;;150
 Je suis la Résurrection et la Vie ; * celui qui croit en Moi, même s’il vient à mourir, vivra ; et quiconque vit et croit en Moi, ne mourra pas pour toujours.
 
 [Oratio2]
-v. Ô Seigneur notre Dieu, à qui seul appartient d’avoir toujours pitié et de pardonner, nous Vous implorons aujourd’hui pour N., votre serviteur (N., votre servante) que Vous avez rappelé(e) de ce monde ; ne l’abandonnez pas au pouvoir de l’ennemi et ne l’oubliez pas pour toujours, mais ordonnez à vos saints anges de l’accueillir et de l’introduire dans le paradis, sa patrie ; puisque Vous étiez son espérance et sa foi, épargnez-lui les peines de l’enfer et donnez-lui de posséder les joies éternelles. 
+v. Seigneur, Dieu des pardons, accordez aux âmes de vos serviteurs et de vos servantes, dont nous commémorons l’anniversaire de la sépulture, le séjour du rafraîchissement, la béatitude du repos et la clarté de la lumière.
 $Per Dominum
 
 [Introitus]
@@ -245,11 +245,11 @@ $Per Dominum
 
 [Oratio2] (ad missam)
 !Pour les frères défunts, les proches et les bienfaiteurs.
-Ô Dieu dispensateur du pardon, qui poursuivez avec amour le salut des hommes, nous implorons de votre clémence, par l’intercession de la bienheureuse Marie toujours vierge et de tous vos saints, pour les âmes de vos serviteurs et de vos servantes qui sont sortis de ce monde, la grâce d’avoir part à la béatitude éternelle.
+Ô Dieu dispensateur du pardon, qui poursuivez avec amour le salut des hommes, nous implorons votre clémence : par l’intercession de la bienheureuse Marie toujours Vierge et de tous vos saints, accordez aux frères de notre communauté, à nos proches et à nos bienfaiteurs qui ont quitté ce monde de parvenir à la béatitude éternelle.
 $Per Dominum.
 
 [Lectio]
-Lecture du livre de l’Apocalypse du Bienheureux Apôtre Jean
+Lecture du Livre de l’Apocalypse du bienheureux Apôtre Jean
 !Ap 14:13
 En ces jours-là, j’entendis une voix qui me dit : « Écris : Heureux les morts qui meurent dans le Seigneur. L’Esprit leur dit désormais de se reposer de leurs travaux, car leurs œuvres les suivent. »
 
@@ -352,3 +352,11 @@ $Per Dominum
 !Pour les frères défunts, les proches et les bienfaiteurs.
 Faites, Dieu tout-puissant et miséricordieux, que les âmes de nos frères, de nos proches et de nos bienfaiteurs, pour qui nous avons offert ce sacrifice de louange à votre majesté, soient, par la force de ce sacrement, purifiées de tous leurs péchés et reçoivent de votre pitié le bonheur de la lumière éternelle.
 $Per Dominum
+
+[Oratio_a_porta]
+$Pater noster Et
+_
+&psalm(145)
+(sed rubrica 1955 aut rubrica 196 aut die Omnium Defunctorum omittitur)
+$A porta inferi
+

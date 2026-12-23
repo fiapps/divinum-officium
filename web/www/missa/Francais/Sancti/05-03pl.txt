@@ -14,9 +14,6 @@ Alléluia, alléluia
 V. Vous êtes toute charmante et suave, ô fille de Sion, belle comme la lune, éblouissante comme le soleil, terrible comme une armée rangée en bataille. Alléluia.
 V. Le Seigneur dans sa force vous a bénie, car par vous il a réduit à rien nos ennemis. Alléluia.
 
-[Evangelium]
-@Sancti/08-22:Evangelium
-
 [Offertorium]
 @Sancti/09-15:Offertorium
 
@@ -25,7 +22,7 @@ Recevez, Seigneur, l’offrande que nous vous présentons en faisant mémoire de
 $Per Dominum
 
 [Communio]
-Très digne Reine du monde, Marie toujours vierge, intercédez pour notre paix et notre salut, vous qui avez engendré le Christ Seigneur, le Sauveur de tous, alléluia.
+Très digne Reine du monde, Marie toujours Vierge, intercédez pour notre paix et notre salut, vous qui avez engendré le Christ Seigneur, le Sauveur de tous, alléluia.
 
 [Postcommunio]
 Ô Dieu qui nous avez donné la bienheureuse Vierge Marie comme Protectrice particulière, accordez-nous avec bonté que, rassasiés de vos dons sacrés, nous jouissions dans toutes nos adversités de la protection de cette même bienheureuse Vierge Marie.

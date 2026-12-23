@@ -46,7 +46,7 @@ Le tribut de cette hymne à la gloire de votre jour natal.
 _
 Gloire soit à vous, ô Jésus !
 Qui êtes né de la Vierge :
-Gloire au Père et à l’Esprit-Saint,
+Gloire au Père et à l’Esprit Saint,
 Dans les siècles éternels.
 Ainsi soit-il.
 
@@ -65,7 +65,7 @@ Nous vous en prions, Dieu tout puissant, que votre Fils éternel, par sa nouvell
 $Per eumdem
 
 [Invit]
-Le Christ nous est né, * Venez, adorons-le.
+Le Christ nous est né, * Venez, adorons-Le.
 
 [Hymnus Matutinum]
 @:Hymnus Vespera
@@ -99,25 +99,25 @@ R. C’est vous êtes mon père, alléluia.
 
 [Lectio1]
 !Is 9:1-6
-1 Au temps passé, le pays de Zabulon et le pays de Nephtali ont été humiliés, et au temps à venir, la route de la mer, au-delà du Jourdain, la Galilée des nations, seront couvertes de gloire.
+1 Au premier temps, le pays de Zabulon et le pays de Nephtali ont été humiliés, et en dernier lieu, la région de la route de la mer, au-delà du Jourdain, la Galilée des nations, a été chargée de gloire.
 2 Le peuple qui marchait dans les ténèbres a vu une grande lumière. Sur ceux qui habitaient dans la région de l’ombre de la mort, une lumière s’est levée.
-3 Vous avez multiplié le peuple dont Vous n’aviez point augmenté la joie. Ils se réjouiront devant Vous, comme on se réjouit à la moisson, et comme les vainqueurs tressaillent d’allégresse lorsqu’ils ont pillé l’ennemi, et qu’ils partagent le butin.
-4 Car le joug qui pesait sur lui, la verge qui déchirait son dos, et le sceptre de celui qui l’opprimait, Vous les avez brisés, comme à la journée de Madian.
+3 Vous avez multiplié le peuple, et Vous n’avez point augmenté la joie. Ils se réjouiront devant Vous, comme on se réjouit à la moisson, et comme les vainqueurs tressaillent d’allégresse lorsqu’ils ont pillé l’ennemi, et qu’ils partagent le butin.
+4 Car le joug qui pesait sur lui, la verge de son épaule, et le sceptre de celui qui l’opprimait, Vous les avez brisés, comme à la journée de Madian.
 5 Car toutes les dépouilles remportées avec violence et dans le tumulte, et les vêtements souillés de sang seront mis au feu, et deviendront la pâture de la flamme.
-6 Car un petit enfant nous est né, et un fils nous a été donné. Il portera sur Son épaule la marque de Sa principauté, et Il sera appelé Admirable, Conseiller, Dieu, Fort, Père du siècle futur, Prince de la paix.
+6 Car un petit enfant nous est né, et un fils nous a été donné. La principauté a été placée sur Son épaule, et Il sera appelé Admirable, Conseiller, Dieu, Fort, Père du siècle futur, Prince de la paix.
 
 [Responsory1]
 R. Aujourd’hui le Roi des cieux a daigné naître pour nous d’une Vierge, afin de rappeler au royaume céleste, l’homme qui en était déchu.
-* L’armée des Anges est dans la joie : car le salut éternel a apparu au genre humain.
+* L’armée des anges est dans la joie : car le salut éternel a apparu au genre humain.
 V. Gloire à Dieu dans les hauteurs du ciel, et paix sur la terre aux hommes de bonne volonté.
-R. L’armée des Anges est dans la joie : car le salut éternel a apparu au genre humain.
-&Gloria
-R. Aujourd’hui le Roi des cieux a daigné naître pour nous d’une Vierge, afin de rappeler au royaume céleste, l’homme qui en était déchu. * L’armée des Anges est dans la joie : car le salut éternel a apparu au genre humain.
+R. L’armée des anges est dans la joie : car le salut éternel a apparu au genre humain.
+V. Gloire au Père, et au Fils, et au Saint-Esprit.
+R. Aujourd’hui le Roi des cieux a daigné naître pour nous d’une Vierge, afin de rappeler au royaume céleste, l’homme qui en était déchu. * L’armée des anges est dans la joie : car le salut éternel a apparu au genre humain.
 
 [Lectio2]
 !Is 40:1-8
 1 Consolez-vous, consolez-vous, Mon peuple, dit votre Dieu.
-2 Parlez au cœur de Jérusalem, et dites-lui que ses maux sont finis, que son iniquité est pardonnée, et qu’elle a reçu de la main du Seigneur le double pour tous ses péchés.
+2 Parlez au cœur de Jérusalem, et appelez-la, car ses maux sont finis, que son iniquité est pardonnée, et qu’elle a reçu de la main du Seigneur le double pour tous ses péchés.
 3 Voix de quelqu’un qui crie dans le désert : « Préparez le chemin du Seigneur, rendez droits dans la solitude les sentiers de notre Dieu.
 4 Toute vallée sera exhaussée, toute montagne et toute colline sera abaissée. Les chemins tortueux seront redressés, et les raboteux aplanis,
 5 et la gloire du Seigneur sera révélée, et toute chair verra en même temps que la bouche du Seigneur a parlé. »
@@ -133,20 +133,20 @@ R. Aujourd’hui, par tout l’univers, les cieux ont distillé le miel.
 
 [Lectio3]
 !Is 52:1-6
-1 Lève-toi, lève-toi, revêts-toi de ta force, Sion. Revêts-toi des vêtements de ta gloire, Jérusalem, ville du Saint, car à l’avenir l’incirconcis et l’impur ne te traversera plus.
+1 Lève-toi, lève-toi, revêts-toi de ta force, Sion. Revêts-toi des vêtements de ta gloire, Jérusalem, ville du Saint, car à l’avenir l’incirconcis et l’impur ne te traverseront plus.
 2 Secoue la poussière, lève-toi, assieds-toi, Jérusalem, détache les chaînes de ton cou, captive, fille de Sion,
 3 car voici ce que dit le Seigneur : « Vous avez été vendus pour rien, et vous serez rachetés sans argent. »
 4 Car voici ce que dit le Seigneur Dieu : « Mon peuple descendit autrefois en Égypte pour y habiter, et Assur l’a opprimé sans aucun sujet.
-5 Et maintenant qu’ai-Je à faire ici, dit le Seigneur, puisque Mon peuple a été enlevé sans raison ? Ses oppresseurs agissent injustement, et Mon nom est sans cesse blasphémé tout le jour.
-6 C’est pourquoi Mon peuple connaîtra Mon nom en ce jour-là, car Moi qui parlais, Me voici. »
+5 Et maintenant qu’ai-Je à faire ici, dit le Seigneur, puisque Mon peuple a été enlevé pour rien ? Ses oppresseurs agissent injustement, dit le Seigneur, et Mon nom est sans cesse blasphémé tout le jour.
+6 C’est pourquoi Mon peuple connaîtra Mon nom en ce jour-là, car Moi-même qui parlais, Me voici. »
 
 [Responsory3]
 R. Qui avez-vous vu, bergers ? Dites-le-nous, apprenez-nous quel est celui qui a paru sur la terre :
-* Nous avons vu l’Enfant, et les Chœurs des Anges qui louaient ensemble le Seigneur.
+* Nous avons vu l’Enfant, et les Chœurs des anges qui louaient ensemble le Seigneur.
 V. Dites, qu’avez-vous vu ? Et annoncez la naissance du Christ.
-R. Nous avons vu l’Enfant, et les Chœurs des Anges qui louaient ensemble le Seigneur.
+R. Nous avons vu l’Enfant, et les Chœurs des anges qui louaient ensemble le Seigneur.
 &Gloria
-R. Nous avons vu l’Enfant, et les Chœurs des Anges qui louaient ensemble le Seigneur.
+R. Nous avons vu l’Enfant, et les Chœurs des anges qui louaient ensemble le Seigneur.
 
 [Lectio4]
 Sermon de saint Léon, Pape
@@ -160,7 +160,7 @@ V. Nous vous saluons, Marie, pleine de grâce, le Seigneur est avec vous.
 R. Heureuse est la Vierge dont le sein a mérité de porter le Christ, le Seigneur.
 
 [Lectio5]
-En ce combat livré pour nous, c’est avec une grande et admirable loyauté qu’on a combattu, puisque le Seigneur tout-puissant a lutté contre ce cruel ennemi, non dans sa majesté, mais dans l’infirmité de notre chair, et lui a opposé la même forme, la même nature, celle de notre mortalité, mais exempte de tout péché. Car ce qu’on lit de tous les hommes : « Nul n’est pur de souillure, pas même l’enfant dont la vie n’est encore que d’un jour sur la terre », ne peut être appliqué à cette nativité. Rien de la concupiscence de la chair ne s’est rencontré dans cette naissance merveilleuse, rien n’y est provenu de la loi du péché. Une vierge est élue de la tige de David, une vierge royale qui, devant porter dans son sein le rejeton sacré, conçut spirituellement l’Homme-Dieu par la foi, avant de le concevoir corporellement. Afin que Marie, dans son ignorance du dessein céleste, ne soit pas troublée à une si étonnante nouvelle, elle apprend de son entretien avec l’Ange ce que l’Esprit Saint doit opérer en elle, et celle qui va devenir la Mère d’un Dieu n’a rien à craindre pour sa pudeur.
+En ce combat livré pour nous, c’est avec une grande et admirable loyauté qu’on a combattu, puisque le Seigneur tout-puissant a lutté contre ce cruel ennemi, non dans sa majesté, mais dans l’infirmité de notre chair, et lui a opposé la même forme, la même nature, celle de notre mortalité, mais exempte de tout péché. Car ce qu’on lit de tous les hommes : « Nul n’est pur de souillure, pas même l’enfant dont la vie n’est encore que d’un jour sur la terre », ne peut être appliqué à cette nativité. Rien de la concupiscence de la chair ne s’est rencontré dans cette naissance merveilleuse, rien n’y est provenu de la loi du péché. Une vierge est élue de la tige de David, une vierge royale qui, devant porter dans son sein le rejeton sacré, conçut spirituellement l’Homme-Dieu par la foi, avant de le concevoir corporellement. Afin que Marie, dans son ignorance du dessein céleste, ne soit pas troublée à une si étonnante nouvelle, elle apprend de son entretien avec l’ange ce que l’Esprit Saint doit opérer en elle, et celle qui va devenir la Mère de Dieu n’a rien à craindre pour sa pudeur.
 
 [Responsory5]
 R. Heureuse est Marie, la Mère de Dieu, dont le sein n’a rien perdu de sa pureté virginale :
@@ -186,7 +186,7 @@ En ce temps-là : Un édit de César Auguste fut publié, pour le recensement de
 _
 Homélie de saint Grégoire, Pape
 !Homélie 8 sur les Évangiles
-Comme nous avons aujourd’hui, grâce à la bonté du Seigneur, à célébrer trois fois les solennels mystères de la Messe, nous ne pouvons vous parler longtemps de la lecture de l’Évangile, mais nous devons au moins en dire brièvement quelque chose : la nativité de notre Rédempteur nous y oblige. Pourquoi donc, au moment de la naissance du Seigneur, ce dénombrement du monde, si ce n’est pour nous faire comprendre que dans la chair, apparaissait celui qui devait enregistrer les élus dans l’éternité ? D’autre part le Prophète dit des réprouvés : « Qu’ils soient rayés du livre des vivants, et ne soient point inscrits avec les justes. » De plus, il convient que le Seigneur naisse à Bethléem, d’autant que Bethléem est interprété “Maison du Pain”. Et en effet, c’est lui qui a dit : « Je suis le Pain vivant, descendu du ciel. » Ainsi, le lieu où naît le Seigneur a été auparavant appelé Maison du Pain, parce que là devait apparaître dans la chair celui qui, un jour, rassasierait intérieurement les âmes de ses élus. Il naît hors de la maison de ses parents, en un voyage, pour montrer qu’en prenant l’humanité, il naissait comme en un lieu étranger.
+Comme nous avons aujourd’hui, grâce à la bonté du Seigneur, à célébrer trois fois les solennels mystères de la Messe, nous ne pouvons vous parler longtemps de la lecture de l’Évangile, mais nous devons au moins en dire brièvement quelque chose : la nativité de notre Rédempteur nous y oblige. Pourquoi donc, au moment de la naissance du Seigneur, ce dénombrement du monde, si ce n’est pour nous faire comprendre que dans la chair, apparaissait celui qui devait enregistrer les élus dans l’éternité ? D’autre part le prophète dit des réprouvés : « Qu’ils soient rayés du livre des vivants, et ne soient point inscrits avec les justes. » De plus, il convient que le Seigneur naisse à Bethléem, d’autant que Bethléem est interprété “Maison du Pain”. Et en effet, c’est lui qui a dit : « Je suis le Pain vivant, descendu du ciel. » Ainsi, le lieu où naît le Seigneur a été auparavant appelé Maison du Pain, parce que là devait apparaître dans la chair celui qui, un jour, rassasierait intérieurement les âmes de ses élus. Il naît hors de la maison de ses parents, en un voyage, pour montrer qu’en prenant l’humanité, il naissait comme en un lieu étranger.
 
 [Responsory7]
 R. Heureuses les entrailles de la Vierge Marie, qui ont porté le Fils du Père éternel, et heureuses les mamelles qui ont allaité le Christ, le Seigneur :
@@ -200,8 +200,8 @@ Lecture du saint Évangile selon saint Luc
 En ce temps-là : Les bergers se dirent entre eux : « Passons donc jusqu’à Bethléem, et voyons cet événement qui est arrivé, et que le Seigneur nous a fait connaître. » Et le reste.
 _
 Homélie de saint Ambroise, Évêque
-!Livre 2 sur le Chapitre 2 de S. Luc, vers le milieu
-Considérez les commencements de l’Église naissante : le Christ naît, et déjà les pasteurs veillent, comme pour rassembler dans le bercail du Seigneur les nations qui, jusque-là, vivaient comme des brutes, afin de les garantir, au milieu des ombres de la nuit, de l’incursion de bêtes spirituelles. Il est juste que les pasteurs veillent, étant instruits par le bon Pasteur. Ainsi, le troupeau, c’est le peuple ; la nuit, c’est le monde ; les bergers sont les prêtres. Sans doute, il faut bien qu’il soit pasteur, celui auquel on a dit : « Sois vigilant, et confirme les autres. » Mais le Seigneur n’a pas seulement établi les Évêques pour défendre le troupeau, il y a encore destiné ses Anges.
+!livre 2 sur le Chapitre 2 de S. Luc, vers le milieu
+Considérez les commencements de l’Église naissante : le Christ naît, et déjà les pasteurs veillent, comme pour rassembler dans le bercail du Seigneur les nations qui, jusque-là, vivaient comme des brutes, afin de les garantir, au milieu des ombres de la nuit, de l’incursion de bêtes spirituelles. Il est juste que les pasteurs veillent, étant instruits par le bon Pasteur. Ainsi, le troupeau, c’est le peuple ; la nuit, c’est le monde ; les bergers sont les prêtres. Sans doute, il faut bien qu’il soit pasteur, celui auquel on a dit : « Sois vigilant, et confirme les autres. » Mais le Seigneur n’a pas seulement établi les évêques pour défendre le troupeau, il y a encore destiné ses anges.
 
 [Responsory8]
 R. Le Verbe s’est fait chair, et il a habité parmi nous :
@@ -214,7 +214,7 @@ R. Et nous avons vu sa gloire, sa gloire comme du Fils unique du Père, étant p
 [Lectio9]
 Lecture du saint Évangile selon saint Jean
 !Jn 1:1-14
-En ce temps-là : Au commencement était le Verbe, et le Verbe était en Dieu, et le Verbe était Dieu. Et le reste.
+Au commencement était le Verbe, et le Verbe était en Dieu, et le Verbe était Dieu. Et le reste.
 _
 Homélie de saint Augustin, Évêque
 !Traité 1 sur Jean, vers le milieu
@@ -222,10 +222,10 @@ Afin que vous n’ayez pas du Verbe une idée basse, comme s’il s’agissait d
 &teDeum
 
 [Ant Laudes_]
-Qui avez-vous vu, * bergers ? Dites-le-nous, apprenez-nous quel est celui qui a apparu sur la terre ? Nous avons vu un nouveau-né, et les chœurs des Anges qui louaient le Seigneur, alléluia, alléluia.
+Qui avez-vous vu, * bergers ? Dites-le-nous, apprenez-nous quel est celui qui a apparu sur la terre ? Nous avons vu un nouveau-né, et les chœurs des anges qui louaient le Seigneur, alléluia, alléluia.
 Une jeune mère a enfanté * le Roi, dont le nom est éternel : elle unit les joies de la mère à l’honneur de la virginité. Avant elle, on n’a point vu ce prodige, on ne le verra pas après elle, alléluia.
-L’Ange dit aux bergers : * Je vous annonce une grande joie, car il vous est né aujourd’hui le Sauveur du monde, alléluia.
-À l’Ange se joignit * la multitude de l’armée céleste louant Dieu et disant : Gloire à Dieu au plus haut des Cieux, et sur la terre, paix aux hommes de bonne volonté, alléluia.
+L’ange dit aux bergers : * Je vous annonce une grande joie, car il vous est né aujourd’hui le Sauveur du monde, alléluia.
+À l’ange se joignit * la multitude de l’armée céleste louant Dieu et disant : Gloire à Dieu au plus haut des Cieux, et sur la terre, paix aux hommes de bonne volonté, alléluia.
 Un petit enfant, un fils, * aujourd’hui nous est né, et il sera appelé Dieu, Fort, alléluia, alléluia.
 
 [Capitulum Laudes]
@@ -265,13 +265,13 @@ Il s’est nourri d’un peu de lait,
 Lui qui rassasie jusqu’au petit oiseau.
 _
 Le chœur des Esprits célestes se réjouit,
-Et les Anges chantent à Dieu ;
+Et les anges chantent à Dieu ;
 Il se manifeste aux bergers,
 Le Pasteur, le Créateur de tous.
 _
 Gloire soit à vous, ô Jésus !
 Qui êtes né de la Vierge :
-Gloire au Père et à l’Esprit-Saint,
+Gloire au Père et à l’Esprit Saint,
 Dans les siècles éternels.
 Ainsi soit-il.
 
@@ -342,11 +342,11 @@ Dans le Seigneur * est la miséricorde, et en lui une abondante rédemption.;;12
 Je mettrai * un fils du fruit de tes entrailles sur ton trône.;;131
 
 [Ant 3]
-Aujourd’hui * est né le Christ, aujourd’hui le Sauveur est apparu ; aujourd’hui sur la terre chantent les Anges, se réjouissent les Archanges ; aujourd’hui les justes dans les transports de leur joie, répètent : Gloire à Dieu au plus haut des cieux, alléluia.
+Aujourd’hui * est né le Christ, aujourd’hui le Sauveur est apparu ; aujourd’hui sur la terre chantent les anges, se réjouissent les archanges ; aujourd’hui les justes dans les transports de leur joie, répètent : Gloire à Dieu au plus haut des cieux, alléluia.
 
 [Octava 3]
 !Commémoraison de l’octave de la Nativité
-Ant. Aujourd’hui * est né le Christ, aujourd’hui le Sauveur est apparu ; aujourd’hui sur la terre chantent les Anges, se réjouissent les Archanges ; aujourd’hui les justes dans les transports de leur joie, répètent : Gloire à Dieu au plus haut des cieux, alléluia.
+Ant. Aujourd’hui * est né le Christ, aujourd’hui le Sauveur est apparu ; aujourd’hui sur la terre chantent les anges, se réjouissent les archanges ; aujourd’hui les justes dans les transports de leur joie, répètent : Gloire à Dieu au plus haut des cieux, alléluia.
 _
 V. Le Seigneur a fait connaître, alléluia.
 R. Son salut, alléluia.
@@ -354,3 +354,25 @@ _
 $Oremus
 v. Nous vous en prions, Dieu tout puissant, que votre Fils éternel, par sa nouvelle naissance en notre chair, vienne nous délivrer de l’ancien esclavage qui nous maintient sous le joug du péché.
 $Per eumdem
+
+[Ant Laudes]
+@:Ant Laudes_
+(sed rubrica cisterciensis)
+@:Ant LaudesC
+
+[Ant LaudesC]
+Une jeune mère a enfanté * le Roi, dont le nom est éternel : elle unit les joies de la mère à l’honneur de la virginité. Avant elle, on n’a point vu ce prodige, on ne le verra pas après elle, alléluia.
+Une lumière s’est levée * sur nous : car aujourd’hui le Sauveur est né, alléluia.
+Aujourd’hui la Vierge fidèle, * bien qu’elle ait engendré le Verbe incarné, est demeurée vierge après l’enfantement ; la louant tous, nous disons : Vous êtes bénie entre les femmes.
+Réjouissons-nous, tous les fidèles, * notre Sauveur est né dans le monde ; aujourd’hui est sorti le rejeton d’une noble souche, et la pureté virginale demeure.
+Aujourd’hui * la Vierge intacte nous a engendré Dieu revêtu de membres délicats, qu’elle a mérité d’allaiter ; adorons-Le tous, Lui qui est venu nous sauver.
+
+[Versum 1]
+@:Versum 1_
+(sed rubrica cisterciensis)
+@:Versum 1C
+
+[Versum 1C]
+V. Béni soit celui qui vient au nom du Seigneur.
+R. Le Seigneur est Dieu, et Il nous a éclairés.
+

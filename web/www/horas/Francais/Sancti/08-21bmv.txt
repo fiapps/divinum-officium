@@ -1,5 +1,7 @@
 [Rank]
-Septième jour de l’octave de l’Assomption;;Semiduplex;;2;;ex Sancti/08-15
+Septième jour de l’octave de l’Assomption;;Semiduplex;;2;;vide Sancti/08-15t
+(sed rubrica 1954 aut rubrica 196)
+Septième jour de l’octave de l’Assomption;;Semiduplex;;2;;vide Sancti/08-15
 
 [Lectio1]
 Du Cantique des Cantiques
@@ -38,3 +40,13 @@ Mais qui peut suffisamment concevoir combien glorieuse est la Reine du monde en 
 
 [Lectio6]
 Les doux baisers déposés sur les lèvres de l’Enfant, auxquels la mère applaudissait sur son sein virginal. Mais ne considérerions-nous pas comme encore plus heureux ceux qu’elle a reçus aujourd’hui de la bouche de celui qui est assis à la droite du Père, lorsqu’elle montait vers le trône de gloire, chantant les noces et disant : « Qu’il me baise d’un baiser de sa bouche ! » Qui peut décrire la génération du Christ et l’assomption de Marie ? Car autant elle a reçu de grâce sur terre parmi tous, autant elle obtient maintenant dans les cieux une gloire singulière.
+
+[Ant 1] (rubrica cisterciensis)
+@Sancti/08-16bmv
+
+[Versum 1] (rubrica cisterciensis)
+@SanctiM/08-15
+
+[Versum 2] (rubrica cisterciensis)
+@:Versum 1
+
