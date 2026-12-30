@@ -1,5 +1,5 @@
 [Officium]
-1er dimanche de Carême 
+1er dimanche de Carême
 
 [Ant 1]
 Alors tu invoqueras, * et le Seigneur t’exaucera ; tu crieras, et il dira : Me voici.
@@ -63,7 +63,7 @@ R. Épargnez, Seigneur, épargnez votre peuple, et ne livrez pas votre héritage
 [Lectio4]
 Sermon de saint Léon, Pape
 !Sermon 4 sur le Carême
-Mes bien-aimés, ayant à vous prêcher le grand jeûne, le plus saint, quel meilleur début choisirai-je que de commencer par les paroles de l’Apôtre en qui le Christ parlait, et de dire ce qu’on a lu : « Voici maintenant le temps favorable, voici maintenant le jour du salut » ? À la vérité, il n’est aucune époque qui ne soit pleine des bienfaits divins, et toujours, à la miséricorde de Dieu, sa grâce elle-même nous prépare un accès. Mais maintenant tous les cœurs doivent apporter plus d’application à leur progrès spirituels et s’y exciter avec une plus large confiance, puisque nous sommes invités à tous nos devoirs de piété, par le retour du jour de notre rédemption, pour que le sacrement de la passion du Seigneur, plus excellent que tout, soit par nous célébré avec des corps et des esprits purifiés.
+Mes bien-aimés, ayant à vous prêcher le grand jeûne, le plus saint, quel meilleur début choisirai-je que de commencer par les paroles de l’Apôtre en qui le Christ parlait, et de dire ce qu’on a lu : « Voici maintenant le temps favorable, voici maintenant le jour du salut » ? À la vérité, il n’est aucune époque qui ne soit pleine des bienfaits divins, et toujours, à la miséricorde de Dieu, sa grâce elle-même nous prépare un accès. Mais maintenant tous les cœurs doivent apporter plus d’application à leur progrès spirituels et s’y exciter avec une plus large confiance, puisque nous sommes invités à tous nos devoirs de piété, par le retour du jour de notre Rédemption, pour que le sacrement de la Passion du Seigneur, plus excellent que tout, soit par nous célébré avec des corps et des esprits purifiés.
 
 [Responsory4]
 R. Corrigeons, en devenant meilleurs, nos fautes d’ignorance, de peur que, surpris par le jour de la mort, nous ne cherchions un délai pour la pénitence, sans pouvoir l’obtenir.
@@ -93,7 +93,7 @@ R. Pour qu’au jour de la résurrection nous soyons glorifiés avec le Seigneur
 
 [Lectio7]
 Lecture du saint Évangile selon saint Matthieu
-!Mt 4:1-11.
+!Mt 4:1-11
 En ce temps-là : Jésus fut conduit au désert par l’Esprit pour être tenté par le diable. Et après avoir jeûné quarante jours et quarante nuits, il eut faim. Et le reste.
 _
 Homélie de saint Grégoire, Pape
@@ -119,15 +119,15 @@ R. Alors elle éclatera comme le matin, ta lumière, et elle rayonnera de ton vi
 Mais nous devons savoir que la tentation se réalise de trois manières : par suggestion, par délectation et par consentement. Pour nous, quand nous sommes tentés, d’ordinaire nous glissons dans la délectation ou même dans le consentement, car nés du péché de la chair, nous portons jusqu’en nous-mêmes la cause des combats que nous endurons. Or Dieu qui, incarné dans le sein d’une Vierge, était venu sans péché dans le monde, n’endurait en lui-même aucune contradiction. Il a donc pu être tenté par suggestion, niais la délectation du péché n’a pas mordu sur son âme. Et c’est pourquoi toute cette tentation du démon n’a été qu’extérieure et non pas intérieure.
 
 [Responsory9]
-R. Dieu a ordonné à ses anges de te garder dans toutes tes voies :
+R. Dieu a commandé à Ses anges de te garder dans toutes tes voies :
 * Ils te porteront dans leurs mains pour que jamais tu ne heurtes ton pied à la pierre.
-V. Tu marcheras sur l’aspic et le basilic et tu écraseras le lion et le dragon.
+V. Tu marcheras sur l’aspic et sur le basilic, et tu fouleras aux pieds le lion et le dragon.
 R. Ils te porteront dans leurs mains pour que jamais tu ne heurtes ton pied à la pierre.
 &Gloria
 R. Ils te porteront dans leurs mains pour que jamais tu ne heurtes ton pied à la pierre.
 
 [Ant Laudes]
-Créez en moi un cœur pur, * ô Dieu, et renouvelez au fond de mon cœur l’esprit de droiture.
+Ô Dieu, créez en moi un cœur pur, * et renouvelez un esprit droit dans mon sein.
 Ô Seigneur, * sauvez-moi, ô Seigneur, donnez la prospérité.
 Ainsi je vous bénirai * ma vie durant. Seigneur ; en votre nom je lèverai mes mains.
 En esprit d’humilité * et avec un cœur contrit, puissions-nous, Seigneur, être reçus par vous, et que notre sacrifice soit agréé par vous aujourd’hui et qu’il vous plaise, Seigneur Dieu.
@@ -221,3 +221,14 @@ Avec qui règne l’Esprit, Votre égal,
 Dans tous les siècles.
 Ainsi soit-il.
 
+[Ant 1] (rubrica cisterciensis aut rubrica praedicatorum)
+Voici maintenant * le temps favorable, voici maintenant le jour du salut. En ces jours donc, montrons-nous ministres de Dieu par une grande patience, par les veilles, les jeûnes et une charité sans feinte.
+
+[Ant Tertia] (rubrica cisterciensis)
+Dans un esprit d’humilité * et avec un cœur contrit, puissions-nous être reçus de Vous, Seigneur, et que notre sacrifice s’accomplisse de telle sorte qu’il soit reçu aujourd’hui par Vous et qu’il Vous soit agréable, Seigneur Dieu.
+
+[Ant Sexta] (rubrica cisterciensis)
+Tu adoreras le Seigneur * ton Dieu, et tu ne serviras que Lui seul.
+
+[Ant Nona] (rubrica cisterciensis aut rubrica praedicatorum)
+Retire-toi, Satan, * tu ne tenteras point le Seigneur ton Dieu.

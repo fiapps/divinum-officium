@@ -2,7 +2,7 @@
 Ss. Anges gardiens
 
 [Introitus]
-!Ps 102:20.
+!Ps 102:20
 v. Bénissez le Seigneur, vous tous, ses anges, qui êtes puissants et forts ; qui exécutez sa parole, pour obéir à la voix de ses ordres.
 !Ps 102:1
 Mon âme, bénis le Seigneur, et que tout ce qui est au dedans de moi bénisse son saint Nom.
@@ -14,22 +14,22 @@ v. Bénissez le Seigneur, vous tous, ses anges, qui êtes puissants et forts ; q
 $Per Dominum
 
 [Lectio]
-Léctio libri Exodi.
-!Exod 23:20-23
+Lecture du Livre de l’Exode
+!Ex 23:20-23
 Voici ce que dit le Seigneur Dieu : Voici que j’enverrai mon ange, afin qu’il marche devant vous, qu’il vous garde pendant le chemin et qu’il vous fasse entrer dans la terre que je vous ai préparée. Respectez-le, écoutez sa voix et gardez-vous bien de le mépriser, parce qu’il ne vous pardonnera point lorsque vous pécherez, et parce que mon nom est en Lui. Si vous écoutez sa voix et si vous faites tout ce que je vous dis, je serai l’ennemi de vos ennemis et j’affligerai ceux qui vous affligent. Mon ange marchera devant vous.
 
 [Graduale]
 !Ps 90:11-12
 Dieu a commandé pour toi à ses anges de te garder dans toutes tes voies.
 V. Ils te porteront dans leurs mains, de peur que tu ne heurtes ton pied contre la pierre. Alléluia, alléluia.
-!Ps 102:21.
+!Ps 102:21
 Bénissez le Seigneur, vous toutes, ses armées ; vous, ses ministres, qui faites sa volonté. Alléluia.
 
 [GradualeP]
 Alléluia, alléluia
 !Ps 137:1-2
 Sous le regard des anges, je vous chanterai : j’adorerai dans votre saint temple, et je louerai votre nom. Alléluia.
-!Matt 28:2
+!Mt 28:2
 V. Un ange du Seigneur descendit du ciel et s’approchant il renversa la pierre et s’assit dessus. Alléluia.
 
 [Tractus]

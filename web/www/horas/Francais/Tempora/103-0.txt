@@ -33,7 +33,7 @@ Du premier Livre des Maccabées
 
 [Lectio4]
 Du livre des Offices de saint Ambroise, Évêque
-!livre 1, chapitre 41
+!Livre 1, chapitre 41
 Comme la force d’âme ne se prouve pas seulement dans la prospérité, mais aussi dans l’adversité, jetons un regard sur les derniers instants de Judas Machabée. Judas, en effet, plus audacieux depuis la défaite de Nicanor, général du roi Démétrius, avait engagé les hostilités avec huit cents hommes contre les vingt mille de l’armée royale. Et comme les siens voulaient se retirer pour ne point être écrasés par le nombre, il leur conseilla de mourir avec gloire plutôt que de fuir honteusement. Aussi, la bataille engagée, comme la lutte durait depuis le point du jour, vers le soir, Judas, remarquant à l’aile droite des ennemis la présence des troupes les meilleures, attaqua cette aile et l’enfonça sans peine. Mais tandis qu’il poursuivait les fuyards, il donna à l’ennemi la facilité de l’attaquer par derrière. C’est alors qu’il trouva une mort plus glorieuse que ses triomphes.
 
 [Lectio5]
@@ -41,3 +41,6 @@ Qu’ajouterai-je pour Jonathas, son frère ? Combattant l’armée royale avec 
 
 [Lectio6]
 Elle se tint ferme, invaincue, cette cohorte de sept enfants qu’entouraient les légions royales. Les supplices échouèrent, les bourreaux s’arrêtèrent, mais ces martyrs ne défaillirent point. Dépouillé de la peau de sa tête, l’un avait changé son visage, mais avait accru son courage. À un autre, on avait ordonné de tirer la langue pour qu’on la coupât. « Dieu, répondit-il, n’entend pas seulement ceux qui parlent. Lui qui entendait les silences de Moïse, il entend les pensées muettes des siens, mieux que toutes les autres voix. Tu crains le fouet de la langue ; ne crains-tu pas le fouet du sang ? Il a une voix, lui aussi, ce sang qui crie vers Dieu, comme il criait en Abel. »
+
+[Ant 1] (rubrica cisterciensis)
+Ils ornèrent * la façade du temple de couronnes d’or et dédièrent l’autel au Seigneur, et il y eut une grande joie parmi le peuple.

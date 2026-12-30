@@ -144,7 +144,9 @@ sub specials {
 
     if ($item =~ /Commemoratio officii parvi/) {
       my %mariae = %{setupstring($lang, 'CommuneM/C12.txt')};
-      push(@s, $item, $mariae{"COP $hora"});
+      my $key = $item =~ s/\.//gr;
+      my $title = translate($key, $lang);
+      push(@s, $title eq $key ? $item : $title, $mariae{"COP $hora"});
       next;
     }
 
@@ -322,12 +324,14 @@ sub specials {
 
         if ($version =~ /cist/i) {
           push(@s, '$ant Salve Regina');
-        } elsif ($dayname[0] =~ /Adv|Nat/i
+        } elsif ($dayname[0] =~ /Adv/i) {
+          push(@s, '$ant Alma Redemptoris Mater in Adventu');
+        } elsif ($dayname[0] =~ /Nat/i
           || $month == 1
           || ($month == 2 && $day < 2)
           || ($month == 2 && $day == 2 && $hora !~ /Completorium/i))
         {
-          push(@s, '$ant Alma Redemptoris Mater');
+          push(@s, '$ant Alma Redemptoris Mater post Partum');
         } elsif (($month == 2 || $month == 3 || $dayname[0] =~ /Quad/i) && $dayname[0] !~ /Pasc/i) {
           push(@s, '$ant Ave Regina caelorum');
         } elsif ($dayname[0] =~ /Pasc/) {

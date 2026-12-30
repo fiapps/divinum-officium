@@ -11,7 +11,7 @@ Du Prophète Isaïe
 [Responsory1]
 R. Montagnes d’Israël, étendez vos rameaux, et fleurissez, et produisez des fruits :
 * Le jour du Seigneur est près de venir.
-V. Cieux, versez votre rosée d’en haut, et que les nuées pleuvent un juste ; que la terre s’ouvre et qu’elle germe un Sauveur.
+V. Cieux, répandez d’en haut votre rosée et que les nuées fassent pleuvoir le Juste ; que la terre s’ouvre et fasse germer le Sauveur.
 R. Le jour du Seigneur est près de venir.
 
 [Lectio2]
@@ -52,3 +52,5 @@ Que les montagnes éclatent * de joie, et les collines de justice, car le Seigne
 [Ant 3_]
 Cherchez le Seigneur, * tandis qu’Il peut être trouvé ; invoquez-Le, tandis qu’Il est proche, alléluia.
 
+[Ant 2] (rubrica cisterciensis)
+Réjouis-toi et sois dans l’allégresse, * fille de Sion, car voici que Je viens et J’habiterai au milieu de toi, dit le Seigneur.

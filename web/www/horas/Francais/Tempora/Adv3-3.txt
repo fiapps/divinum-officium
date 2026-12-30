@@ -5,7 +5,7 @@ Mercredi des Quatre-Temps de l’Avent
 Mercredi de la troisième semaine de l’Avent
 
 [Oratio]
-Faites, nous vous le demandons, Seigneur : que la solennité approchant de notre rédemption nous apporte avec elle les grâces nécessaires pour la vie présente et nous obtienne la récompense du bonheur éternel.
+Faites, nous vous le demandons, Seigneur : que la solennité approchant de notre Rédemption nous apporte avec elle les grâces nécessaires pour la vie présente et nous obtienne la récompense du bonheur éternel.
 $Per Dominum.
 
 [Lectio1]
@@ -32,13 +32,13 @@ R. Et toute la terre sera sa possession.
 [Responsory3]
 R. Le Seigneur Dominateur viendra bientôt :
 * Et son nom sera appelé Emmanuel.
-V. Dans ses jours s’élèvera la Justice et une abondance de paix.
+V. En Ses jours apparaîtra la justice et l’abondance de la paix.
 R. Et son nom sera appelé Emmanuel.
 &Gloria
 R. Et son nom sera appelé Emmanuel.
 
 [Ant 2]
-Il fut envoyé, l’ange * Gabriel, à Marie, vierge fiancée à Joseph.
+L’ange Gabriel * fut envoyé à la Vierge Marie, fiancée à Joseph.
 
 [Ant 3]
 Voici la servante du Seigneur, * qu’il me soit fait selon votre parole.

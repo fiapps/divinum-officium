@@ -31,7 +31,7 @@ Commencement du Livre de l’Ecclésiastique
 
 [Lectio4]
 Du livre des Morales de saint Grégoire, Pape
-!livre I, chapitre 10, sur le chapitre 1 du Livre de Job
+!Livre I, chapitre 10, sur le chapitre 1 du Livre de Job
 Il y en a quelques-uns qui négligent de réformer leur vie. Dans leur désir passionné des biens qui passent, dans leur inintelligence des biens éternels ou le mépris de ce qu’ils en connaissent, ils ne souffrent pas de leur état et sont incapables d’un bon dessein. Sans considération des biens d’en haut qu’ils ont perdus, ils se croient heureux, pauvres gens, de posséder ceux d’ici-bas. Jamais ils n’élèvent le regard de leur esprit vers la lumière de la vérité pour laquelle ils ont été formés, jamais ils ne tendent la pointe de leur désir vers la contemplation de l’éternelle patrie. S’abandonnant aux jouissances où ils se sont jetés, ils aiment, au lieu de leur patrie, l’exil qui fait leur souffrance. Dans leur aveuglement dont ils s’accommodent, ils exultent comme s’ils étaient dans la clarté de la lumière.
 
 [Lectio5]
@@ -39,3 +39,6 @@ Au contraire, les âmes des élus, voyant le néant des biens qui passent, reche
 
 [Lectio6]
 Il faut aussi observer qu’aucune peine de l’âme ne se mêle aux actions inconsidérées. En effet, celui qui vit sans réfléchir et qui s’abandonne en aveugle au hasard des événements, n’est jamais en proie au tourment des préoccupations. Mais celui qui, mieux avisé, applique son âme à raisonner sa conduite, s’observe et met de la prudence dans tous ses actes. De peur qu’une conséquence imprévue et fâcheuse ne résulte de la démarche qu’il veut faire, il tâte, pour ainsi dire, le terrain, en y posant doucement le pied de sa pensée. I pèse cette action, et par là il évite que la crainte ne le retienne, quand il faudrait agir, que la précipitation ne l’emporte, quand il y aurait lieu de différer, que le mal, par la concupiscence, ne le vainque dans une guerre ouverte, ou que le bien, à cause de la vaine gloire, ne lui devienne un piège qui le fasse trébucher.
+
+[Ant 1] (rubrica cisterciensis)
+Mon fils, soyez attentif * à ma sagesse et prêtez l’oreille aux paroles de ma bouche, car le Seigneur a fondé la terre par la sagesse et affermi les cieux par la prudence.

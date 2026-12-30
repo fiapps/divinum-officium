@@ -2,15 +2,15 @@
 Sabbato Sancto
 
 [Ant Matutinum]
-Dans la paix tout aussitôt, je dormirai et me reposerai.;;4
-Il habitera dans ton tabernacle et se reposera sur ta sainte montagne.;;14
+Et moi je dormirai et me reposerai en paix.;;4
+Il habitera dans Votre tabernacle, il reposera sur Votre montagne sainte.;;14
 Ma chair se reposera dans l’espérance.;;15
-Élevez-vous, portes éternelles et le Roi de gloire entrera.;;23
+Élevez-vous, portes éternelles, et le Roi de gloire entrera.;;23
 Je crois que je verrai les biens du Seigneur dans la terre des vivants.;;26
 Seigneur, Vous avez tiré mon âme de l’enfer.;;29
 Dieu m’aide et le Seigneur est le soutien de mon âme.;;53
 Dans la paix a été établi son lieu et dans Sion son habitation.;;75
-Je suis comme un homme sans secours, libre parmi les morts.;;87
+Je suis devenu comme un homme dénué de tout secours, libre parmi les morts.;;87
 
 [Nocturn 1 Versum]
 V. Dans la paix tout aussitôt.
@@ -118,15 +118,15 @@ R. Voilà comment meurt le juste, et personne n’y pense en son cœur : les hom
 [Lectio7]
 De l’Épître du bienheureux Apôtre Paul aux Hébreux
 !He 9:11-14
-11 Le Christ, se présentant comme le Grand Prêtre des biens à venir, c’est en passant par un tabernacle plus grand et plus parfait, non fait de main d’homme, c’est-à-dire distinct de notre monde créé, 
+11 Le Christ, se présentant comme le Grand Prêtre des biens à venir, c’est en passant par un tabernacle plus grand et plus parfait, non fait de main d’homme, c’est-à-dire distinct de notre monde créé,
 12 et non plus avec le sang des boucs et des veaux, mais avec Son propre sang, qu’Il est entré une fois pour toutes dans le Sanctuaire, ayant obtenu une Rédemption éternelle.
 13 Si, en effet, le sang des boucs et des taureaux et la cendre de génisse dont on asperge ceux qui sont souillés les sanctifient pour la purification de la chair,
 14 combien plus le sang du Christ qui, par l’Esprit Saint, s’est offert lui-même sans tache à Dieu, purifiera-t-il notre conscience des œuvres mortes, pour servir le Dieu vivant !
 
 [Responsory7]
-R. Les rois de la terre se sont levés et les princes se sont réunis,
+R. Les rois de la terre se sont levés, et les princes se sont assemblés,
 * Contre le Seigneur et contre son Christ.
-V. Pourquoi ont-elles frémi, les nations, et les peuples ont-ils conçu de vaines pensées ?
+V. Pourquoi les nations ont-elles frémi, et les peuples ont-ils formé de vains desseins ?
 R. Contre le Seigneur et contre son Christ.
 
 [Lectio8]
@@ -138,9 +138,9 @@ R. Contre le Seigneur et contre son Christ.
 
 [Responsory8]
 R. J’ai été compté parmi ceux qui descendent dans la fosse :
-* Je suis devenu comme un homme sans secours, libre parmi les morts.
-V. Ils m’ont placé dans la fosse profonde, dans les ténèbres, dans l’ombre de la mort.
-R. Je suis devenu comme un homme sans secours, libre parmi les morts.
+* Je suis devenu comme un homme dénué de tout secours, libre parmi les morts.
+V. Ils m’ont mis dans une fosse profonde, dans des lieux ténébreux et à l’ombre de la mort.
+R. Je suis devenu comme un homme dénué de tout secours, libre parmi les morts.
 
 [Lectio9]
 !He 9:19-22
@@ -158,15 +158,15 @@ R. Plaçant des soldats pour le garder.
 R. Le Seigneur ayant été enseveli, ils scellèrent le sépulcre, roulant la pierre à l’ouverture du tombeau, * Plaçant des soldats pour le garder.
 
 [Ant Laudes]
-Ô mort, * je serai ta mort ; je serai ta morsure ô enfer. 
+Ô mort, * je serai ta mort ; je serai ta morsure ô enfer.
 Ils Le pleureront comme un fils unique parce que, bien qu’innocent, le Seigneur a été mis à mort.
-(sed rubrica tridentina) Ils Le pleureront comme un fils unique parce que, bien qu’innocent, le Seigneur a été mis à mort.;;42
+(sed rubrica tridentina nisi rubrica cisterciensis) Ils Le pleureront comme un fils unique parce que, bien qu’innocent, le Seigneur a été mis à mort.;;42
 Regardez, peuples de l’univers, et voyez Ma douleur.
-Arrachez Mon âme, Seigneur, à la puissance de l’enfer.;;222
+De la porte des enfers, délivrez mon âme, Seigneur.;;222
 Ô vous tous qui passez par le chemin, regardez et voyez s’il est douleur semblable à Ma douleur.
 
 [Versum 2]
-V. Ma chair se reposera en paix.
+V. Ma chair se reposera dans l’espérance.
 R. Et Vous ne permettrez pas que Votre Saint voie la corruption.
 
 [Ant 2]

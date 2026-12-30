@@ -27,7 +27,7 @@ La maladie est terrassée ;
 Les corps infirmes qui gisaient là
 Sont rendus à la santé.
 _
-Aussi notre chœur chante en son honneur 
+Aussi notre chœur chante en son honneur
 Une louange déférente à ses palmes glorieuses
 Pour que ses pieuses prières
 Nous aident en tout temps.
@@ -35,7 +35,7 @@ _
 Salut, honneur, puissance à Celui qui,
 Brillant sur le trône du ciel,
 Gouverne l’enchaînement du monde entier,
-Dieu trine et un, 
+Dieu trine et un,
 Amen.
 
 [Hymnus1 Vespera]
@@ -54,7 +54,7 @@ La maladie est terrassée ;
 Les corps infirmes qui gisaient là
 Sont rendus à la santé.
 _
-Aussi notre chœur chante en son honneur 
+Aussi notre chœur chante en son honneur
 Une louange déférente à ses palmes glorieuses
 Pour que ses pieuses prières
 Nous aident en tout temps.
@@ -62,7 +62,7 @@ _
 Salut, honneur, puissance à Celui qui,
 Brillant sur le trône du ciel,
 Gouverne l’enchaînement du monde entier,
-Dieu trine et un, 
+Dieu trine et un,
 Amen.
 
 [Versum 1]
@@ -80,15 +80,15 @@ $Per Dominum.
 Le Seigneur, Roi des Confesseurs, * Venez, adorons-Le.
 
 [Ant Matutinum]
-Heureux l’homme * qui médite la loi du Seigneur : sa volonté reste constante, jour et nuit, et toutes ses œuvres toujours réussiront.
-Heureux ce Saint * qui a eu confiance dans le Seigneur, a prêché le commandement du Seigneur et a été établi sur sa montagne sainte.
+Heureux l’homme * qui médite la loi du Seigneur : sa volonté demeure constante jour et nuit, et tout ce qu’il fera réussira toujours.
+Heureux ce saint * qui a mis sa confiance dans le Seigneur, a proclamé le précepte du Seigneur et a été établi sur Sa montagne sainte.
 Vous êtes ma gloire, * et vous êtes mon soutien, Seigneur ; vous avez relevé ma tête et, du haut de votre montagne sainte, vous m’avez exaucé.
 Le Seigneur * a exaucé son Saint qui l’invoquait ; le Seigneur l’a exaucé et l’a établi dans la paix.
 Qu’ils se réjouissent, * tous ceux qui espèrent en vous. Seigneur ; car vous avez béni le juste et du bouclier de votre faveur vous l’avez couronné.
-Seigneur, notre Maître, * qu’admirable est votre nom par toute la terre : car de gloire et d’honneur, vous avez couronné votre Saint et vous l’avez établi sur les œuvres de vos mains.
+Seigneur, notre Maître, * que Votre Nom est admirable dans toute la terre ! Car Vous avez couronné Votre saint de gloire et d’honneur et Vous l’avez établi sur les œuvres de Vos mains.
 Seigneur, * ce Saint habitera dans votre tabernacle, il a pratiqué la justice et il reposera sur votre montagne sainte.
 La vie qu’il vous a demandée, * vous la lui avez donnée, Seigneur, vous l’avez couvert de gloire et de splendeur, vous avez mis sur sa tête, une couronne en pierre précieuse.
-Celui-ci recevra * la bénédiction du Seigneur et la miséricorde du Dieu son sauveur ; car voilà bien la génération de ceux qui cherchent le Seigneur.
+Celui-ci recevra la bénédiction du Seigneur * et la miséricorde de Dieu son Sauveur, car telle est la génération de ceux qui cherchent le Seigneur.
 
 [Nocturn 2 Versum]
 V. Le Seigneur l’a choisi pour son prêtre.
@@ -112,7 +112,7 @@ De la première Épître du bienheureux Apôtre Paul à Timothée
 [Responsory1]
 R. Très bien, bon et fidèle serviteur, parce que tu as été fidèle pour peu de choses, je t’établirai sur beaucoup :
 * Entre dans la joie de ton Seigneur.
-V. Seigneur, vous m’aviez confié cinq talents, en voici cinq autres que j’ai gagnés.
+V. Seigneur, Vous m’aviez confié cinq talents ; en voici cinq autres que j’ai gagnés.
 R. Entre dans la joie de ton Seigneur.
 
 [Lectio2]
@@ -142,12 +142,12 @@ R. C’est pourquoi par serment le Seigneur l’a fait grandir pour son peuple.
 8 par la solidité inattaquable de ta parole, pour la plus grande confusion de l’adversaire, qui ne trouvera aucune critique à faire sur nous.
 
 [Responsory3]
-R. Le Seigneur l’a juré et il ne se dédira pas :
-* Tu es prêtre pour l’éternité, selon l’ordre de Melchisédech.
-V. Le Seigneur a dit à mon Seigneur : Assieds-toi à ma droite.
-R. Tu es prêtre pour l’éternité, selon l’ordre de Melchisédech.
+R. Le Seigneur a juré, et Il ne S’en repentira point :
+* Vous êtes prêtre à jamais selon l’ordre de Melchisédech.
+V. Le Seigneur a dit à mon Seigneur : Asseyez-Vous à ma droite.
+R. Vous êtes prêtre à jamais selon l’ordre de Melchisédech.
 &Gloria
-R. Tu es prêtre pour l’éternité, selon l’ordre de Melchisédech.
+R. Vous êtes prêtre à jamais selon l’ordre de Melchisédech.
 
 [Lectio4]
 Sermon de saint Maxime, Évêque
@@ -156,18 +156,18 @@ Aux louanges de notre saint et bienheureux Père N. dont nous célébrons la fê
 
 [Responsory4]
 R. J’ai trouvé David, mon serviteur, je l’ai oint de mon huile sainte :
-* Car ma main le secourra.
+* Car Ma main l’assistera.
 V. L’ennemi ne gagnera rien, sur lui et le fils d’iniquité ne lui nuira pas.
-R. Car ma main le secourra.
+R. Car Ma main l’assistera.
 
 [Lectio5]
 C’est ainsi que tout ce qu’il y a de vertu et de grâce dans ce peuple saint découle de lui, comme d’une source très limpide, découle la pureté de tous les petits ruisseaux. En effet, c’est parce qu’il pratiquait une chasteté courageuse, parce qu’il se faisait un honneur de vivre dans une abstinence rigoureuse, parce qu’il était doué des charmes de la douceur, qu’il a porté les hommes à aimer Dieu. Et c’est parce qu’il brillait dans l’administration de sa charge pastorale, qu’il a laissé parmi ses disciples, de nombreux imitateurs de son sacerdoce.
 
 [Responsory5]
 R. J’ai donné mon secours au puissant et j’ai élevé celui que j’ai élu parmi mon peuple.
-* Car ma main le secourra.
-V. J’ai trouvé David mon serviteur et je l’ai oint de mon huile sainte.
-R. Car ma main le secourra.
+* Car Ma main l’assistera.
+V. J’ai trouvé David, Mon serviteur ; Je l’ai oint de Mon huile sainte.
+R. Car Ma main l’assistera.
 
 [Lectio6]
 C’est avec raison qu’en ce jour rendu pour nous très joyeux, par le passage au ciel, de notre Bienheureux Père N., nous avons chanté ce verset du psaume : « La mémoire du juste sera éternelle. » Il est digne en effet de demeurer dans la mémoire des hommes, celui qui est passé aux joies des anges. Une parole divine nous apprend à ne louer personne pendant sa vie, ce qui revient à dire : « Louez l’homme après sa mort, exaltez-le quand il n’est plus. » Il est plus utile de combler d’éloges la mémoire des hommes que de leur décerner la gloire pendant leur existence, cela pour une double raison : afin d’exalter surtout les mérites de la sainteté, quand la flatterie ne peut plus être le mobile de celui qui loue, et ne peut plus enorgueillir celui qui en est l’objet.
@@ -199,7 +199,7 @@ R. Et il l’a couronné aux portes du paradis.
 Quel est donc cet homme qui part pour un voyage, sinon notre Rédempteur qui, dans la chair même qu’il avait prise, est monté au ciel ? Car la terre est le lieu propre de la chair : et celle-ci est en quelque sorte conduite en pèlerinage, quand elle est placée dans le ciel par notre Rédempteur. Mais cet homme, partant pour un voyage, remit ses biens à ses serviteurs, parce qu’il laissa à ses fidèles des dons spirituels. À l’un il confia cinq talents, à un autre, deux, à un troisième, un seul. C’est qu’en effet le corps a cinq sens : la vue, l’ouïe, le goût, l’odorat et le toucher. Le don des cinq talents exprime donc le don des cinq sens, c’est-à-dire de la connaissance des choses extérieures. Les deux talents désignent l’intelligence et l’action. L’unique talent représente seulement l’intelligence.
 
 [Responsory8]
-R. Ceignez vos reins, et ayez en vos mains des lampes allumées ;
+R. Que vos reins soient ceints et vos lampes allumées dans vos mains ;
 * Soyez semblables à des hommes qui attendent que leur maître revienne des noces.
 V. Veillez donc, parce que vous ne savez pas à quelle heure votre Seigneur viendra.
 R. Soyez semblables à des hommes qui attendent que leur maître revienne des noces.
@@ -246,7 +246,7 @@ V. Le Seigneur l’a conduit par des voies de droiture.
 R. Et il lui a montré le royaume de Dieu.
 
 [Ant 2]
-C’est bien, serviteur bon * et fidèle, parce que tu as été fidèle sur peu de choses, je t’établirai sur beaucoup, dit le Seigneur.
+C’est bien, serviteur bon * et fidèle, parce que tu as été fidèle en peu de choses, je t’établirai sur beaucoup, dit le Seigneur.
 
 [Lectio Prima]
 !Si 45:19-20
@@ -329,7 +329,7 @@ Lecture du saint Évangile selon saint Matthieu
 En ce temps-là, Jésus dit à ses disciples : Veillez, car vous ne savez pas à quelle heure votre Seigneur viendra. Et le reste.
 _
 Homélie de saint Hilaire, Évêque
-!Commentaire sur S. Matthieu chapitre 26
+!Commentaire sur S. Matthieu, chapitre 26
 Pour que nous sachions que l’ignorance de ce jour est le propre de tous et qu’elle n’est pas sans une raison utile de silence, le Seigneur nous exhorte à veiller en raison de l’approche du voleur et à être retenus par l’assiduité des prières, attachés à tous les commandements qu’il nous a donnés. Car il montre que le voleur est rusé, vigilant pour nous dépouiller, qui guette les maisons de nos corps pour les attaquer, afin de nous transpercer par ses ruses et ses séductions alors que nous sommes négligents et endormis. Il est donc nécessaire que nous soyons prêts, car l’ignorance de ce jour suscite une sollicitude attentive dans l’attente suspendue
 
 [Lectio8 in 2 loco]
@@ -357,11 +357,11 @@ $Per Dominum
 
 [Lectio]
 Lecture du Livre de la Sagesse
-!Si 44:16-27; 45, 3-20.
+!Si 44:16-27 ; 45:3-20
 Voici le grand pontife qui, pendant sa vie, a plu à Dieu et a été trouvé juste, et au temps de la colère il est devenu la réconciliation. Il ne s’en est pas trouvé de semblable dans l’observance de la loi du Très-Haut. C’est pourquoi le Seigneur a juré de le faire croître dans son peuple. Il a béni en lui toutes les nations, et a confirmé en lui son alliance. Il l’a reconnu par ses bénédictions, il lui a continué sa miséricorde ; et lui-même a trouvé grâce aux yeux du Seigneur. Il l’a glorifié devant les rois et lui a donné une couronne de gloire. Il a établi avec lui une alliance éternelle et lui a donné le sacerdoce suprême. Il l’a rendu heureux dans la gloire pour exercer le sacerdoce, louer son nom et lui offrir un digne encens en agréable odeur.
 
 [Graduale]
-!Si 44:16.
+!Si 44:16
 Voici un grand prêtre qui, pendant sa vie, fut agréable à Dieu.
 !Si 44:20
 Il ne s’en est pas trouvé de semblable dans l’observance de la loi du Très-Haut. Alléluia, alléluia.
@@ -375,18 +375,18 @@ Tu es prêtre à jamais selon l’ordre de Melchisédech. Alléluia.
 V. Voici le pontife que le Seigneur a couronné. Alléluia.
 
 [Tractus]
-!Si 44:16.
+!Si 44:16
 Voici un grand prêtre qui, pendant sa vie, fut agréable à Dieu.
 !Si 44:20
-Il ne s’en est pas trouvé de semblable dans l’observance de la loi du Très-Haut.
+Il ne s’en est pas trouvé de semblable à lui pour conserver la loi du Très-Haut.
 !Ps 111:1-3
 Heureux l’homme qui craint le Seigneur et qui met ses délices dans ses commandements.
-V. Sa postérité sera puissante sur la terre ; la race des hommes droits sera bénie.
-V. La gloire et la richesse remplissent sa maison ; et sa justice demeure dans tous les siècles.
+V. Sa race sera puissante sur la terre ; la postérité des justes sera bénie.
+V. La gloire et les richesses sont dans sa maison, et sa justice demeure dans tous les siècles.
 
 [Evangelium]
 Évangile ++ selon saint Matthieu.
-!Mt 25:14-23.
+!Mt 25:14-23
 En ce temps-là, Jésus dit à ses disciples cette parabole : « Partant pour un voyage, un homme appela ses serviteurs et leur remit ses biens. Il donna à l’un cinq talents, à l’autre deux et au troisième un, à chacun selon sa capacité, et il partit aussitôt. Celui qui avait reçu cinq talents s’en alla, les fit valoir et en gagna cinq autres. De même, celui qui en avait reçu deux en gagna deux autres. Celui qui n’en avait reçu qu’un s’en alla creuser la terre et y cacha l’argent de son maître. Longtemps après, le maître de ces serviteurs revint et leur fit rendre compte. Celui qui avait reçu cinq talents s’approcha, en apporta cinq autres, disant : “Seigneur, tu m’avais remis cinq talents, en voici cinq autres que j’ai gagnés.” Son maître lui dit : “C’est bien, bon et fidèle serviteur : parce que tu as été fidèle en peu de choses, je t’établirai sur beaucoup ; entre dans la joie de ton maître.” Celui qui avait reçu deux talents s’approcha également et dit : “Seigneur, tu m’avais remis deux talents, en voici deux autres que j’ai gagnés.” Son maître lui dit : “C’est bien, bon et fidèle serviteur : parce que tu as été fidèle en peu de choses, je t’établirai sur beaucoup ; entre dans la joie de ton maître.” »
 
 [Secreta]
@@ -394,9 +394,12 @@ Que vos saints, Seigneur, nous réjouissent partout : en sorte que, rappelant le
 $Per Dominum.
 
 [Communio]
-!Lc 12:42.
+!Lc 12:42
 Voici le serviteur fidèle et prudent que le Seigneur a établi sur sa famille pour qu’il donne à chacun en temps voulu sa mesure de blé. (Alléluia.)
 
 [Postcommunio]
 Nous vous en prions, Dieu tout-puissant : accordez, par l’intercession de saint N., votre évêque et confesseur, que, rendant grâce pour les dons reçus, nous acquérions de plus grands bienfaits.
 $Per Dominum
+
+[Lectio9 in 2 loco]
+Mais si, à la vue de la longue patience de Dieu, qui se prolonge pour le salut des hommes, ce serviteur s’enorgueillit à l’égard de ses compagnons de service et se livre aux vices et aux désordres du siècle, n’ayant d’autre souci que les biens présents et le soin de son ventre, le Seigneur viendra au jour où il ne L’attendra plus. Il le séparera des biens qu’Il lui avait promis et lui assignera sa part avec les hypocrites dans l’éternité du supplice, parce qu’il aura cessé d’attendre Son avènement, désobéi à Ses commandements, recherché les biens présents, vécu à la manière des Gentils et, ne croyant plus au jugement, accablé de faim, de soif et de coups la famille confiée à ses soins.

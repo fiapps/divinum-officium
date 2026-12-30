@@ -6,3 +6,70 @@ Glorifiez-moi, mon Père, * en vous-même, de la gloire que j’ai eue en vous a
 
 [Responsory5]
 @Tempora/Quad6-0:Responsory6:s/ qui cherchent mon âme//g
+
+[Lectio9]
+@Tempora/Quad6-0:Lectio7:s/ Sur cette montagne.*//s
+
+[Lectio10]
+@Tempora/Quad6-0:Lectio7:s/.* (Sur cette montagne)/$1/s s/$/~/
+@Tempora/Quad6-0:Lectio8:s/ L’ânon était donc.*//s
+
+[Lectio11]
+@Tempora/Quad6-0:Lectio8:s/.* (L’ânon était donc)/$1/s s/$/~/
+@Tempora/Quad6-0:Lectio9:s/ Nous lisons dans saint Matthieu.*//s
+
+[Lectio12]
+@Tempora/Quad6-0:Lectio9:s/.* (Nous lisons dans saint Matthieu)/$1/s
+
+[Ant 3]
+Toute la foule * de ceux qui descendaient se mit, dans la joie, à louer Dieu à haute voix pour tous les miracles qu’ils avaient vus, disant : Béni soit le Roi qui vient au nom du Seigneur ! Paix dans le ciel et gloire au plus haut des cieux !
+
+[Responsory6]
+R. Comme le Seigneur entrait dans la cité sainte, les enfants des Hébreux, annonçant la résurrection pour la vie,
+* Des palmes à la main, criaient : Hosanna au plus haut des cieux !
+V. Lorsque le peuple apprit que Jésus venait à Jérusalem, tous sortirent à sa rencontre.
+R. Des palmes à la main, criaient : Hosanna au plus haut des cieux !
+
+[Responsory11]
+R. J’ai livré mon âme bien-aimée aux mains des impies et mon héritage est devenu pour moi comme un lion dans la forêt. L’adversaire a élevé la voix contre moi, disant : Rassemblez-vous et hâtez-vous de le dévorer.
+* Ils ont fait de moi un lieu désert et solitaire, et toute la terre a pleuré sur moi, car il ne s’est trouvé personne qui me reconnût et fît le bien.
+V. De nombreux pasteurs ont ravagé ma vigne et foulé aux pieds mon partage.
+R. Ils ont fait de moi un lieu désert et solitaire, et toute la terre a pleuré sur moi, car il ne s’est trouvé personne qui me reconnût et fît le bien.
+
+[Responsory Vespera 1] (rubrica cisterciensis)
+R. Des hommes menteurs m’ont environné : sans motif, ils m’ont frappé de fouets.
+* Mais Vous, Seigneur, qui êtes mon défenseur, vengez-moi.
+V. Parce que la tribulation est proche, et il n’y a personne qui porte secours.
+R. Mais Vous, Seigneur, qui êtes mon défenseur, vengez-moi.
+
+[Responsory9]
+R. J’ai souffert les outrages et les menaces de ceux qui vivaient en paix avec moi et se tenaient à mes côtés, disant : Trompons-le et nous l’emporterons sur lui. Mais Vous, Seigneur, Vous êtes avec moi comme un puissant guerrier. Qu’ils tombent dans un opprobre éternel, afin que je voie la vengeance que Vous tirerez d’eux,
+* Car c’est à Vous que j’ai exposé ma cause.
+@Tempora/Quad6-2:Responsory1:3
+R. Car c’est à Vous que j’ai exposé ma cause.
+
+[Responsory1]
+R. Au jour où je Vous ai invoqué, Seigneur, Vous m’avez dit : Ne crains point. Vous avez jugé ma cause,
+* Et Vous m’avez délivré, Seigneur, mon Dieu.
+@Tempora/Quad6-0:Responsory1:3
+R. Et Vous m’avez délivré, Seigneur, mon Dieu.
+
+[Responsory12]
+@Tempora/Quad6-1:Responsory3:1-2
+V. Et ils m’ont donné du fiel pour nourriture, et dans ma soif ils m’ont abreuvé de vinaigre.
+@Tempora/Quad6-1:Responsory3:4
+
+[Responsory10]
+@Tempora/Quad6-2:Responsory2:1-2
+V. Les outrages de ceux qui Vous insultent sont tombés sur moi.
+@Tempora/Quad6-2:Responsory2:4
+
+[Responsory7]
+@Tempora/Quad6-0::1-2
+V. Mais Vous, Seigneur des armées, qui jugez avec justice et sondez les reins et les cœurs,
+@Tempora/Quad6-0::4
+
+[Responsory3]
+@Tempora/Quad6-0::1-2:s/\?/./
+V. Celui qui vivait en paix avec moi, en qui j’avais confiance, a redoublé de perfidie contre moi.
+@Tempora/Quad6-0::4:s/\?/./

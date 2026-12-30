@@ -14,8 +14,8 @@ v. Le juste fleurira comme le palmier, il s’élèvera comme le cèdre du Liba
 $Qui vivis
 
 [Lectio]
-Épître de saint Paul aux Corinthiens.
-!1 Cor. 4:9-14
+Lecture de l’Épître du bienheureux Apôtre Paul aux Corinthiens
+!1 Co 4:9-14
 Mes frères, nous voici livrés en spectacle au monde, aux anges et aux hommes. Nous sommes fous à cause du Christ tandis que vous êtes sages dans le Christ. Nous sommes faibles tandis que vous êtes forts ; vous êtes à l’honneur, nous dans le mépris. Jusqu’à cette heure, nous souffrons la faim, la soif, la nudité. Nous sommes maltraités et errants, nous nous épuisons à travailler de nos mains. Nous sommes maudits et nous bénissons ; nous souffrons persécution et nous supportons. Nous sommes diffamés et nous réconfortons. Jusqu’à maintenant nous sommes devenus comme les ordures du monde, le rebut de tous. J’écris cela non pour votre confusion, mais pour vous instruire comme mes enfants bien-aimés dans le Christ Jésus, notre Seigneur.
 
 [Graduale]
@@ -29,7 +29,7 @@ Heureux l’homme qui craint le Seigneur et qui met ses délices dans ses comman
 !Ps 36:30-31
 La bouche du juste méditera la sagesse et sa langue annoncera l’équité.
 V. La loi de Dieu est dans son cœur et ses pas ne chancelleront pas.
-!Ps 111:1-3.
+!Ps 111:1-3
 Heureux l’homme qui craint le Seigneur et qui met ses délices dans ses commandements..
 V. Sa postérité sera puissante sur la terre ; la race des hommes droits sera bénie.
 V. La gloire et la richesse remplissent sa maison ; et sa justice demeure dans tous les siècles.
@@ -43,5 +43,5 @@ Nous vous immolons, Seigneur, une hostie de louange en mémoire de vos saints en
 $Per Dominum
 
 [Communio]
-!Matt 19:28 et 29.
+!Mt 19:28 et 29
 En vérité, je vous le dis ; vous qui avez tout quitté et m’avez suivi, vous recevrez le centuple, et posséderez la vie éternelle. (Alléluia.)

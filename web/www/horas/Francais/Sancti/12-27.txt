@@ -60,7 +60,7 @@ R. Qui mérita d’être honoré par le Seigneur, plus que les autres, par le pr
 [Lectio4]
 Du livre de saint Jérôme, Prêtre, sur les Écrivains ecclésiastiques
 !Chapitre 9
-L’Apôtre Jean, que Jésus aima beaucoup, fils de Zébédée, frère de l’Apôtre Jacques, qu’Hérode décapita après la passion du Seigneur, écrivit un Évangile, le dernier de tous, sur la prière des évêques d’Asie, pour combattre Cérinthe et les autres hérétiques et spécialement la doctrine alors naissante des Ébionites, qui prétendent que le Christ n’avait pas existé avant Marie. C’est ce qui le poussa à proclamer sa génération divine.
+L’Apôtre Jean, que Jésus aima beaucoup, fils de Zébédée, frère de l’Apôtre Jacques, qu’Hérode décapita après la Passion du Seigneur, écrivit un Évangile, le dernier de tous, sur la prière des évêques d’Asie, pour combattre Cérinthe et les autres hérétiques et spécialement la doctrine alors naissante des Ébionites, qui prétendent que le Christ n’avait pas existé avant Marie. C’est ce qui le poussa à proclamer sa génération divine.
 
 [Responsory4]
 R. Celui qui aura vaincu, j’en ferai une colonne dans mon temple, dit le Seigneur :
@@ -69,7 +69,7 @@ V. Au vainqueur je donnerai à manger du fruit de l’arbre de vie, qui est dans
 R. Et j’écrirai sur lui, mon nom, et le nom de la nouvelle cité, Jérusalem.
 
 [Lectio5]
-Or, la quatorzième année de Domitien, qui décréta la seconde persécution après Néron, Jean fut relégué dans l’île de Pathmos et écrivit l’Apocalypse qu’interprètent le Martyr Justin, et Irénée. Mais, après le meurtre de Domitien, dont les actes furent annulés par le Sénat à cause de leur excessive cruauté, il revint à Éphèse sous le règne de Nerva. Il y demeura jusqu’au règne de Trajan, fonda et gouverna toutes les Églises d’Asie. Enfin, accablé de vieillesse, il mourut soixante-huit ans après la passion du Seigneur, et fut enseveli dans cette même ville.
+Or, la quatorzième année de Domitien, qui décréta la seconde persécution après Néron, Jean fut relégué dans l’île de Pathmos et écrivit l’Apocalypse qu’interprètent le Martyr Justin, et Irénée. Mais, après le meurtre de Domitien, dont les actes furent annulés par le Sénat à cause de leur excessive cruauté, il revint à Éphèse sous le règne de Nerva. Il y demeura jusqu’au règne de Trajan, fonda et gouverna toutes les Églises d’Asie. Enfin, accablé de vieillesse, il mourut soixante-huit ans après la Passion du Seigneur, et fut enseveli dans cette même ville.
 
 [Responsory5]
 R. Or Jésus l’aimait, parce que le privilège spécial de la chasteté l’avait rendu digne d’un amour plus grand.
@@ -79,7 +79,7 @@ R. En effet, vierge quand Jésus le choisit, il demeura toujours vierge,
 
 [Lectio6]
 Des Commentaires du même auteur sur l’Épître aux Galates
-!livre 3, chapitre 6
+!Livre 3, chapitre 6
 Le bienheureux Jean l’Évangéliste demeura à Éphèse jusqu’à une extrême vieillesse et ses disciples le portaient à grand-peine à l’église. Comme il ne pouvait exprimer sa pensée par un discours étendu, dans chaque réunion, il ne proférait point d’autres paroles que celles-ci : « Mes petits enfants, aimez-vous les uns les autres. » À la fin, les disciples et les fidèles présents, fatigués d’entendre toujours la même chose, lui dirent : « Maître, pourquoi nous dites-vous toujours cela ? » Jean répondit par cette sentence digne de lui : « Parce que c’est le précepte du Seigneur. Que seulement on l’accomplisse, cela suffit. »
 
 [Responsory6]
@@ -124,8 +124,15 @@ L’une est donc bonne, mais encore pleine de misères ; l’autre est meilleure
 On doit grandement * honorer le bienheureux Jean qui reposa pendant la Cène sur la poitrine du Seigneur.
 C’est ce même disciple * qui rend témoignage de ces choses et nous savons que son témoignage est vrai.
 Celui-ci est Mon disciple ; * ainsi, Je veux le voir demeurer jusqu’à ce que Je revienne.
-Il en est, de ceux qui sont ici, * qui ne goûteront pas à la mort, jusqu’à ce qu’ils voient le Fils de Dieu dans Son règne.
+Il en est, de ceux qui sont ici, * qui ne goûteront pas à la mort, jusqu’à ce qu’ils voient le Fils de l’homme dans Son règne.
 Voici mon serviteur élu * que J’ai choisi, J’ai mis sur lui Mon Esprit.
+
+[Ant Laudes] (rubrica cisterciensis)
+Voici Mon serviteur * élu, que J’ai choisi, J’ai mis sur lui Mon Esprit.
+C’est ce même disciple * qui rend témoignage de ces choses et nous savons que son témoignage est vrai.
+Le Seigneur a étendu * Sa main, Il a touché ma bouche et l’a remplie.
+Il en est, de ceux qui sont ici, * qui ne goûteront pas à la mort, jusqu’à ce qu’ils voient le Fils de l’homme dans Son règne.
+Or Jean l’Apôtre, * vierge choisi par Dieu, est celui à qui le Seigneur confia, parce qu’il était vierge, Sa Mère vierge.
 
 [Capitulum Laudes]
 !Si 15:1-2
@@ -158,6 +165,9 @@ $Deo gratias
 
 [Ant 3]
 Le bruit * se répandit parmi les frères, que ce disciple ne mourrait point. Or Jésus n’avait pas dit : « Il ne mourra pas », mais « Ainsi Je veux le voir demeurer jusqu’à ce que Je vienne ».
+
+[Ant 3] (rubrica cisterciensis)
+Jean, Apôtre * et Évangéliste, a été choisi vierge par le Seigneur et aimé de Lui plus que les autres, alléluia.
 
 [Octava 3]
 !Commémoraison de l’octave de S. Jean

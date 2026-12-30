@@ -4,8 +4,8 @@ Nativité du Seigneur;;Duplex I Classis;;6.9
 [Ant Vespera]
 Le Roi pacifique * a été glorifié, lui dont toute la terre désire la face.;;109
 Il a été glorifié, * le Roi pacifique au-dessus de tous les rois du monde entier.;;110
-Les jours furent accomplis, * où Marie devait enfanter son fils premier-né.;;111
-Sachez * que le royaume de Dieu est proche, car je vous dis en vérité qu’il ne tardera point.;;112
+Les jours furent accomplis * où Marie devait enfanter son Fils premier-né.;;111
+Sachez que le royaume de Dieu est proche. * En vérité, Je vous le dis, il ne tardera point.;;112
 Levez la tête : * voici qu’approche votre rédemption.;;116
 
 [Capitulum Vespera 1]
@@ -74,12 +74,12 @@ Le Christ nous est né, * Venez, adorons-Le.
 @:HymnusM Vespera
 
 [Ant Matutinum]
-Le Seigneur m’a dit : * Vous êtes mon Fils, c’est moi qui aujourd’hui vous ai engendré.;;2
-Comme un époux * qui sort de son lit nuptial, ainsi vient le Seigneur.;;18
-Répandue * sur vos lèvres, est la grâce ; c’est pourquoi le Seigneur vous a béni pour l’éternité.;;44
+Le Seigneur M’a dit : * Tu es Mon Fils ; Je T’ai engendré aujourd’hui.;;2
+Tel un époux, * le Seigneur sort de Sa chambre nuptiale.;;18
+La grâce est répandue * sur Vos lèvres ; c’est pourquoi Dieu Vous a béni à jamais.;;44
 Nous avons reçu, * ô Dieu, votre miséricorde, au milieu de votre temple.;;47
-Il s’élèvera * dans les jours du Seigneur, une abondance de paix, et il dominera.;;71
-La vérité est sortie de la terre, * et la justice a regardé du haut du Ciel.;;84
+Aux jours du Seigneur * se lèvera une abondance de paix, et Il dominera.;;71
+La vérité * a germé de la terre, et la justice a regardé du haut du Ciel.;;84
 Lui-même m’invoquera, * alléluia ! C’est vous qui êtes mon Père, alléluia.;;88
 (sed rubrica 1960 aut rubrica 1962) Lui-même m’invoquera, * alléluia ! C’est vous qui êtes mon Père, alléluia.;;88(2-37)
 Que les Cieux se livrent à la joie, * que la terre exulte devant la face du Seigneur, parce qu’il vient.;;95
@@ -95,7 +95,7 @@ R. La grâce est répandue sur vos lèvres.
 
 [Nocturn 3 Versum]
 V. Lui-même m’invoquera, alléluia.
-R. C’est vous êtes mon père, alléluia.
+R. C’est vous qui êtes mon père, alléluia.
 
 [Lectio1]
 !Is 9:1-6
@@ -156,11 +156,11 @@ Notre Sauveur, mes bien-aimés, est né aujourd’hui : réjouissons-nous. Il ne
 [Responsory4]
 R. Ô grand mystère ! Admirable merveille ! Des animaux ont vu, couché dans une crèche, le Seigneur nouveau-né :
 * Heureuse est la Vierge dont le sein a mérité de porter le Christ, le Seigneur.
-V. Nous vous saluons, Marie, pleine de grâce, le Seigneur est avec vous.
+V. Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous.
 R. Heureuse est la Vierge dont le sein a mérité de porter le Christ, le Seigneur.
 
 [Lectio5]
-En ce combat livré pour nous, c’est avec une grande et admirable loyauté qu’on a combattu, puisque le Seigneur tout-puissant a lutté contre ce cruel ennemi, non dans sa majesté, mais dans l’infirmité de notre chair, et lui a opposé la même forme, la même nature, celle de notre mortalité, mais exempte de tout péché. Car ce qu’on lit de tous les hommes : « Nul n’est pur de souillure, pas même l’enfant dont la vie n’est encore que d’un jour sur la terre », ne peut être appliqué à cette nativité. Rien de la concupiscence de la chair ne s’est rencontré dans cette naissance merveilleuse, rien n’y est provenu de la loi du péché. Une vierge est élue de la tige de David, une vierge royale qui, devant porter dans son sein le rejeton sacré, conçut spirituellement l’Homme-Dieu par la foi, avant de le concevoir corporellement. Afin que Marie, dans son ignorance du dessein céleste, ne soit pas troublée à une si étonnante nouvelle, elle apprend de son entretien avec l’ange ce que l’Esprit Saint doit opérer en elle, et celle qui va devenir la Mère de Dieu n’a rien à craindre pour sa pudeur.
+En ce combat livré pour nous, c’est avec une grande et admirable loyauté qu’on a combattu, puisque le Seigneur tout-puissant a lutté contre ce cruel ennemi, non dans sa majesté, mais dans l’infirmité de notre chair, et lui a opposé la même forme, la même nature, celle de notre mortalité, mais exempte de tout péché. Car ce qu’on lit de tous les hommes : « Nul n’est pur de souillure, pas même l’enfant dont la vie n’est encore que d’un jour sur la terre », ne peut être appliqué à cette Nativité. Rien de la concupiscence de la chair ne s’est rencontré dans cette naissance merveilleuse, rien n’y est provenu de la loi du péché. Une vierge est élue de la tige de David, une vierge royale qui, devant porter dans son sein le rejeton sacré, conçut spirituellement l’Homme-Dieu par la foi, avant de le concevoir corporellement. Afin que Marie, dans son ignorance du dessein céleste, ne soit pas troublée à une si étonnante nouvelle, elle apprend de son entretien avec l’ange ce que l’Esprit Saint doit opérer en elle, et celle qui va devenir la Mère de Dieu n’a rien à craindre pour sa pudeur.
 
 [Responsory5]
 R. Heureuse est Marie, la Mère de Dieu, dont le sein n’a rien perdu de sa pureté virginale :
@@ -174,7 +174,7 @@ C’est pourquoi, mes bien-aimés, rendons grâces à Dieu le Père, par son Fil
 [Responsory6]
 R. Ô sainte et immaculée virginité, je ne sais par quelles louanges vous exalter :
 * Car vous avez renfermé dans votre sein, Celui que les cieux ne peuvent contenir.
-V. Bénie êtes-vous entre les femmes, et béni est le fruit de votre sein.
+V. Vous êtes bénie entre toutes les femmes et le fruit de vos entrailles est béni.
 R. Car vous avez renfermé dans votre sein, Celui que les cieux ne peuvent contenir.
 &Gloria
 R. Car vous avez renfermé dans votre sein, Celui que les cieux ne peuvent contenir.
@@ -186,7 +186,7 @@ En ce temps-là : Un édit de César Auguste fut publié, pour le recensement de
 _
 Homélie de saint Grégoire, Pape
 !Homélie 8 sur les Évangiles
-Comme nous avons aujourd’hui, grâce à la bonté du Seigneur, à célébrer trois fois les solennels mystères de la Messe, nous ne pouvons vous parler longtemps de la lecture de l’Évangile, mais nous devons au moins en dire brièvement quelque chose : la nativité de notre Rédempteur nous y oblige. Pourquoi donc, au moment de la naissance du Seigneur, ce dénombrement du monde, si ce n’est pour nous faire comprendre que dans la chair, apparaissait celui qui devait enregistrer les élus dans l’éternité ? D’autre part le prophète dit des réprouvés : « Qu’ils soient rayés du livre des vivants, et ne soient point inscrits avec les justes. » De plus, il convient que le Seigneur naisse à Bethléem, d’autant que Bethléem est interprété “Maison du Pain”. Et en effet, c’est lui qui a dit : « Je suis le Pain vivant, descendu du ciel. » Ainsi, le lieu où naît le Seigneur a été auparavant appelé Maison du Pain, parce que là devait apparaître dans la chair celui qui, un jour, rassasierait intérieurement les âmes de ses élus. Il naît hors de la maison de ses parents, en un voyage, pour montrer qu’en prenant l’humanité, il naissait comme en un lieu étranger.
+Comme nous avons aujourd’hui, grâce à la bonté du Seigneur, à célébrer trois fois les solennels mystères de la Messe, nous ne pouvons vous parler longtemps de la lecture de l’Évangile, mais nous devons au moins en dire brièvement quelque chose : la Nativité de notre Rédempteur nous y oblige. Pourquoi donc, au moment de la naissance du Seigneur, ce dénombrement du monde, si ce n’est pour nous faire comprendre que dans la chair, apparaissait celui qui devait enregistrer les élus dans l’éternité ? D’autre part le prophète dit des réprouvés : « Qu’ils soient rayés du livre des vivants, et ne soient point inscrits avec les justes. » De plus, il convient que le Seigneur naisse à Bethléem, d’autant que Bethléem est interprété “Maison du Pain”. Et en effet, c’est lui qui a dit : « Je suis le Pain vivant, descendu du ciel. » Ainsi, le lieu où naît le Seigneur a été auparavant appelé Maison du Pain, parce que là devait apparaître dans la chair celui qui, un jour, rassasierait intérieurement les âmes de ses élus. Il naît hors de la maison de ses parents, en un voyage, pour montrer qu’en prenant l’humanité, il naissait comme en un lieu étranger.
 
 [Responsory7]
 R. Heureuses les entrailles de la Vierge Marie, qui ont porté le Fils du Père éternel, et heureuses les mamelles qui ont allaité le Christ, le Seigneur :
@@ -200,7 +200,7 @@ Lecture du saint Évangile selon saint Luc
 En ce temps-là : Les bergers se dirent entre eux : « Passons donc jusqu’à Bethléem, et voyons cet événement qui est arrivé, et que le Seigneur nous a fait connaître. » Et le reste.
 _
 Homélie de saint Ambroise, Évêque
-!livre 2 sur le Chapitre 2 de S. Luc, vers le milieu
+!Livre 2 sur le chapitre 2 de S. Luc, vers le milieu
 Considérez les commencements de l’Église naissante : le Christ naît, et déjà les pasteurs veillent, comme pour rassembler dans le bercail du Seigneur les nations qui, jusque-là, vivaient comme des brutes, afin de les garantir, au milieu des ombres de la nuit, de l’incursion de bêtes spirituelles. Il est juste que les pasteurs veillent, étant instruits par le bon Pasteur. Ainsi, le troupeau, c’est le peuple ; la nuit, c’est le monde ; les bergers sont les prêtres. Sans doute, il faut bien qu’il soit pasteur, celui auquel on a dit : « Sois vigilant, et confirme les autres. » Mais le Seigneur n’a pas seulement établi les évêques pour défendre le troupeau, il y a encore destiné ses anges.
 
 [Responsory8]
@@ -217,16 +217,16 @@ Lecture du saint Évangile selon saint Jean
 Au commencement était le Verbe, et le Verbe était en Dieu, et le Verbe était Dieu. Et le reste.
 _
 Homélie de saint Augustin, Évêque
-!Traité 1 sur Jean, vers le milieu
+!Traité 1 sur S. Jean, vers le milieu
 Afin que vous n’ayez pas du Verbe une idée basse, comme s’il s’agissait de paroles humaines, écoutez ce qu’il faut en penser : « Le Verbe était Dieu. » Vienne donc je ne sais quel infidèle arien nous dire : « Le Verbe de Dieu a été fait. » Comment se peut-il que le Verbe de Dieu ait été fait, puisque Dieu a, par le Verbe, fait toutes choses ? Si le Verbe de Dieu, lui aussi, a été fait, par quel autre verbe a-t-il été fait ? Peut-être direz-vous qu’il a été fait par un verbe du Verbe : mais je réponds, moi, que le Verbe est l’unique Fils de Dieu. Si vous n’admettez point un verbe du Verbe, accordez donc qu’il n’a point été fait, celui par qui tout a été fait. Car il n’a pu se faire lui-même, celui par qui tout a été fait. Croyez-en donc l’Évangéliste.
 &teDeum
 
 [Ant Laudes_]
 Qui avez-vous vu, * bergers ? Dites-le-nous, apprenez-nous quel est celui qui a apparu sur la terre ? Nous avons vu un nouveau-né, et les chœurs des anges qui louaient le Seigneur, alléluia, alléluia.
-Une jeune mère a enfanté * le Roi, dont le nom est éternel : elle unit les joies de la mère à l’honneur de la virginité. Avant elle, on n’a point vu ce prodige, on ne le verra pas après elle, alléluia.
+Une mère a enfanté * le Roi dont le Nom est éternel. Elle unit les joies de la maternité à l’honneur de la virginité. Nulle ne lui fut semblable avant elle et nulle ne le sera après elle, alléluia.
 L’ange dit aux bergers : * Je vous annonce une grande joie, car il vous est né aujourd’hui le Sauveur du monde, alléluia.
 À l’ange se joignit * la multitude de l’armée céleste louant Dieu et disant : Gloire à Dieu au plus haut des Cieux, et sur la terre, paix aux hommes de bonne volonté, alléluia.
-Un petit enfant, un fils, * aujourd’hui nous est né, et il sera appelé Dieu, Fort, alléluia, alléluia.
+Un petit enfant, un fils, * nous est né aujourd’hui ; et Il sera appelé Dieu, Fort, alléluia, alléluia.
 
 [Capitulum Laudes]
 !He 1:1-2
@@ -335,7 +335,7 @@ V. Le Verbe s’est fait chair, alléluia.
 R. Et il a habité parmi nous, alléluia.
 
 [Ant Vespera 3]
-Avec vous est le principe * au jour de votre puissance, dans les splendeurs des Saints : c’est de mon sein, qu’avant que l’aurore existât, je vous ai engendré.;;109
+Avec Vous est le principe * au jour de Votre puissance, dans les splendeurs des Saints : c’est de mon sein, qu’avant que l’aurore existât, je vous ai engendré.;;109
 Il a envoyé la rédemption * à son peuple : il a établi pour l’éternité son alliance.;;110
 Il s’est élevé * dans les ténèbres une lumière pour les hommes droits : le Seigneur est miséricordieux, compatissant et juste.;;111
 Dans le Seigneur * est la miséricorde, et en lui une abondante rédemption.;;129
@@ -361,7 +361,7 @@ $Per eumdem
 @:Ant LaudesC
 
 [Ant LaudesC]
-Une jeune mère a enfanté * le Roi, dont le nom est éternel : elle unit les joies de la mère à l’honneur de la virginité. Avant elle, on n’a point vu ce prodige, on ne le verra pas après elle, alléluia.
+Une mère a enfanté * le Roi dont le Nom est éternel. Elle unit les joies de la maternité à l’honneur de la virginité. Nulle ne lui fut semblable avant elle et nulle ne le sera après elle, alléluia.
 Une lumière s’est levée * sur nous : car aujourd’hui le Sauveur est né, alléluia.
 Aujourd’hui la Vierge fidèle, * bien qu’elle ait engendré le Verbe incarné, est demeurée vierge après l’enfantement ; la louant tous, nous disons : Vous êtes bénie entre les femmes.
 Réjouissons-nous, tous les fidèles, * notre Sauveur est né dans le monde ; aujourd’hui est sorti le rejeton d’une noble souche, et la pureté virginale demeure.

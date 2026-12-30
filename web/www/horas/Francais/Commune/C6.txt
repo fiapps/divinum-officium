@@ -5,11 +5,11 @@ Commun d’une Vierge Martyre
 Loquebar
 
 [Ant Vespera]
-Voici la vierge sage, * et l’une des vierges prudentes.;;109
-Voici la vierge sage, * que le Seigneur a trouvé veillant.;;112
+Voici la vierge sage, * l’une des vierges prudentes.;;109
+Voici la vierge sage, * que le Seigneur a trouvée veillant.;;112
 Voici celle * qui n’a pas connu d’union coupable : elle en sera récompensée quand Dieu visitera les âmes saintes.;;121
-Venez, vous que J’ai choisie * et J’établirai en vous Mon trône, alléluia.;;126
-Elle est belle * entre toutes les filles de Jérusalem.;;147
+Viens, Mon élue, * et J’établirai en toi Mon trône, alléluia.;;126
+Celle-ci est belle * parmi les filles de Jérusalem.;;147
 
 [Hymnus Vespera]
 {:H-Jesucoronavirginum:}v. Jésus, couronne des Vierges,
@@ -39,11 +39,11 @@ Dans les siècles des siècles.
 Ainsi soit-il.
 
 [Versum 1]
-V. Dans votre éclat, et votre beauté.
+V. Dans votre éclat et votre beauté.
 R. Avancez, triomphez et régnez.
 
 [Ant 1]
-Venez épouse du Christ, * recevez la couronne que le Seigneur vous a préparée pour l’éternité.
+Viens, épouse du Christ, * reçois la couronne que le Seigneur t’a préparée pour l’éternité.
 
 [Oratio]
 Ô Dieu, qui, entre autres miracles de Votre puissance, avez accordé même au sexe faible la victoire du martyre, faites, dans Votre bonté, qu’honorant la naissance de Votre bienheureuse Vierge et Martyre N., nous allions à Vous en imitant ses exemples.
@@ -80,15 +80,15 @@ Dans tous les siècles.
 Ainsi soit-il.
 
 [Ant Matutinum]
-Ô qu’elle est belle la génération chaste en son rayonnement !
-Devant le trône de cette Vierge, répétez-nous les doux cantiques du drame (de son amour).
-Reviens, reviens, Sunamite ; reviens, reviens, pour que nous te contemplions.
-Dans ta beauté et tes charmes, va de l’avant, prospère et règne.
-Dieu l’aidera par la contemplation : Dieu est en son cœur, elle ne sera pas ébranlée.
+Ô qu’elle est belle, la génération chaste dans sa splendeur !
+Devant la couche de cette Vierge, répétez-nous les doux cantiques du drame de son amour.
+Reviens, reviens, Sunamite ; reviens, afin que nous te contemplions.
+Dans votre éclat et votre beauté, avancez, triomphez et régnez.
+Dieu lui viendra en aide par Son regard. Dieu est au milieu d’elle, elle ne sera pas ébranlée.
 Les grandes eaux (de la tribulation) n’ont pu éteindre la charité.
-Noire je suis mais belle, filles de Jérusalem, aussi le roi m’a aimée et il m’a fait entrer dans sa chambre.
+Je suis noire, mais belle, filles de Jérusalem. C’est pourquoi le Roi m’a aimée et m’a introduite dans Sa chambre.
 Entraînez-moi après vous ; nous courrons à l’odeur de vos parfums ; parfum répandu est votre nom.
-Viens, Épouse du Christ, reçois cette couronne que le Seigneur t’a préparée dans l’éternité.
+Viens, épouse du Christ, reçois la couronne que le Seigneur t’a préparée pour l’éternité.
 
 [Nocturn 1 Versum]
 V. Dans ta beauté et tes charmes
@@ -113,68 +113,68 @@ R. Dans son tabernacle, il la fait habiter.
 [Lectio1]
 De la première Épître du bienheureux Apôtre Paul aux Corinthiens
 !1 Co 7:25-31
-25 Quant aux vierges, je n’ai pas de précepte du Seigneur, mais je donne un conseil, en tant que digne de foi, de par la miséricorde reçue du Seigneur. 
-26 J’estime donc que c’est une chose excellente, à cause de la nécessité présente, que c’est une chose excellente pour l’homme d’être ainsi. 
-27 Es-tu lié à une femme ? Ne cherche pas à te délier. Es-tu sans liens avec une femme ? Ne cherche pas une femme. 
-28 Mais si tu épouses une femme, tu ne pèches pas, et si une vierge se marie, elle ne pèche pas. Ces gens cependant auront du tourment dans la chair ; or moi, je voudrais vous l’épargner. 
-29 Voici donc ce que je dis, mes frères : Le temps est court. Il faut donc que ceux-là même qui ont des femmes soient comme n’en ayant pas ; 
-30 et ceux qui pleurent, comme ne pleurant pas ; ceux qui se réjouissent, comme ne se réjouissant pas ; et ceux qui achètent, comme ne possédant pas ; 
+25 Quant aux vierges, je n’ai pas de précepte du Seigneur, mais je donne un conseil, en tant que digne de foi, de par la miséricorde reçue du Seigneur.
+26 J’estime donc que c’est une chose excellente, à cause de la nécessité présente, que c’est une chose excellente pour l’homme d’être ainsi.
+27 Es-tu lié à une femme ? Ne cherche pas à te délier. Es-tu sans liens avec une femme ? Ne cherche pas une femme.
+28 Mais si tu épouses une femme, tu ne pèches pas, et si une vierge se marie, elle ne pèche pas. Ces gens cependant auront du tourment dans la chair ; or moi, je voudrais vous l’épargner.
+29 Voici donc ce que je dis, mes frères : Le temps est court. Il faut donc que ceux-là même qui ont des femmes soient comme n’en ayant pas ;
+30 et ceux qui pleurent, comme ne pleurant pas ; ceux qui se réjouissent, comme ne se réjouissant pas ; et ceux qui achètent, comme ne possédant pas ;
 31 et ceux qui usent de ce monde, comme n’en usant pas, car la figure de ce monde passe.
 
 [Responsory1]
 R. Viens, Épouse du Christ, reçois la couronne que t’a préparée pour l’éternité le Seigneur pour l’amour duquel tu as répandu ton sang,
 * Et tu es entrée avec les anges en Paradis.
-V. Viens mon élue et je placerai en toi mon trône ; car le Roi s’est épris de ta beauté.
+V. Viens, Mon élue, et J’établirai en toi Mon trône, car le Roi s’est épris de ta beauté.
 R. Et tu es entrée avec les anges en Paradis.
 
 [Lectio2]
 !1 Co 7:32-35
-32 Or je veux que vous soyez sans inquiétude. Celui qui est sans femme se soucie des choses du Seigneur, de ce qui plaira à Dieu. 
+32 Or je veux que vous soyez sans inquiétude. Celui qui est sans femme se soucie des choses du Seigneur, de ce qui plaira à Dieu.
 33 Mais celui qui est marié se soucie des choses du monde, de ce qui plaira à sa femme, et il est partagé.
-34 De même une femme non mariée et une vierge pensent aux choses du Seigneur, afin d’être saintes de corps et d’esprit. Mais celle qui est mariée pense aux choses du monde, à ce qui plaira à son époux. 
+34 De même une femme non mariée et une vierge pensent aux choses du Seigneur, afin d’être saintes de corps et d’esprit. Mais celle qui est mariée pense aux choses du monde, à ce qui plaira à son époux.
 35 Or je dis cela pour votre utilité, non pour vous tendre un piège, mais parce que c’est une chose honorable et qui fournit le moyen de prier le Seigneur sans empêchement.
 
 [Responsory2]
-R. Elle est répandue, la grâce, sur tes lèvres,
-* C’est pourquoi Dieu t’a bénie pour l’éternité.
-V. Dans ta beauté et tes charmes va de l’avant, prospère et règne.
-R. C’est pourquoi Dieu t’a bénie pour l’éternité.
+R. La grâce est répandue sur vos lèvres,
+* C’est pourquoi Dieu vous a bénie à jamais.
+V. Dans votre éclat et votre beauté, avancez, triomphez et régnez.
+R. C’est pourquoi Dieu vous a bénie à jamais.
 
 [Lectio3]
 !1 Co 7:36-40
-36 Car si quelqu’un pense qu’il paraîtra se mal conduire envers sa fille en la laissant dépasser l’âge adulte, et qu’il faut la marier, qu’il fasse ce qu’il voudra ; il ne pèche pas si elle se marie. 
-37 Mais celui qui a fermement résolu dans son cœur, n’ayant aucune nécessité, pleinement maître de sa volonté, et a jugé dans son cœur de conserver sa fille vierge, fait bien. 
-38 Donc, celui qui marie sa fille vierge, fait bien ; et celui qui ne la marie pas, fait mieux. 
+36 Car si quelqu’un pense qu’il paraîtra se mal conduire envers sa fille en la laissant dépasser l’âge adulte, et qu’il faut la marier, qu’il fasse ce qu’il voudra ; il ne pèche pas si elle se marie.
+37 Mais celui qui a fermement résolu dans son cœur, n’ayant aucune nécessité, pleinement maître de sa volonté, et a jugé dans son cœur de conserver sa fille vierge, fait bien.
+38 Donc, celui qui marie sa fille vierge, fait bien ; et celui qui ne la marie pas, fait mieux.
 39 La femme est liée à la loi, tout le temps que vit son mari. Que si son mari meurt, elle devient libre : qu’elle épouse qui elle voudra, mais seulement dans le Seigneur.
 40 Pourtant, elle sera plus heureuse si elle demeure ainsi, suivant mon conseil : or je pense que moi aussi j’ai l’Esprit de Dieu.
 
 [Responsory3]
-R. Dans ta beauté et tes charmes
-* Va de l’avant, prospère et règne.
-V. Elle est répandue, la grâce, sur tes lèvres ; c’est pourquoi Dieu t’a bénie pour l’éternité.
-R. Va de l’avant, prospère et règne.
+R. Dans votre éclat et votre beauté
+* Avancez, triomphez et régnez.
+V. La grâce est répandue sur vos lèvres ; c’est pourquoi Dieu vous a bénie à jamais.
+R. Avancez, triomphez et régnez.
 &Gloria
-R. Va de l’avant, prospère et règne.
+R. Avancez, triomphez et régnez.
 
 [Lectio4]
 Sermon de saint Ambroise, Évêque
-!livre 1 sur les Vierges, vers le début 
+!Livre 1 sur les Vierges, vers le début
 Puisque c’est aujourd’hui l’anniversaire d’une Vierge, l’amour de l’intégrité nous invite à dire quelque chose de la virginité, afin de ne point paraître nous restreindre à une allusion de passage pour une vertu qui est capitale. Car la virginité n’est pas louable parce qu’elle se trouve dans les Martyrs, mais parce qu’elle-même fait des Martyrs. Mais qui peut comprendre avec un esprit humain cette vertu qui n’est pas inclue dans les lois de la nature ? Ou qui pourrait exprimer totalement, en mots de la nature, ce qui dépasse l’usage de la nature. C’est du ciel que nous est venu le modèle à imiter sur terre. Et ce n’est pas sans raison qu’elle a demandé au ciel sa manière de vivre, celle qui s’est trouvé un Époux au ciel.
 
 [Responsory4]
 R. Pour la cause de la vérité et de la douceur et de la justice :
-* Et elle te conduira merveilleusement, ta droite.
-V. En ta beauté et tes charmes va de l’avant, prospère et règne.
-R. Et elle te conduira merveilleusement, ta droite.
+* Et Votre droite Vous conduira merveilleusement.
+V. Dans votre éclat et votre beauté, avancez, triomphez et régnez.
+R. Et Votre droite Vous conduira merveilleusement.
 
 [Lectio5]
 Cette vierge, s’élevant au-dessus des nuages, des airs, des anges et des astres, trouve le Verbe dans le sein même du Père et y puise à plein cœur. Qui donc en effet, après avoir trouvé tant de bien, l’abandonnerait ? « Car parfum répandu est votre nom, c’est pourquoi les jeunes filles vous ont aimé et vous ont attiré. » Enfin ce n’est pas de moi qu’est cette autre parole, que celles qui n’épousent pas et ne sont pas épousées, seront comme les anges de Dieu dans le ciel. Que personne donc ne s’étonne si elles sont comparées aux anges, celles qui s’unissent au Seigneur des anges.
 
 [Responsory5]
-R. Tu as aimé la justice et haï l’iniquité :
-* C’est pourquoi Dieu, ton Dieu, t’a oint d’une huile d’allégresse.
+R. Vous avez aimé la justice, et haï l’iniquité :
+* C’est pourquoi Dieu, votre Dieu, vous a ointe d’une huile d’allégresse.
 V. Pour la cause de la vérité, de la douceur et de la justice.
-R. C’est pourquoi Dieu, ton Dieu, t’a oint d’une huile d’allégresse.
+R. C’est pourquoi Dieu, votre Dieu, vous a ointe d’une huile d’allégresse.
 
 [Lectio6]
 Qui donc niera qu’elle nous est descendue du ciel, cette manière de vivre qu’on ne trouve pas facilement sur terre, si ce n’est depuis que Dieu est descendu dans ces membres de notre corps terrestre ? Une vierge alors le conçut dans son sein et le Verbe s’est fait chair, pour que la chair devînt Dieu. On dira : Mais Élie aussi se trouve n’avoir jamais été mêlé aux passions de l’union corporelle. C’est donc pour cela qu’il a été enlevé au ciel dans un char, pour cela qu’il paraît en gloire avec le Seigneur, pour cela qu’il doit venir en précurseur de l’avènement du Seigneur.
@@ -182,7 +182,7 @@ Qui donc niera qu’elle nous est descendue du ciel, cette manière de vivre qu�
 [Responsory6]
 R. Elles sont présentées au Roi, après elle, les vierges ses suivantes ;
 * Elles te sont présentées dans la joie et l’exultation.
-V. Dans tes charmes et ta beauté, va de l’avant, prospère et règne.
+V. Dans votre éclat et votre beauté, avancez, triomphez et régnez.
 R. Elles te sont présentées dans la joie et l’exultation.
 &Gloria
 R. Elles te sont présentées dans la joie et l’exultation.
@@ -199,7 +199,7 @@ Je vous exhorte fréquemment, frères très chers, à fuir les œuvres mauvaises
 [Responsory7]
 R. Voici la vierge sage que le Seigneur a trouvée veillant, qui, ayant reçu ses lampes, a pris de l’huile avec elle :
 * Et à l’arrivée du Seigneur, elle est entrée avec lui au festin des noces.
-V. Au milieu de la nuit, un cri s’est élevé : Voici l’époux qui vient, sortez au-devant de lui.
+V. Au milieu de la nuit, un cri se fit entendre : Voici l’Époux qui vient, sortez à Sa rencontre.
 R. Et à l’arrivée du Seigneur, elle est entrée avec lui au festin des noces.
 
 [Lectio8]
@@ -224,10 +224,10 @@ $Deo gratias
 
 [Versum 2]
 V. La grâce est répandue sur vos lèvres.
-R. C’est pourquoi Dieu vous a bénie pour toujours.
+R. C’est pourquoi Dieu vous a bénie à jamais.
 
 [Ant 2]
-Le royaume des cieux est semblable * à un marchand qui cherche de belles perles ; en ayant trouvé une de grand prix, il vend tout ce qu’il a et l’achète.
+Le royaume des cieux est semblable * à un marchand qui cherche de belles perles. Ayant trouvé une perle de grand prix, il donna tout ce qu’il avait et l’acheta.
 
 [Lectio Prima]
 !Si 51:13-14
@@ -265,33 +265,33 @@ R. Dieu l’a choisie, * Et l’a prédestinée.
 [Lectio1 in 2 loco]
 Du Livre de l’Ecclésiastique
 !Si 51:1-7
-1 Je vous glorifierai, Seigneur Roi, et je vous louerai, vous qui êtes mon Dieu, mon Sauveur. 
-2 Je glorifierai votre nom, parce que vous m’êtes devenu un aide et un protecteur, 
-3 et que vous avez délivré mon corps de la perdition, du piège de la langue inique et des lèvres de ceux qui commettent le mensonge ; en présence de ceux qui se tenaient debout près de moi, vous m’êtes devenu un aide. 
-4 Et vous m’avez délivré, selon la multitude des miséricordes de votre nom, des lions rugissants prêts à me dévorer ; 
-5 des mains de ceux qui recherchaient mon âme, et des portes des tribulations qui m’ont environné ; 
-6 de la violence de la flamme qui m’a environné et, au milieu du feu, je n’en ai pas senti la chaleur ; 
+1 Je vous glorifierai, Seigneur Roi, et je vous louerai, vous qui êtes mon Dieu, mon Sauveur.
+2 Je glorifierai votre nom, parce que vous m’êtes devenu un aide et un protecteur,
+3 et que vous avez délivré mon corps de la perdition, du piège de la langue inique et des lèvres de ceux qui commettent le mensonge ; en présence de ceux qui se tenaient debout près de moi, vous m’êtes devenu un aide.
+4 Et vous m’avez délivré, selon la multitude des miséricordes de votre nom, des lions rugissants prêts à me dévorer ;
+5 des mains de ceux qui recherchaient mon âme, et des portes des tribulations qui m’ont environné ;
+6 de la violence de la flamme qui m’a environné et, au milieu du feu, je n’en ai pas senti la chaleur ;
 7 de la profondeur des entrailles de l’enfer, et de la langue souillée, et de la parole du mensonge ; d’un roi inique et de la langue injuste.
 
 [Lectio2 in 2 loco]
 !Si 51:8-12
 8 Jusqu’à la mort, mon âme louera le Seigneur,
-9 car ma vie s’approchait de l’enfer, en bas. 
-10 Ils m’ont environné de tous côtés, et il n’y avait personne qui me secourût. Je tournais mes regards vers le secours des hommes, et il n’en était point. 
-11 Je me suis souvenu, Seigneur, de votre miséricorde et de votre œuvre, qui sont dès le commencement du monde ; 
+9 car ma vie s’approchait de l’enfer, en bas.
+10 Ils m’ont environné de tous côtés, et il n’y avait personne qui me secourût. Je tournais mes regards vers le secours des hommes, et il n’en était point.
+11 Je me suis souvenu, Seigneur, de votre miséricorde et de votre œuvre, qui sont dès le commencement du monde ;
 12 parce que vous délivrez, Seigneur, ceux qui attendent avec patience et vous les sauvez des mains des nations.
 
 [Lectio3 in 2 loco]
 !Si 51:13-17
-13 Vous avez élevé sur la terre mon habitation ; et à cause de la mort qui découlait sur moi j’ai fait des supplications. 
-14 J’ai invoqué le Seigneur, Père de mon Seigneur, afin qu’il ne me laisse point sans secours au jour de ma tribulation et au temps des superbes. 
-15 Je louerai votre nom sans cesse et je le glorifierai dans mes louanges, car ma prière a été exaucée. 
-16 Et vous m’avez délivré de la perdition, et vous m’avez arraché au temps de l’iniquité. 
+13 Vous avez élevé sur la terre mon habitation ; et à cause de la mort qui découlait sur moi j’ai fait des supplications.
+14 J’ai invoqué le Seigneur, Père de mon Seigneur, afin qu’il ne me laisse point sans secours au jour de ma tribulation et au temps des superbes.
+15 Je louerai votre nom sans cesse et je le glorifierai dans mes louanges, car ma prière a été exaucée.
+16 Et vous m’avez délivré de la perdition, et vous m’avez arraché au temps de l’iniquité.
 17 C’est pourquoi je vous glorifierai et je vous dirai une louange, et je bénirai le nom du Seigneur.
 
 [Lectio4 in 2 loco]
-Du livre de saint Cyprien, Évêque et Martyr, sur la discipline et la tenue des vierges 
-!Sur la Discipline et la Vie des Vierges, n°3-5
+Du livre de saint Cyprien, Évêque et Martyr, sur la discipline et la tenue des vierges
+!Sur la Discipline et la Vie des Vierges, n° 3-5
 Notre discours s’adresse à présent aux vierges, dont la gloire est d’autant plus sublime que le soin qu’elles y apportent est grand. Elles sont la fleur issue du germe de l’Église, l’honneur et la parure de la grâce spirituelle, une disposition joyeuse, une œuvre parfaite et incorruptible de louange et d’honneur, l’image de Dieu répondant à la sainteté du Seigneur, une partie plus illustre du troupeau du Christ. Par elles et en elles, la glorieuse fécondité de l’Église mère se réjouit et abonde, et plus les vierges sont nombreuses, plus la joie de la mère s’accroît. C’est à elles que nous nous adressons, c’est elles que nous exhortons, avec affection plutôt qu’avec autorité : non pas que nous, les derniers, les plus petits et les plus conscients de notre propre humilité, prétendions avoir le droit de juger leur liberté ; mais parce que, étant plus soucieux et plus prudents, nous craignons davantage l’infestation du diable.
 
 [Lectio5 in 2 loco]
@@ -315,7 +315,7 @@ Lecture du saint Évangile selon saint Matthieu
 En ce temps-là : des Pharisiens s’approchèrent de Jésus pour le mettre à l’épreuve, et lui dirent : Est-il permis à un homme de répudier sa femme, pour n’importe quelle raison ? Et le reste.
 _
 Homélie de saint Jean Chrysostome
-!Homélie 63 sur S. Matthieu, vers le milieu 
+!Homélie 63 sur S. Matthieu, vers le milieu
 Notre-Seigneur voyant qu’il était difficile d’exhorter directement à la virginité, s’efforce de la leur faire désirer en raison de la contrainte qu’impose la loi d’indissolubilité du mariage. Ensuite pour leur montrer qu’elle est possible, il s’exprime ainsi : Il y a des eunuques qui sont sortis ainsi du sein de leur mère, et il y en a que les hommes ont faits tels et il y en a qui le sont volontairement à cause du royaume des cieux. Par ces paroles, il les induit directement à choisir la virginité, en établissant qu’elle est une vertu possible.
 
 [Lectio8 in 3 loco]
@@ -338,13 +338,13 @@ $Per Dominum
 
 [Lectio]
 Lecture du Livre de la Sagesse
-!Si 51:1-8; 51:12
+!Si 51:1-8 ; 51:12
 Je veux vous célébrer, Seigneur Roi, je veux vous louer, Dieu Sauveur. Je célèbre votre nom, car vous avez été pour moi un soutien, un secours. Vous avez sauvé mon corps de la perdition, des pièges de la langue perfide, des lèvres qui pratiquent le mensonge, et en face de mes adversaires vous vous êtes fait mon défenseur. Dans l’immensité de vos miséricordes, vous m’avez délivrée de ceux qui grinçaient des dents, prêts à me dévorer, des mains de ceux qui en voulaient à ma vie, de l’assaut des tribulations dont j’étais assiégée. Vous m’avez délivrée de la violence des flammes qui m’environnaient, et au milieu du feu je n’ai point ressenti de brûlure ; vous m’avez tirée de l’abîme profond du séjour des morts, de la langue impure et des paroles mensongères, de la calomnie d’une langue injuste auprès du roi. Mon âme louera le Seigneur jusqu’à la mort, parce que vous sauvez du péril ceux qui mettent en vous leur espoir, et vous les délivrez des mains des nations, ô Seigneur notre Dieu.
 
 [Graduale]
-!Ps 44:8.
+!Ps 44:8
 Vous avez aimé la justice et haï l’iniquité.
-V. C’est pourquoi Dieu, votre Dieu, vous a donné l’onction de joie. Alléluia, alléluia.
+V. C’est pourquoi Dieu, votre Dieu, vous a ointe d’une huile d’allégresse. Alléluia, alléluia.
 !Ps 44:15-16
 Elle est conduite au Roi, suivie du cortège des vierges ses compagnes ; on les conduit dans la joie. Alléluia.
 
@@ -357,18 +357,18 @@ Allelúja.
 Dans votre grâce, dans votre beauté, allez, soyez heureuse et régnez. Alléluia.
 
 [Tractus]
-!Ps 44:8.
+!Ps 44:8
 Vous avez aimé la justice et haï l’iniquité.
-V. C’est pourquoi Dieu, votre Dieu, vous a donné l’onction d’allégresse.
+V. C’est pourquoi Dieu, votre Dieu, vous a ointe d’une huile d’allégresse.
 _
-!Tractus 
+!Tractus
 Venez, épouse du Christ, recevez la couronne que le Seigneur vous a préparé à jamais. Pour son amour vous avez répandu votre sang.
-!Ps 44:8; 44:5
-Vous avez aimé la justice et haï l’iniquité, c’est pourquoi Dieu, votre Dieu, vous a donné l’onction d’allégresse.
-V. Dans votre grâce, dans votre beauté, allez, soyez heureuse et régnez.
+!Ps 44:8 ; 44:5
+Vous avez aimé la justice et haï l’iniquité. C’est pourquoi Dieu, votre Dieu, vous a ointe d’une huile d’allégresse de préférence à vos compagnes.
+V. Dans votre éclat et votre beauté, avancez, triomphez et régnez.
 
 [Evangelium]
-Suite du ++ saint Évangile selon Matthieu.
+Suite ++ du saint Évangile selon saint Matthieu
 !Mt 25:1-13
 En ce temps-là, Jésus dit à ses disciples cette parabole : « Il en sera du Royaume des cieux comme de dix vierges qui prirent leurs lampes et sortirent à la rencontre de l’époux et de l’épouse. Cinq d’entre elles étaient étourdies et cinq étaient sages. Les étourdies, en prenant leurs lampes, n’avaient pas pris d’huile avec elles, mais les sages avaient, avec leurs lampes, pris de l’huile dans des vases. L’époux tardant à venir, elles s’assoupirent toutes et s’endormirent. Au milieu de la nuit, un cri retentit : « Voici l’époux qui vient ! Sortez à sa rencontre ! » Alors toutes ces vierges s’éveillèrent et apprêtèrent leurs lampes. Les étourdies dirent aux sages : « Donnez-nous de votre huile, car nos lampes s’éteignent. » Les sages leur répondirent : « Jamais il n’y en aurait assez pour nous et pour vous ; allez plutôt chez les marchands et achetez-vous-en. » Pendant qu’elles allaient en acheter, l’époux arriva ; celles qui étaient prêtes entrèrent avec lui dans la salle des noces, et on ferma la porte. Finalement arrivent aussi les autres vierges, qui disent : « Seigneur, Seigneur, ouvrez-nous ! » Mais il répondit : « En vérité, je vous le dis : je ne vous connais pas. » Veillez donc, car vous ne savez ni le jour ni l’heure. »
 
@@ -381,7 +381,7 @@ Recevez, Seigneur, nos offrandes en cette fête de la bienheureuse N., votre Vie
 $Per Dominum
 
 [Communio]
-!Ps 118:78; 118:80
+!Ps 118:78 ; 118:80
 Que les superbes soient confondus, eux qui me maltraitent sans raison. Je veux méditer vos préceptes et vos lois, pour n’avoir pas à rougir. (Alléluia.)
 
 [Postcommunio]

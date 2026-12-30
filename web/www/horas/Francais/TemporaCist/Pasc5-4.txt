@@ -1,0 +1,99 @@
+[Nocturn 1 Versum]
+V. Élevez-Vous, Seigneur, dans Votre puissance, alléluia.
+R. Nous chanterons et célébrerons sur la lyre vos hauts faits, alléluia.
+
+[Nocturn 2 Versum]
+V. Il part de l’extrémité du ciel, alléluia.
+R. Et sa course va jusqu’à l’autre extrémité, alléluia.
+
+[Nocturn 3 Versum]
+V. Je ne vous laisserai pas orphelins, alléluia.
+R. Je viendrai à vous et votre cœur se réjouira, alléluia.
+
+[Responsory Vespera 1]
+R. Toute la beauté du Seigneur s’est élevée au-dessus des astres, Sa splendeur paraît dans les nuées du ciel.
+* Et Son nom demeure à jamais, alléluia.
+V. Il part de l’extrémité du ciel et Sa course va jusqu’à l’autre extrémité.
+R. Et Son nom demeure à jamais, alléluia.
+
+[Responsory9]
+R. Tandis qu’ils Le regardaient monter au ciel, voici que deux hommes en vêtements blancs se tinrent près d’eux et leur dirent :
+* Alléluia, alléluia, alléluia.
+V. Ce Jésus qui vous a été enlevé au ciel viendra de la même manière que vous L’avez vu monter au ciel.
+R. Alléluia, alléluia, alléluia.
+
+[Responsory5]
+R. Allez dans le monde entier et prêchez en disant, alléluia :
+* Celui qui croira et sera baptisé sera sauvé, alléluia, alléluia, alléluia.
+V. Allez donc, enseignez toutes les nations, les baptisant au nom du Père, et du Fils, et de l’Esprit Saint.
+R. Celui qui croira et sera baptisé sera sauvé, alléluia, alléluia, alléluia.
+
+[Responsory10]
+R. Le Seigneur fait de la nuée son char,
+* Lui qui marche sur les ailes des vents, alléluia.
+V. Lui qui fait des esprits ses anges et du feu brûlant ses ministres.
+R. Vous qui marchez sur les ailes des vents, alléluia.
+
+[Responsory12]
+R. Père, lorsque J’étais avec eux, Je gardais ceux que Vous M’avez donnés. Maintenant Je viens à Vous.
+* Je ne Vous demande pas de les retirer du monde, mais de les préserver du mal, * alléluia.
+V. Père saint, gardez en votre nom ceux que Vous M’avez donnés.
+* Je ne Vous demande pas de les retirer du monde, mais de les préserver du mal,
+&Gloria
+R. Alléluia.
+
+[Ant Vespera]
+Je vais * vous préparer une place et Je reviendrai vers vous, alléluia, et votre cœur se réjouira, alléluia, alléluia.
+Je ne vous laisserai pas * orphelins, alléluia. Je m’en vais et Je reviens vers vous, alléluia, et votre cœur se réjouira, alléluia.
+Je vous donne ma paix, * alléluia, Je vous laisse la paix, alléluia.
+Hommes de Galilée, * pourquoi regardez-vous vers le ciel ? Ce Jésus qui vous a été enlevé au ciel viendra ainsi, alléluia.
+Il viendra * de la même manière que vous L’avez vu monter au ciel, alléluia.
+
+[Ant Matutinum]
+Que votre cœur ne se trouble point, * alléluia. Je vais à Mon Père, alléluia.;;8
+;;10
+;;18
+;;20
+;;23
+;;29
+Le Seigneur Jésus, * après leur avoir parlé, monta au ciel et Il siège à la droite de Dieu, alléluia.;;45
+;;46
+;;95
+;;96
+;;98
+;;102
+@TemporaM/Pasc5-4:Ant Matutinum 3N:s/† // s/$/;;243;244;245/
+
+[HymnusM Laudes]
+v. Quelle grande joie pour tous de voir
+Le Fils de notre Vierge,
+Après les crachats, les fouets et la croix,
+Prendre place sur le trône de Son Père.
+_
+Rendons donc grâce
+À l’Auteur de notre salut,
+Qui a élevé notre corps
+Jusqu’au palais du ciel.
+_
+Que notre joie demeure
+Commune avec celle des habitants du ciel.
+Ils se réjouissent de Le voir parmi eux,
+Et nous, de ce qu’Il ne nous a point quittés.
+_
+Maintenant, c’est par nos œuvres
+Qu’il nous faut attendre le Christ
+Et mener une vie telle
+Qu’elle puisse s’élever jusqu’aux cieux.
+_
+Gloire à Vous, Seigneur,
+Qui montez au-dessus des astres,
+Avec le Père et l’Esprit Saint,
+Dans les siècles éternels.
+Ainsi soit-il.
+
+[MM LB]
+!Ps 23:8-10
+v. Qui est ce Roi de gloire ? Le Seigneur fort et puissant, * le Seigneur puissant dans les combats. Princes, élevez vos portes, † et vous, portes éternelles, élevez-vous, * et le Roi de gloire entrera. Qui est ce Roi de gloire ? Le Seigneur des armées, * c’est Lui le Roi de gloire.
+$Tu autem
+_
+@Tempora/Pasc5-4:Responsory Breve Sexta

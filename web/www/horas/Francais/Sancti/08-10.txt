@@ -49,13 +49,13 @@ V. Vous avez, Seigneur, posé sur sa tête.
 R. Une couronne de pierres précieuses.
 
 [Nocturn 3 Versum]
-V. Grande est sa gloire, par le salut que vous opérez.
-R. Vous le couvrirez de gloire et de beauté.
+V. Sa gloire est grande, grâce à Votre salut.
+R. Vous le couvrirez de gloire et d’un honneur immense.
 
 [Responsory1]
 R. Le Lévite Laurent a fait une œuvre bonne, lui qui a rendu la lumière aux aveugles par le signe de la croix,
 * Et donné aux pauvres les trésors de l’Église.
-V. Il a répandu ses largesses, il a donné aux pauvres : sa justice demeure, dans les siècles des siècles.
+V. Il a répandu ses largesses, il a donné aux pauvres. Sa justice demeure dans tous les siècles.
 R. Et donné aux pauvres les trésors de l’Église.
 
 [Lectio2]
@@ -126,7 +126,7 @@ En ce temps-là : Jésus-Christ dit à ses disciples : En vérité, en vérité,
 _
 Homélie de saint Augustin, Évêque
 !Traité 51 sur S. Jean, vers le milieu
-Le Seigneur Jésus était lui-même ce grain qui devait mourir et se multiplier : mourir victime de l’infidélité des Juifs, se multiplier par la foi des peuples. Or, nous exhortant déjà à suivre les traces de sa passion, il dit : « Celui qui aime son âme la perdra. » Ces paroles peuvent s’entendre de deux manières : « Celui qui l’aime, la perdra », c’est-à-dire : Si tu l’aimes, perds-la. Si tu désires conserver la vie dans le Christ, ne crains pas de mourir pour le Christ. On peut les entendre également d’une autre façon : « Celui qui aime son âme, la perdra », c’est-à-dire ne l’aime pas, de peur que tu ne la perdes ; ne l’aime pas en cette vie, pour ne pas la perdre dans la vie éternelle.
+Le Seigneur Jésus était lui-même ce grain qui devait mourir et se multiplier : mourir victime de l’infidélité des Juifs, se multiplier par la foi des peuples. Or, nous exhortant déjà à suivre les traces de sa Passion, il dit : « Celui qui aime son âme la perdra. » Ces paroles peuvent s’entendre de deux manières : « Celui qui l’aime, la perdra », c’est-à-dire : Si tu l’aimes, perds-la. Si tu désires conserver la vie dans le Christ, ne crains pas de mourir pour le Christ. On peut les entendre également d’une autre façon : « Celui qui aime son âme, la perdra », c’est-à-dire ne l’aime pas, de peur que tu ne la perdes ; ne l’aime pas en cette vie, pour ne pas la perdre dans la vie éternelle.
 
 [Responsory7]
 R. Étant sur le gril, je ne vous ai point renié pour mon Dieu,
@@ -174,7 +174,7 @@ $Per Dominum
 
 [Lectio Prima]
 !2 Co 9:8-9
-v. Dieu a le pouvoir de vous enrichir en dons de toutes sortes, afin qu’ayant toujours et en toutes choses tout ce qu’il vous faut, vous soyez riches en toutes sortes d’œuvres bonnes, ainsi qu’il est écrit : Il fait largesse, Il donne aux pauvres ; Sa justice demeure à jamais.
+v. Dieu a le pouvoir de vous enrichir en dons de toutes sortes, afin qu’ayant toujours et en toutes choses tout ce qu’il vous faut, vous soyez riches en toutes sortes d’œuvres bonnes, ainsi qu’il est écrit : Il a répandu ses largesses, il a donné aux pauvres ; Sa justice demeure à jamais.
 
 [Capitulum Sexta]
 !2 Co 9:7

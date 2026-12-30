@@ -5,7 +5,7 @@ Invention de la Sainte Croix
 Inventione Sanctæ crucis;;Duplex II classis;;5.1;;
 
 [Introitus]
-!Gal 6:14.
+!Gal 6:14
 v. Pour nous, il faut nous glorifier dans la Croix de Notre-Seigneur Jésus-Christ : en lui, nous avons le salut, la vie et la résurrection : par lui nous sommes sauvés et libérés, alléluia, alléluia.
 !Ps 66:2. Que Dieu ait pitié de nous, et nous bénisse, qu’il fasse briller son visage sur nous et qu’il ait pitié de nous.
 &Gloria
@@ -16,8 +16,8 @@ v. Pour nous, il faut nous glorifier dans la Croix de Notre-Seigneur Jésus-Chri
 $Qui vivis
 
 [Lectio]
-Léctio Epístolæ beáti Pauli Apóstoli ad Philippenses.
-!Phil 2:5-11
+Lecture de l’Épître du bienheureux Apôtre Paul aux Philippiens
+!Ph 2:5-11
 Mes frères : Ayez en vous les mêmes sentiments dont était animé le Christ Jésus : bien qu’il fût Dieu par nature, il n’a pas retenu avidement son égalité avec Dieu, mais il s’est anéanti lui-même en prenant la condition d’esclave, en devenant semblable aux hommes, à l’extérieur absolument comme un homme. Il s’est abaissé lui-même, se faisant obéissant jusqu’à la mort, et la mort sur la croix. C’est pourquoi Dieu l’a souverainement élevé et lui a donné le nom qui est au-dessus de tout nom (ici on fléchit le genou), afin qu’au nom de Jésus tout genou fléchisse, au ciel, sur la terre et dans les enfers, et que toute langue proclame, à la gloire de Dieu le Père, que Jésus-Christ est Dieu.
 
 [Graduale]
@@ -27,7 +27,7 @@ Dites aux Nations : Dieu a régné par le bois. Alléluia.
 V. Ô doux bois, ô doux clous, vous portez un fardeau encore plus doux : ô Croix, toi seule as été digne de soutenir le Seigneur et Roi des Cieux. Alléluia.
 
 [Offertorium]
-!Ps 117:16; 117:17
+!Ps 117:16 ; 117:17
 La droite du Seigneur a fait éclater sa puissance, la droite du Seigneur m’a exalté : je ne mourrai point, mais je vivrai, et je raconterai les œuvres du Seigneur, alléluia.
 
 [Secreta]

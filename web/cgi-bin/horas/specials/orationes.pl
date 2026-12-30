@@ -477,7 +477,8 @@ sub oratio {
       foreach my $commemo (@centries) {
         my $key = 0;    # let's start with lowest rank
         if (!(-e "$datafolder/$lang/$commemo") && $commemo !~ /txt$/i) { $commemo =~ s/$/\.txt/; }
-        %c = %{officestring('Latin', $commemo, 0)};
+        %latc = %{officestring('Latin', $commemo, 0)};
+        %c = $lang eq 'Latin' ? %latc : %{officestring($lang, $commemo, 0)};
 
         $c = getcommemoratio($commemo, $cv, $lang);
 
@@ -485,7 +486,7 @@ sub oratio {
         $c ||= $c2;
 
         if ($c) {
-          my @cr = split(";;", $c{Rank});
+          my @cr = split(";;", $latc{Rank});
 
           if ($cr[0] =~ /$sundaystring/i || $commemo =~ /01-05\.txt/) {
 
@@ -512,10 +513,10 @@ sub oratio {
         # add commemorated from commemo
         unless (($rank >= ($version !~ /cist/i ? 6 : 7) && $dayname[0] !~ /Pasc[07]/)
           || $rule =~ /no commemoratio/i
-          || ($version =~ /196/ && $c{Rule} =~ /nocomm1960/i))
+          || ($version =~ /196/ && $latc{Rule} =~ /nocomm1960/i))
         {
           if (exists($c{"Commemoratio $cv"})) {
-            $c = getrefs($c{"Commemoratio $cv"}, $lang, $cv, $c{Rule});
+            $c = getrefs($c{"Commemoratio $cv"}, $lang, $cv, $latc{Rule});
           } elsif (exists($c{Commemoratio})
             && ($cv != 3 || $commemo =~ /Tempora/i || $c{Commemoratio} =~ /$octavestring/i))
           {
@@ -528,11 +529,11 @@ sub oratio {
             setbuild2("Substitute Commemoratio of Octave to $octvespera");
 
             if (exists($c{"Commemoratio $octvespera"})) {
-              $c = getrefs($c{"Commemoratio $octvespera"}, $lang, $octvespera, $c{Rule});
+              $c = getrefs($c{"Commemoratio $octvespera"}, $lang, $octvespera, $latc{Rule});
             } elsif (exists($c{"Commemoratio " . 4 - $octvespera})) {
-              $c = getrefs($c{"Commemoratio " . 4 - $octvespera}, $lang, $octvespera, $c{Rule});
+              $c = getrefs($c{"Commemoratio " . 4 - $octvespera}, $lang, $octvespera, $latc{Rule});
             } elsif (exists($c{Commemoratio})) {
-              $c = getrefs($c{Commemoratio}, $lang, $octvespera, $c{Rule});
+              $c = getrefs($c{Commemoratio}, $lang, $octvespera, $latc{Rule});
             }
           }
 
@@ -688,7 +689,7 @@ sub getcommemoratio {
       $rank[1] =~ /Feria/
 
       #no commemoration of octava common in 2nd class unless in concurrence => to be checked
-      || ( $rank[0] =~ /Infra Octav/i
+      || ( $latw{Rank} =~ /Infra Octav/i
         && $rank >= 5
         && $winner =~ /Sancti/i
         && $winner{Rank} !~ /in.*Octava.*Epiphaniæ/i

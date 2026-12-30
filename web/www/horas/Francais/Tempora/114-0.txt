@@ -1,5 +1,5 @@
 [Ant 1]
-Vous qui contenez * le trône des cieux et sondez les abîmes, Seigneur, Roi des rois, Vous pesez les montagnes, Vous tenez la terre dans Votre main. Exaucez-nous, Seigneur, dans nos gémissements.
+Vous qui soutenez le trône des cieux * et sondez les abîmes, Seigneur, Roi des rois, Vous pesez les montagnes et renfermez la terre dans le creux de Votre main. Exaucez-nous, Seigneur, au milieu de nos gémissements.
 
 [Lectio1]
 Commencement du Livre du Prophète Osée
@@ -23,8 +23,8 @@ Commencement du Livre du Prophète Osée
 11 Et les enfants de Juda et les enfants d’Israël se réuniront, ils se donneront un même chef et monteront hors du pays, car grand sera le jour de Jezrahel.
 
 [Lectio4]
-Du livre La Cité de Dieu de saint Augustin, Évêque 
-!livre 18, chapitre 28
+Du livre La Cité de Dieu de saint Augustin, Évêque
+!Livre 18, chapitre 28
 Le prophète Osée a un langage si profond qu’il est difficile à pénétrer. Mais il faut ici en rapporter quelque chose pour m’acquitter de ma promesse. Il arrivera, dit-il, qu’à l’endroit où il leur est dit : « Vous n’êtes point mon peuple », ils seront aussi appelés les fils du Dieu vivant. Ce témoignage est une prophétie au sujet de la vocation de la multitude des Gentils, qui tout d’abord n’appartenaient pas à Dieu. Les Apôtres eux-mêmes l’ont ainsi compris.
 
 [Lectio5]
@@ -32,3 +32,6 @@ Et c’est parce que cette multitude des Gentils est aussi spirituellement du no
 
 [Lectio6]
 Quant à ces Israélites charnels qui maintenant ne veulent pas croire au Christ, le même prophète atteste que plus tard ils y croiront, c’est-à-dire, non pas eux, mais leurs enfants (car eux, s’en iront en leur lieu par la mort), lorsqu’il dit : « Durant de longs jours, les enfants d’Israël seront sans roi et sans prince, sans sacrifice, sans autel, sans sacerdoce, sans prophétie. » Qui ne reconnaît ici l’état actuel des Juifs ?
+
+[Ant 1] (rubrica cisterciensis)
+De Votre mur * inexpugnable, entourez-nous, Seigneur et, par Vos armes puissantes, protégez-nous toujours.

@@ -14,8 +14,8 @@ v. J’ai élevé celui que j’ai choisi du milieu du peuple, je l’ai oint de
 $Per eundem
 
 [Lectio]
-Lectio prima Sancti Pauli apóstoli ad Thessalonicénses
-!1 Thess 2:2-8
+Lecture de la première Épître de saint Paul, Apôtre, aux Thessaloniciens
+!1 Th 2:2-8
 Frères : Si, pour vous annoncer l’Évangile en dépit de tant de difficultés, nous avons montré une telle assurance, c’est en Dieu que nous l’avons trouvée. Notre prédication ne procède ni de l’erreur, ni d’intentions impures ; elle n’use pas de diplomatie. Mais puisque Dieu nous a jugé digne de nous confier son Évangile, nous ne parlons pas pour plaire aux hommes, mais à Dieu qui juge notre cœur. De fait, à aucun moment, nous n’avons employé des paroles de flatterie, vous le savez bien. Jamais nous n’avons cherché de profits personnels, Dieu en est témoin ; nous n’avons pas ambitionné une célébrité parmi les hommes, ni chez vous, ni ailleurs. Comme apôtres du Christ, nous aurions pu cependant rester à votre charge ; mais nous nous sommes comportés parmi vous avec une simplicité d’enfants. Et comme une mère entoure de tendresse les enfants qu’elle nourrit, dans notre affection pour vous, nous désirons vivement vous donner non seulement l’Évangile de Dieu, mais encore notre vie. Car vous êtes devenus très chers à notre cœur.
 
 [Graduale]
@@ -39,8 +39,8 @@ V. Là je ferai paraître la puissance de David ; j’ai préparé une lampe pou
 V. Je couvrirai Ses ennemis de confusion ; mais ma sainteté fleurira sur Lui.
 
 [Evangelium]
-Sequéntia Sancti evangélii secúndum Joánnem
-!Joannes 21:15-17
+Suite du saint Évangile selon saint Jean
+!Jn 21:15-17
 En ce temps-là, Jésus dit à Simon-Pierre : Simon, fils de Jean, m’aimes-tu plus que ceux-ci ? Il lui répondit : Oui, Seigneur, vous savez que je vous aime. Jésus lui dit : Pais mes agneaux. Il lui dit de nouveau : Simon, fils de Jean, m’aimes-tu ? Pierre lui répondit : Oui, Seigneur, vous savez que je vous aime. Jésus lui dit : Pais mes agneaux. Il lui dit pour la troisième fois : Simon, fils de Jean, m’aimes-tu ? Pierre fut attristé de ce qu’il lui avait dit pour la troisième fois : M’aimes-tu ? et il lui répondit : Seigneur, vous savez toutes choses ; vous savez que je vous aime. Jésus lui dit : Pais mes brebis.
 
 [Offertorium]
@@ -52,7 +52,7 @@ Nous vous en prions, Seigneur, acceptez avec bienveillance nos offrandes et donn
 $Per Dominum
 
 [Communio]
-!Joannes 6:56-57
+!Jn 6:56-57
 Ma chair est vraiment une nourriture et mon sang une boisson. Celui qui mange ma chair et boit mon sang, demeure en moi et moi en lui.
 
 [Postcommunio]

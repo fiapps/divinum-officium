@@ -6,7 +6,7 @@ J’irai à la montagne * de la myrrhe et à la colline de l’encens.;;115
 Mon bien-aimé * est blanc et vermeil les cheveux de Sa tête sont comme la pourpre d’un roi, liée, et teinte dans des canaux.;;119
 Où est allé * Ton bien-aimé, ô la plus belle des femmes ? Où s’est retiré Ton bien-aimé ?;;139
 Un bouquet de myrrhe * tel est pour Moi Mon bien-aimé ; Il demeurera sur Mon sein.;;140
-Soutenez-moi avec des fleurs, * fortifiez-moi avec des fruits, parce que Je languis d’amour.;;141
+Soutenez-moi avec des fleurs, * entourez-moi de pommes, car je languis d’amour.;;141
 
 [Hymnus Vespera]
 {:H-Stabatmater:}v. Debout au pied de la Croix,
@@ -65,7 +65,7 @@ R. Afin que nous soyons rendus dignes des promesses du Christ.
 Votre âme * sera percée d’un glaive dit Siméon à Marie.
 
 [Oratio]
-Ô Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que vénérant le souvenir du glaive qui la transperça et de sa passion, par l’intercession des glorieux mérites et des prières de tous les Saints demeurés fidèlement au pied de la Croix, nous recueillions les heureux fruits de votre passion :
+Ô Dieu, dans la Passion duquel suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, votre Mère, faites, dans votre miséricorde, que vénérant le souvenir du glaive qui la transperça et de sa Passion, par l’intercession des glorieux mérites et des prières de tous les Saints demeurés fidèlement au pied de la Croix, nous recueillions les heureux fruits de votre Passion :
 $Qui vivis
 
 [Commemoratio 1]
@@ -101,14 +101,14 @@ Dans votre plainte et votre souffrance.
 Ainsi soit-il.
 
 [Ant Matutinum]
-Les rois de la terre se dressent, et les dirigeants se consultent ensemble contre le Seigneur et contre Son Oint.;;2
-J’ai crié au Seigneur de ma voix, et Il m’a entendu depuis Sa sainte colline.;;3
-Mon cœur est comme de la cire fondante au milieu de mes entrailles.;;12
-Mes ennemis parlent mal de moi : Quand mourra-t-il, et son nom disparaîtra-t-il ?;;40
-Ô Dieu, j’ai exposé ma vie devant toi, Tu as recueilli mes larmes dans ta vue.;;55
-Quant aux fils des hommes, leurs dents sont des lances et des flèches, et leur langue une épée tranchante.;;56
-Ils tendent leur arc, même des paroles amères, afin de viser en secret les intègres.;;63
-Je suis comme un homme qui n’a pas de force, gisant sans vie parmi les morts.;;87
+Les rois de la terre se sont levés, et les princes se sont assemblés contre le Seigneur et contre Son Christ.;;2
+De ma voix j’ai crié vers le Seigneur, et Il m’a exaucé du haut de Sa montagne sainte.;;3
+Mon cœur est devenu comme de la cire fondue au milieu de mes entrailles.;;12
+Mes ennemis ont dit du mal contre moi : Quand mourra-t-il, et quand périra son nom ?;;40
+Ô Dieu, je Vous ai exposé toute ma vie ; Vous avez mis mes larmes devant Vous.;;55
+Les enfants des hommes ont pour dents des armes et des flèches, et leur langue est un glaive acéré.;;56
+Ils ont tendu leur arc, chose amère, pour percer de flèches l’innocent dans l’obscurité.;;63
+Je suis devenu comme un homme dénué de tout secours, libre parmi les morts.;;87
 Il m’a rempli d’amertume, il m’a enivré d’absinthe.;;108
 
 [Nocturn 1 Versum]
@@ -120,8 +120,8 @@ V. Mon visage est enflé de pleurs.
 R. Et mes paupières se sont obscurcies.
 
 [Nocturn 3 Versum]
-V. Ô Dieu, j’ai exposé ma vie devant toi.
-R. Tu as placé mes larmes devant toi.
+V. Ô Dieu, je Vous ai exposé toute ma vie.
+R. Vous avez mis mes larmes devant Vous.
 
 [Lectio1]
 Du Prophète Isaïe
@@ -167,8 +167,8 @@ R. Choisi vierge par Lui, il demeura vierge pour toujours.
 
 [Lectio4]
 Sermon de saint Bernard, Abbé
-!Sermon sur les douze étoiles 
-Le martyre de la Vierge nous est révélé tant par la prophétie de Siméon que par l’histoire même de la passion du Seigneur. « Celui-ci, dit le saint vieillard, en parlant de l’enfant Jésus, a été établi en signe de contradiction, et un glaive traversera votre âme », ajoutait-il en s’adressant à Marie. Oui, ô bienheureuse Mère, un glaive a vraiment percé votre âme, car ce n’est qu’en passant par votre cœur qu’il a pu pénétrer la chair de votre Fils. Et même, quand ce Jésus, qui est vôtre, eut rendu l’esprit, la lance cruelle n’atteignit pas son âme. C’est votre âme qu’elle traversa : l’âme de Jésus n’était déjà plus là, mais la vôtre ne pouvait s’en détacher.
+!Sermon sur les douze étoiles
+Le martyre de la Vierge nous est révélé tant par la prophétie de Siméon que par l’histoire même de la Passion du Seigneur. « Celui-ci, dit le saint vieillard, en parlant de l’enfant Jésus, a été établi en signe de contradiction, et un glaive traversera votre âme », ajoutait-il en s’adressant à Marie. Oui, ô bienheureuse Mère, un glaive a vraiment percé votre âme, car ce n’est qu’en passant par votre cœur qu’il a pu pénétrer la chair de votre Fils. Et même, quand ce Jésus, qui est vôtre, eut rendu l’esprit, la lance cruelle n’atteignit pas son âme. C’est votre âme qu’elle traversa : l’âme de Jésus n’était déjà plus là, mais la vôtre ne pouvait s’en détacher.
 
 [Responsory4]
 R. Les Juifs crucifièrent Jésus ; et il y eut des ténèbres ; et vers la neuvième heure, Jésus cria d’une voix forte : Mon Dieu, pourquoi m’as-tu abandonné ?
@@ -202,13 +202,13 @@ Lecture du saint Évangile selon saint Jean
 En ce temps-là : Étaient debout près de la croix de Jésus, sa mère, et la sœur de sa mère, Marie, femme de Cléophas, et Marie-Madeleine. Et le reste.
 _
 Homélie de saint Augustin, Évêque
-!Traité 119 sur Jean
+!Traité 119 sur S. Jean
 Voilà bien l’heure dont Jésus parlait, quand, au moment de changer l’eau en vin, il disait à sa Mère : « Femme, qu’y a-t-il entre toi et moi ? mon heure n’est point encore venue. » Il prédisait cette heure qui n’était pas encore venue, cette heure où, sur le point de mourir, il devait reconnaître celle qui lui avait donné la vie du corps. Alors il se préparait à faire une œuvre divine ; aussi semblait-il ne pas connaître la Mère, non de sa divinité, mais de son humanité, et la repoussait-il. Maintenant, il souffre dans son corps, et dans les sentiments d’une humaine affection, il recommande celle dans le sein de laquelle il s’est fait homme. Nous trouvons ici un sujet d’instruction. Le Sauveur fait lui-même ce qu’il nous enseigne : précepteur plein de bonté, il apprend à ses disciples, par son exemple, tout le soin que des enfants pieux doivent prendre des auteurs de leurs jours. Le bois auquel se trouvaient cloués ses membres mourants était comme une chaire où notre Maître se faisait entendre et nous donnait ses leçons.
 
 [Responsory7]
 R. Je pleure sur toi, mon fils Jésus, tu étais si beau et aimable au-delà de l’amour des femmes,
 * Car tout comme une mère aime son unique fils, ainsi je t’ai aimé.
-V. Ma vie est consumée par le chagrin, et mes années dans les gémissements.
+V. Ma vie se consume dans la douleur, et mes années dans les gémissements.
 R. Car tout comme une mère aime son unique fils, ainsi je t’ai aimé.
 
 [Lectio8]
@@ -216,11 +216,11 @@ C’était à cette source de saine doctrine que l’Apôtre Paul avait puisé, 
 
 [Responsory8]
 R. Ô Mère, source d’amour, fais-nous ressentir la force de ta douleur, afin que nous pleurions avec toi :
-* Et que nous ressentions le fruit de la passion du Seigneur.
+* Et que nous ressentions le fruit de la Passion du Seigneur.
 V. Afin que, tout comme ton Fils Jésus est mort pour nous et est ressuscité, nous aussi, morts avec lui, nous ressuscitions ensemble.
-R. Et que nous ressentions le fruit de la passion du Seigneur.
+R. Et que nous ressentions le fruit de la Passion du Seigneur.
 &Gloria
-R. Et que nous ressentions le fruit de la passion du Seigneur.
+R. Et que nous ressentions le fruit de la Passion du Seigneur.
 
 [Lectio9]
 Lecture du saint Évangile selon saint Jean
@@ -228,7 +228,7 @@ Lecture du saint Évangile selon saint Jean
 En ce temps-là : les Pontifes et les Pharisiens assemblèrent le conseil contre Jésus et ils disaient : Que ferons-nous ? Car cet homme fait beaucoup de miracles. Et le reste.
 _
 Homélie de saint Augustin, Évêque
-!Traité 49 sur Jean, vers la fin
+!Traité 49 sur S. Jean, vers la fin
 Les Pontifes et les Pharisiens délibéraient entre eux, mais ils ne disaient pas : Croyons en lui. Ces hommes pervers étaient bien plus préoccupés de la pensée de nuire à Jésus pour le perdre que des moyens d’éviter leur propre perte, et cependant ils craignaient et se consultaient. « Ils disaient : Que faisons-nous, car cet homme opère beaucoup de miracles ? Si nous le laissons ainsi, tous croiront en lui, et les Romains viendront et ruineront notre pays et notre nation. » Ils craignirent de perdre les biens temporels, et ils ne songèrent pas aux biens de la vie éternelle : c’est ainsi qu’ils perdirent les uns et les autres.
 
 [Ant Laudes]
@@ -269,11 +269,11 @@ Ainsi soit-il.
 Lorsque Jésus eut vu * Sa Mère debout près de la Croix, et le disciple qu’Il aimait, Il dit à Sa Mère : Femme, voilà Ton fils. Ensuite Il dit au disciple : Voilà ta Mère.
 
 [Commemoratio 2]
-!Commémoraison du vendredi de la Passion 
+!Commémoraison du vendredi de la Passion
 Ant. La fête des Juifs * approchait, et les princes des prêtres cherchaient comment ils feraient mourir Jésus ; mais ils craignaient le peuple.
 _
-V. Délivrez-moi de mes ennemis, ô mon Dieu.
-R. Et sauvez-moi de ceux qui se lèvent contre moi.
+V. Sauvez-moi des mains de mes ennemis, ô mon Dieu.
+R. Et délivrez-moi de ceux qui se lèvent contre moi.
 _
 $Oremus
 Daignez, Seigneur, dans votre bonté, répandre votre grâce en nos cœurs ; afin que, réprimant nos péchés par les châtiments volontaires, nous souffrions des peines temporelles, plutôt que d’être condamnés aux supplices éternels.
@@ -317,18 +317,18 @@ v. Qui racontera Sa génération ? Car Il a été retranché de la terre des viv
 $Deo gratias
 
 [Responsory Breve Nona]
-R.br. Ô Dieu, ma vie * Je Vous l’ai exposée.
-R. Ô Dieu, ma vie * Je Vous l’ai exposée.
+R.br. Ô Dieu, * je Vous ai exposé toute ma vie.
+R. Ô Dieu, * je Vous ai exposé toute ma vie.
 V. Vous avez mis Mes larmes en Votre présence.
-R. Je Vous l’ai exposée.
+R. Je Vous ai exposé toute ma vie.
 &Gloria
-R. Ô Dieu, ma vie * Je Vous l’ai exposée.
+R. Ô Dieu, * je Vous ai exposé toute ma vie.
 
 [Commemoratio 3]
-!Commémoraison du vendredi de la Passion 
+!Commémoraison du vendredi de la Passion
 Ant. Les princes des prêtres * tinrent conseil pour faire mourir Jésus, mais ils disaient : Non pas un jour de fête, de peur qu’il ne s’élevât du tumulte parmi le peuple.
 _
-V. Délivrez-moi, Seigneur, du malfaiteur.
+V. Sauvez-moi des mains de mes ennemis, ô mon Dieu.
 R. Sauvez-moi de l’impie.
 _
 $Oremus

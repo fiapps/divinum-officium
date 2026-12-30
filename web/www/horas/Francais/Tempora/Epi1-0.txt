@@ -2,9 +2,9 @@
 Sainte Famille de Jésus, Marie et Joseph
 
 [Ant Vespera]
-Or Jacob * engendra Joseph l’époux de Marie, de laquelle est né Jésus qui est appelé Christ;;109
-L’ange du Seigneur apparut en songe à Joseph, disant : Joseph, fils de David, ne crains pas d’accepter Marie pour ton épouse, car ce qui est né en elle, est du Saint-Esprit.;;112
-Les bergers vinrent * en hâte et trouvèrent Marie et Joseph, ainsi que l’Enfant couché dans une crèche.;;121
+Or Jacob engendra Joseph, * l’époux de Marie, de laquelle est né Jésus, qui est appelé le Christ.;;109
+L’ange du Seigneur apparut en songe à Joseph, disant : Joseph, fils de David, ne crains point de prendre chez toi Marie, ton épouse, car ce qui a été engendré en elle vient de l’Esprit Saint.;;112
+Les bergers vinrent en hâte * et trouvèrent Marie, Joseph et l’Enfant couché dans la crèche.;;121
 Les Mages entrant dans la maison * trouvèrent l’Enfant avec Marie sa mère.;;126
 Son Père * et sa Mère étaient dans l’admiration de ce qu’on disait de lui.;;147
 
@@ -53,8 +53,8 @@ Gloire soit éternellement
 Ainsi soit-il.
 
 [Versum 1]
-V. Bienheureux ceux qui habitent en Votre maison, Seigneur.
-R. Dans les siècles des siècles, ils Vous loueront.
+V. Heureux ceux qui habitent dans Votre maison, Seigneur.
+R. Ils Vous loueront dans les siècles des siècles.
 
 [Ant 1]
 Le Verbe S’est fait chair * et il a habité parmi nous, plein de grâce et de vérité. De sa plénitude, nous avons tous reçu, et grâce pour grâce, alléluia.
@@ -129,8 +129,8 @@ Or l’Enfant * croissait et se fortifiait, plein de sagesse et la grâce de Die
 Se levant aussitôt, Joseph * prit l’enfant et sa mère, pendant la nuit, et s’en alla en Égypte.;;44
 L’ange du Seigneur * apparut en songe à Joseph, en Égypte, lui disant : Lève-toi, prends l’enfant et sa mère et va dans la terre d’Israël.;;45
 Et il vint * habiter Nazareth, afin que s’accomplît ce qui a été dit par les Prophètes, qu’il s’appellera Nazaréen.;;86
-Les parents de Jésus * s’en allaient, tous les ans, à Jérusalem, pour la fête de Pâques.;;95
-Quand ils s’en retournèrent, * l’enfant Jésus resta à Jérusalem et ses parents ne s’en aperçurent pas.;;96
+Les parents de Jésus * allaient tous les ans à Jérusalem au jour solennel de la Pâque.;;95
+Tandis qu’ils revenaient, * l’Enfant Jésus demeura à Jérusalem et Ses parents ne s’en aperçurent point.;;96
 Ne trouvant pas Jésus, * ils retournèrent à Jérusalem, à sa recherche.;;97
 
 [Nocturn 1 Versum]
@@ -142,8 +142,8 @@ V. Le Seigneur nous enseignera ses voies.
 R. Et nous marcherons dans ses sentiers.
 
 [Nocturn 3 Versum]
-V. Je suis pauvre et dans les peines depuis ma jeunesse.
-R. Mais exalté, j’ai été humilié et troublé.
+V. Je suis pauvre et dans les travaux depuis ma jeunesse.
+R. Et, après avoir été exalté, j’ai été humilié et troublé.
 
 [Lectio1]
 De l’Épître du bienheureux Apôtre Paul aux Colossiens
@@ -171,7 +171,7 @@ R. Et il a vécu avec les hommes.
 [Responsory2]
 R. Bienheureux ceux qui habitent
 * Dans votre maison, Seigneur.
-V. Dans les siècles des siècles, ils vous loueront.
+V. Ils Vous loueront dans les siècles des siècles.
 R. Dans votre maison, Seigneur.
 
 [Lectio3]
@@ -197,10 +197,10 @@ Des Lettres Apostoliques du pape Léon XIII
 Quand le Dieu de miséricorde eut décidé de réaliser la grande œuvre du relèvement de l’humanité, que les siècles depuis longtemps attendaient, il en disposa l’ordre et l’économie de telle sorte que les débuts de cette œuvre offrissent au monde l’auguste spectacle d’une famille divinement constituée, en laquelle tous les hommes pussent contempler l’exemplaire le plus parfait de la société domestique, ainsi que de toute vertu et sainteté. Telle fut en effet cette famille de Nazareth, où, avant de répandre sur toutes les nations la splendeur de sa pleine lumière, le Soleil de justice, c’est-à-dire le Christ, Dieu, notre Sauveur, demeura caché avec la Vierge sa Mère et Joseph, l’homme très saint qui remplissait à l’égard de Jésus la charge paternelle. Il n’y a pas le moindre doute qu’à raison des louanges méritées dans la société habituelle de la vie domestique, par les mutuels services de charité, la sainteté des mœurs, et l’exercice de la piété familiale, cette sainte Famille ait brillé d’une souveraine supériorité, qui devait être pour les autres, un modèle de toutes ces vertus. Et la Providence l’a ainsi établie, selon son dessein plein de bonté, pour que tous les chrétiens, quelle que soit leur condition ou leur patrie, puissent facilement, s’ils tournent vers elle leur attention, avoir une cause et une invitation, pour la pratique de toute vertu.
 
 [Responsory4]
-R. Pour moi, je suis mendiant et pauvre.
-* Le Seigneur a pris soin de moi.
-V. Parce que tu te nourriras du travail de tes mains, bienheureux es-tu, et tu t’en trouveras bien.
-R. Le Seigneur a pris soin de moi.
+R. Pour moi, je suis pauvre et indigent.
+* Mais le Seigneur prend soin de moi.
+V. Parce que tu te nourriras des travaux de tes mains, tu es heureux et tu prospéreras.
+R. Mais le Seigneur prend soin de moi.
 
 [Lectio5]
 Les pères de famille trouvent assurément en Joseph une règle incomparable de la vigilance et de la providence paternelles ; les mères ont en la très sainte Vierge, Mère de Dieu, un exemple insigne d’amour, de respect modeste, de soumission d’esprit et de foi parfaite ; les enfants de la famille ont en Jésus soumis à ses parents un divin exemple d’obéissance, qu’ils doivent admirer, vénérer, imiter. Ceux qui sont nés dans la noblesse doivent apprendre de cette famille de sang royal à garder la modération dans la prospérité et la dignité dans les afflictions ; les riches doivent reconnaître à son école qu’il faut estimer bien moins les richesses que les vertus. Quant aux ouvriers et à tous ceux qui sont si amèrement exaspérés par les soucis angoissants et les trop maigres ressources de leur état familial, s’ils jettent un regard sur les membres très saints de cette société domestique, ils y trouveront sans aucun doute un motif de se réjouir du sort qui leur est échu, plutôt que de s’en attrister. Leurs labeurs leur sont en effet communs avec la Sainte Famille, et communs avec elle les soucis de la vie quotidienne. Joseph, lui aussi, dut pourvoir, en gagnant son pain, à la subsistance des siens, et les mains divines elles-mêmes s’exercèrent à un métier. Il n’est donc pas très étonnant que des hommes pleins de sagesse, ayant des richesses en abondance, aient voulu y renoncer pour choisir la pauvreté et s’y trouver en société de Jésus, Marie et Joseph.
@@ -208,11 +208,11 @@ Les pères de famille trouvent assurément en Joseph une règle incomparable de 
 [Responsory5]
 R. Les renards ont des tanières, et les oiseaux, des nids.
 * Mais le Fils de l’homme n’a pas où reposer la tête.
-V. Je suis pauvre et dans les peines, dès ma jeunesse.
+V. Je suis pauvre et dans les travaux depuis ma jeunesse.
 R. Mais le Fils de l’homme n’a pas où reposer la tête.
 
 [Lectio6]
-C’est à bon droit que, pour tous ces motifs, le culte de la Sainte Famille, opportunément introduit parmi les catholiques, prend chaque jour de nouveaux accroissements, comme le prouvent, soit les associations chrétiennes instituées sous le vocable de la Sainte Famille, soit les honneurs singuliers qui lui sont rendus et surtout les privilèges et les faveurs spirituelles accordés par nos prédécesseurs pour exciter envers elle le zèle de la piété. Ce culte a donc été en grand honneur depuis le dix-septième siècle et propagé de tous côtés dans l’Italie, la France et la Belgique. Il s’est répandu dans presque toute l’Europe, puis il a traversé les vastes espaces de l’Océan et s’est étendu, par la région Canadienne, en Amérique, pour y fleurir sous les plus heureux auspices. C’est qu’en effet on ne peut rien envisager de plus salutaire et de plus utile aux familles chrétiennes que l’exemple de la Sainte Famille, qui comprend la perfection et l’ensemble de toutes les vertus domestiques. Implorés ainsi au sein des familles, puissent Jésus, Marie et Joseph leur venir en aide, alimenter leur charité, régler leurs mœurs, les entraîner à la vertu par leur exemple et, par leur secours, adoucir et rendre supportables les mortelles épreuves qui, de tous côtés, nous menacent. 
+C’est à bon droit que, pour tous ces motifs, le culte de la Sainte Famille, opportunément introduit parmi les catholiques, prend chaque jour de nouveaux accroissements, comme le prouvent, soit les associations chrétiennes instituées sous le vocable de la Sainte Famille, soit les honneurs singuliers qui lui sont rendus et surtout les privilèges et les faveurs spirituelles accordés par nos prédécesseurs pour exciter envers elle le zèle de la piété. Ce culte a donc été en grand honneur depuis le dix-septième siècle et propagé de tous côtés dans l’Italie, la France et la Belgique. Il s’est répandu dans presque toute l’Europe, puis il a traversé les vastes espaces de l’Océan et s’est étendu, par la région Canadienne, en Amérique, pour y fleurir sous les plus heureux auspices. C’est qu’en effet on ne peut rien envisager de plus salutaire et de plus utile aux familles chrétiennes que l’exemple de la Sainte Famille, qui comprend la perfection et l’ensemble de toutes les vertus domestiques. Implorés ainsi au sein des familles, puissent Jésus, Marie et Joseph leur venir en aide, alimenter leur charité, régler leurs mœurs, les entraîner à la vertu par leur exemple et, par leur secours, adoucir et rendre supportables les mortelles épreuves qui, de tous côtés, nous menacent.
 _
 Pour augmenter encore le culte de la Sainte Famille, le pape Léon XIII a ordonné de lui consacrer les familles chrétiennes, et Benoît XV a étendu son Office et sa Messe à l’Église universelle.
 
@@ -257,9 +257,9 @@ Si tu ne peux marcher dans le sentier ardu de la virginité, suis au moins ton D
 [Ant Laudes]
 Après trois jours, * ils trouvèrent Jésus dans le temple, assis parmi les docteurs, les écoutant et les interrogeant.
 La Mère de Jésus * lui dit : Mon Fils, pourquoi nous avoir fait pareille chose ? Voici que votre père et moi, nous vous cherchions en pleurant.
-Jésus descendit * avec eux et il vint à Nazareth et il leur était soumis.
-Et Jésus croissait * en sagesse et en âge et en grâce, devant Dieu et devant les hommes.
-Et ils disaient : * D’où lui viennent cette sagesse et ces vertus ? N’est-il point le fils d’un artisan ?
+Jésus descendit avec eux * et vint à Nazareth, et Il leur était soumis.
+Et Jésus croissait * en sagesse, en âge et en grâce devant Dieu et devant les hommes.
+Et ils disaient : * D’où Lui viennent cette sagesse et ces miracles ? N’est-Il point le fils du charpentier ?
 
 [Capitulum Laudes]
 !Lc 2:51
@@ -336,10 +336,10 @@ v. De même que par la désobéissance d’un seul homme beaucoup ont été cons
 $Deo gratias
 
 [Responsory Breve Sexta]
-R.br. Le Seigneur nous enseignera * Ses voies. 
-R. Le Seigneur nous enseignera * Ses voies. 
+R.br. Le Seigneur nous enseignera * Ses voies.
+R. Le Seigneur nous enseignera * Ses voies.
 V. Et nous marcherons dans ses sentiers.
-R. Ses voies. 
+R. Ses voies.
 &Gloria
 R. Le Seigneur nous enseignera * Ses voies.
 
@@ -354,9 +354,9 @@ R. Je suis pauvre et dans les peines, * Dès ma jeunesse.
 [Ant Vespera 3]
 Après trois jours, * ils trouvèrent Jésus dans le temple, assis parmi les docteurs, les écoutant et les interrogeant.;;109
 La Mère de Jésus * lui dit : Mon Fils, pourquoi nous avoir fait pareille chose ? Voici que votre père et moi, nous vous cherchions en pleurant.;;112
-Jésus descendit * avec eux et il vint à Nazareth et il leur était soumis.;;121
-Et Jésus croissait * en sagesse et en âge et en grâce, devant Dieu et devant les hommes.;;126
-Et ils disaient : * D’où lui viennent cette sagesse et ces vertus ? N’est-il point le fils d’un artisan ?;;147
+Jésus descendit avec eux * et vint à Nazareth, et Il leur était soumis.;;121
+Et Jésus croissait * en sagesse, en âge et en grâce devant Dieu et devant les hommes.;;126
+Et ils disaient : * D’où Lui viennent cette sagesse et ces miracles ? N’est-Il point le fils du charpentier ?;;147
 
 [Ant 3]
 Or Marie * conservait toutes ces paroles, les méditant dans son cœur.

@@ -27,8 +27,8 @@ Accordez-nous, nous vous en prions, Seigneur : alors que nous célébrons la sol
 $Per Dominum
 
 [Lectio]
-Lecture du livre de l’Ecclésiastique.
-!Eccli 24:5, 7, 9-11, 30-31
+Lecture du Livre de l’Ecclésiastique
+!Si 24:5, 7:9-11, 30-31
 Je suis sortie de la bouche du Très-Haut ; je suis née avant toute créature ; j’ai habité sur les lieux les plus élevés, et mon trône était sur une colonne de nuée. J’ai parcouru toute la terre : sur tous les peuples, et sur toutes les nations j’ai exercé l’empire, j’ai foulé aux pieds par ma puissance les cœurs de tous les grands et des petits. Celui qui m’écoute ne sera pas confondu, et ceux qui agissent par moi ne pécheront point. Ceux qui me mettent en lumière auront la vie éternelle.
 
 [Graduale]
@@ -50,8 +50,8 @@ V. Car, étant Vierge vous avez enfanté l’Homme-Dieu : et après avoir été 
 V. Mère de Dieu, intercédez pour nous.
 
 [Evangelium]
-Sequentia sancti Evangelii secundum Lucam.
-!Luc 1:26-33
+Suite du saint Évangile selon saint Luc
+!Lc 1:26-33
 En ce temps-là, l’ange Gabriel fut envoyé de Dieu dans une ville de Galilée, appelée Nazareth, auprès d’une vierge fiancée à un homme de la maison de David, nommé Joseph ; et le nom de la vierge était Marie. L’ange, étant entré auprès d’elle, lui dit : Je vous salue, pleine de grâce ; le Seigneur est avec vous, vous êtes bénie entre les femmes. Elle, l’ayant entendu, fut troublée de ses paroles, et elle se demandait quelle pouvait être cette salutation. Et l’ange lui dit : Ne craignez point, Marie, car vous avez trouvé grâce devant Dieu. Voici que vous concevrez dans votre sein, et vous enfanterez un fils, et vous lui donnerez le nom de Jésus. Il sera grand, et sera appelé le Fils du Très-Haut ; et le Seigneur Dieu lui donnera le trône de David son père, et il régnera éternellement sur la maison de Jacob ; et son règne n’aura pas de fin.
 
 [Offertorium]

@@ -248,7 +248,7 @@ Ainsi soit-il.
 {:H-MatFeria:}v. Dieu souverain, Dieu de clémence,
 Vous qui réglez l’univers,
 Dieu unique en substance,
-Dieu trinité en personnes :
+Dieu Trinité en personnes :
 _
 Dieu de bonté, recevez nos cantiques
 Et nos larmes dans votre miséricorde,
@@ -275,7 +275,7 @@ Ainsi soit-il.
 {:H-MatFeria:}v. Dieu souverain, Dieu de clémence,
 Vous qui réglez l’univers
 Dieu unique en substance,
-Dieu trinité en personnes.
+Dieu Trinité en personnes.
 _
 Dieu de bonté, recevez nos cantiques
 Et nos larmes dans votre miséricorde,
@@ -460,9 +460,12 @@ Ainsi soit-il.
 
 [MM LB Pasch]
 !Os 6:1-3
-v. Venez, retournons à l’Éternel ! Car il a déchiré, mais il nous guérira ; Il a frappé, mais il bandera nos plaies. Il nous rendra la vie dans deux jours ; Le troisième jour il nous relèvera, Et nous vivrons devant lui. Nous connaîtrons, et nous poursuivrons, afin de connaître le Seigneur.
+v. Venez, retournons au Seigneur, car Il nous a saisis et Il nous guérira. Il frappera et Il nous soignera. Il nous rendra la vie après deux jours. Le troisième jour, Il nous relèvera et nous vivrons en Sa présence. Nous connaîtrons le Seigneur et nous nous appliquerons à Le connaître.
 $Tu autem
 _
+@Psalterium/Special/Minor Special:Responsory breve Pasch Nona
+(sed rubrica cisterciensis)
+@Psalterium/Special/Minor Special:Responsory breve Pasch TertiaOP_
 
 [MM LB1]
 !Lm 2:19
@@ -565,8 +568,8 @@ R. Le salut de notre Dieu, alléluia.
 v. Lavez-vous, purifiez-vous, ôtez de devant Mes yeux la malice de vos pensées, cessez de faire le mal, apprenez à faire le bien, recherchez la justice, assistez l’opprimé, faites droit à l’orphelin, défendez la veuve. Et venez et attaquez-Moi, dit le Seigneur.
 $Deo gratias
 _
-V. En leur mains, ils te porteront.
-R. De peur que tu heurtes le pied contre la pierre.
+V. Ils vous porteront dans leurs mains.
+R. De peur que votre pied ne heurte contre la pierre.
 
 [MM Capitulum Quad5]
 !Jr 11:18-19
@@ -574,7 +577,7 @@ v. Mais Vous, Seigneur, Vous m’avez instruit, et J’ai connu ; Vous m’avez 
 $Deo gratias
 _
 V. Délivrez-moi Seigneur, de l’homme méchant.
-R. De l’homme injuste, délivrez-moi.
+R. Délivrez-moi de l’homme injuste.
 
 [MM Capitulum Quad] (rubrica cisterciensis)
 @Tempora/Quad1-0:Capitulum Laudes
@@ -604,9 +607,19 @@ Adorons le Seigneur, * Qui nous a rachetés par la Croix.
 
 [Nocturn 2 Versum Feria6]
 V. Le Seigneur est grand dans Sion.
-R. Et élevé au-dessus de tous les peuples.
+R. Et Il est élevé au-dessus de tous les peuples.
 
 [Nocturn 2 Versum Sabbato]
-V. Il a envoyé sa parole, et les a guéris.
-R. Et Il les a arrachés à leur ruine.
+V. Il envoya Sa parole, et Il les guérit.
+R. Et les arracha à la mort.
 
+[MM Capitulum Epi]
+!Is 60:4-5
+v. Tes fils viendront de loin, et tes filles surgiront à tes côtés. Alors tu verras et tu seras dans l’abondance, ton cœur s’étonnera et se dilatera, lorsque les richesses de la mer se tourneront vers toi, et que la force des nations viendra à toi.
+$Deo gratias
+_
+(nisi rubrica cisterciensis)
+V. Ils sont trois, les présents que les Mages ont offerts au Seigneur.
+R. L’or, l’encens et la myrrhe.
+(sed rubrica cisterciensis)
+@Sancti/01-06:Versum 1_

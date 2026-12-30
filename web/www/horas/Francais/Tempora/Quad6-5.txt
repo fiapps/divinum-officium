@@ -7,11 +7,11 @@ Vendredi Saint
 [Oratio]
 @Tempora/Quad6-4::s/jusqu’à la mort/jusqu’à la mort, la mort sur la Croix/
 
-[Prelude Vespera] (rubrica 1955 aut rubrica 1960)
+[Prelude Vespera] (rubrica 1955 aut rubrica 196)
 !Les vêpres ne sont pas dites aujourd’hui par ceux qui assistent à l’action liturgique solennelle de l’après-midi.
 
 [Ant Matutinum]
-Ils se sont levés, les rois de la terre * et les princes ont conspiré contre le Seigneur et contre son Christ;;2
+Les rois de la terre se sont levés, et les princes se sont assemblés * contre le Seigneur et contre Son Christ;;2
 Ils se sont partagés * Mes vêtements et ils ont tiré Ma robe au sort.;;21
 Des témoins iniques * se sont levés contre Moi et l’iniquité s’est menti à elle-même.;;26
 Ils Me faisaient violence, * ceux qui en voulaient à Ma vie.;;37
@@ -19,7 +19,7 @@ Qu’ils soient confondus et couverts de honte *, ceux qui en veulent à Mon âm
 Des étrangers * se sont dressés contre Moi et des puissants ont poursuivi Mon âme.;;53
 De ceux qui se dressent contre Moi, * libérez-Moi, Seigneur, car ils ont tendu des pièges à Mon âme.;;58
 Vous avez éloigné de Moi * Mes proches : J’ai été livré et Je ne puis en sortir.;;87
-Ils tendront des pièges * à l’âme du Juste et condamneront le sang innocent.;;93
+Les méchants tendront des pièges à l’âme du juste, * et condamneront le sang innocent.;;93
 
 [Nocturn 1 Versum]
 V. Ils se sont partagé Mes vêtements.
@@ -95,7 +95,7 @@ V. Quand ils eurent mis la main sur Jésus et l’eurent arrêté, Il leur dit :
 R. Chaque jour, J’étais auprès de vous dans le Temple et vous ne M’avez pas arrêté : et voici que vous Me conduisez flagellé pour être crucifié.
 
 [Lectio5]
-Vous savez quelles étaient ces assemblées de méchants : c’étaient celles des Juifs. Vous connaissez l’iniquité de cette multitude de pécheurs : elle a consisté dans le dessein formé par eux de faire mourir Notre Seigneur Jésus-Christ. « J’ai opéré sous vos yeux un si grand nombre de bonnes œuvres : pour laquelle voulez-vous me mettre à mort ? » Il avait supporté patiemment les indiscrets empressements de tous leurs malades, guéri tous leurs infirmes, prêché le royaume des cieux. Il avait mis le doigt sur leurs vices pour leur en inspirer la haine et non pour leur faire détester le médecin, qui voulait leur rendre la santé de l’âme : au lieu de Lui témoigner de la reconnaissance pour tant de guérisons, ils se montrèrent ingrats. À les voir s’emporter contre Lui, on eût dit qu’une fièvre violente leur avait ôté le sens et qu’une sorte de rage les animait à l’égard du bienveillant médecin qui était venu apporter un remède à leurs maux. Ils formèrent donc le projet de Le perdre, comme s’ils voulaient s’assurer de ce qu’Il était : un homme, comme les autres, sujet à la mort, ou un homme supérieur aux autres et à l’abri des coups du trépas. Le Livre de la Sagesse de Salomon a prédit les paroles qu’ils prononcèrent alors : « Condamnons-Le à mourir d’une mort infâme : éprouvons si ce qu’Il a dit est véritable. S’il est le Fils de Dieu, que Dieu le délivre ! » 
+Vous savez quelles étaient ces assemblées de méchants : c’étaient celles des Juifs. Vous connaissez l’iniquité de cette multitude de pécheurs : elle a consisté dans le dessein formé par eux de faire mourir Notre Seigneur Jésus-Christ. « J’ai opéré sous vos yeux un si grand nombre de bonnes œuvres : pour laquelle voulez-vous me mettre à mort ? » Il avait supporté patiemment les indiscrets empressements de tous leurs malades, guéri tous leurs infirmes, prêché le royaume des cieux. Il avait mis le doigt sur leurs vices pour leur en inspirer la haine et non pour leur faire détester le médecin, qui voulait leur rendre la santé de l’âme : au lieu de Lui témoigner de la reconnaissance pour tant de guérisons, ils se montrèrent ingrats. À les voir s’emporter contre Lui, on eût dit qu’une fièvre violente leur avait ôté le sens et qu’une sorte de rage les animait à l’égard du bienveillant médecin qui était venu apporter un remède à leurs maux. Ils formèrent donc le projet de Le perdre, comme s’ils voulaient s’assurer de ce qu’Il était : un homme, comme les autres, sujet à la mort, ou un homme supérieur aux autres et à l’abri des coups du trépas. Le Livre de la Sagesse de Salomon a prédit les paroles qu’ils prononcèrent alors : « Condamnons-Le à mourir d’une mort infâme : éprouvons si ce qu’Il a dit est véritable. S’il est le Fils de Dieu, que Dieu le délivre ! »
 
 [Responsory5]
 R. Les ténèbres se firent quand les Juifs eurent crucifié Jésus. Et, vers la neuvième heure, Jésus cria d’une voix forte : Mon Dieu, pourquoi M’avez-Vous abandonné ?
@@ -165,7 +165,7 @@ Son propre Fils, Dieu ne l’a pas épargné mais Il L’a livré pour nous.
 Mon esprit s’est angoissé à Mon sujet et, en Moi, Mon cœur a été troublé.
 Le larron dit au larron : pour nous, en vérité, nous recevons ce que nous avons mérité. Mais Celui-ci, qu’a-t-Il fait ? Souvenez-Vous de moi, Seigneur, quand Vous reviendrez dans l’éclat de Votre règne.
 Quand mon âme sera troublée, Seigneur, Vous Vous souviendrez de Votre miséricorde.
-Souvenez-Vous de moi, Seigneur, quand Vous reviendrez dans l’éclat de Votre règne.
+Souvenez-Vous de moi, Seigneur, quand Vous viendrez dans Votre royaume.
 
 [Versum 2]
 V. Il m’a placé dans l’obscurité.

@@ -2,10 +2,10 @@
 Assomption de la Bse Vierge Marie;;Duplex I classis cum Octava Communi;;7;;ex C11
 
 [Ant Vespera]
-Marie a été élevée au ciel, * les anges s’en réjouissent, ils en louent et bénissent le Seigneur.;;109
-La Vierge Marie a été élevée * au séjour céleste, où le Roi des rois est assis sur un trône étoilé.;;112
-À l’odeur * de vos parfums nous courons, les jeunes filles vous ont beaucoup aimée.;;121
-Vous êtes bénie * du Seigneur, Vierge, car c’est par vous que nous avons reçu le fruit de vie.;;126
+Marie a été élevée au ciel, * les anges se réjouissent et, dans leurs louanges, bénissent le Seigneur.;;109
+La Vierge Marie a été élevée * jusqu’à la chambre nuptiale des cieux, où le Roi des rois siège sur un trône étoilé.;;112
+Nous courons * à l’odeur de vos parfums ; les jeunes filles vous ont ardemment aimée.;;121
+Vous êtes bénie * du Seigneur, ô fille, car par vous nous avons eu part au fruit de vie.;;126
 Vous êtes belle * et gracieuse, fille de Jérusalem, terrible comme une armée rangée en bataille.;;147
 
 [Versum 1]
@@ -20,7 +20,7 @@ Nous supplions, Seigneur, de pardonner les fautes de vos serviteurs : et dans l�
 $Qui tecum
 
 [Octava 1]
-! Commémoraison de l’Octave de l’Assomption de la Bse Vierge Marie
+!Commémoraison de l’Octave de l’Assomption de la Bse Vierge Marie
 Ant. Aujourd’hui * la Vierge Marie est montée au ciel : réjouissez-vous, car elle règne avec le Christ pour l’éternité.
 _
 V. La sainte Mère de Dieu a été élevée.
@@ -35,13 +35,13 @@ Venez, adorons le Roi des rois, * Dont la Vierge Mère a été élevée aujourd�
 
 [Ant Matutinum]
 Elle a été élevée * au-dessus des chœurs des anges, la sainte Mère de Dieu, dans le royaume céleste.;;8
-Les portes du paradis * nous ont été ouvertes grâce à vous, qui aujourd’hui triomphez glorieuse avec les anges.;;18
-Vous êtes bénie * entre les femmes et le fruit de votre sein est béni.;;23
-Dans votre dignité * et votre beauté, avancez, avancez avec succès et régnez.;;44
-Dieu la protège * de son regard : Dieu est au milieu d’elle, elle ne sera pas ébranlée;;45
+Les portes du paradis * nous ont été ouvertes par vous qui triomphez aujourd’hui dans la gloire avec les anges.;;18
+Vous êtes bénie * entre toutes les femmes et le fruit de vos entrailles est béni.;;23
+Dans votre éclat et votre beauté, * avancez, triomphez et régnez.;;44
+Dieu lui viendra en aide * par Son regard. Dieu est au milieu d’elle, elle ne sera pas ébranlée.;;45
 Comme celui de tous ceux qui possèdent la vraie joie [65], * notre refuge est en vous, sainte Mère de Dieu;;86
 Réjouissez-vous, Vierge Marie : * vous seule avez détruit toutes les hérésies dans le monde entier.;;95
-Rendez-moi digne * de vous louer, ô Vierge sainte ; donnez-moi de la force contre vos ennemis;;96
+Daignez me permettre * de vous louer, ô Vierge sainte ; donnez-moi la force contre vos ennemis.;;96
 Après l’enfantement, * ô Vierge vous êtes demeurée dans votre intégrité première ; Mère de Dieu, intercédez pour nous.;;97
 
 [Nocturn 2 Versum]
@@ -63,7 +63,7 @@ Commencement du Cantique des Cantiques
 [Responsory1]
 R. Je l’ai vue belle comme une colombe qui s’élève au-dessus des rives des eaux ; un parfum inestimable se trouvait en abondance dans ses vêtements :
 * Et les fleurs des rosiers, et les lis des vallées l’entouraient comme un jour de printemps.
-V. Quelle est celle-ci, qui monte par le désert comme une colonne de fumée d’aromates, de myrrhe et d’encens ?
+V. Quelle est celle qui monte à travers le désert comme une colonne de fumée d’aromates, de myrrhe et d’encens ?
 R. Et les fleurs des rosiers, et les lis des vallées l’entouraient comme un jour de printemps.
 
 [Lectio2]
@@ -104,7 +104,7 @@ L’Ève qui avait consenti aux suggestions du serpent, fut condamnée aux doule
 [Lectio7]
 Lecture du saint Évangile selon saint Luc
 !Lc 10:38-42
-En ce temps-là : Jésus entra dans un certain bourg, et une femme, nommée Marthe, le reçut dans sa maison. Et le reste. 
+En ce temps-là : Jésus entra dans un certain bourg, et une femme, nommée Marthe, le reçut dans sa maison. Et le reste.
 _
 Homélie de saint Augustin, Évêque
 !Sermon 27 sur les paroles du Seigneur, section 10
@@ -112,9 +112,9 @@ Nous avons entendu lire dans le saint Évangile qu’une femme pieuse donna, dan
 
 [Responsory7]
 R. La grâce est répandue sur vos lèvres :
-* C’est pourquoi Dieu vous a bénie pour l’éternité.
+* C’est pourquoi Dieu vous a bénie à jamais.
 V. La myrrhe, l’aloès et la cannelle s’exhalent de vos vêtements et de vos maisons d’ivoire, dont vous ont fait présent des filles de rois pour vous honorer.
-R. C’est pourquoi Dieu vous a bénie pour l’éternité.
+R. C’est pourquoi Dieu vous a bénie à jamais.
 
 [Lectio8]
 Le Seigneur répond à Marthe, en prenant la défense de Marie : il devient l’avocat de celle-ci, lui que Marthe a prié d’être le juge de sa sœur : « Marthe, dit-il, vous vous inquiétez de beaucoup de choses, lorsqu’une seule est nécessaire. Marie a choisi la meilleure part, qui ne lui sera pas ôtée. » Nous avons entendu la requête de la plaignante et la sentence du juge. Cette sentence est à la fois la réponse à la plainte de Marthe, et la défense de Marie. Marie s’appliquait tout entière à goûter la douceur de la parole divine. Marthe était préoccupée de la manière dont elle nourrirait le Sauveur ; Marie n’avait d’autre pensée que d’être nourrie par lui. Marthe préparait un festin au Seigneur, alors que Marie savourait déjà les délices du banquet divin.
@@ -140,7 +140,7 @@ $Deo gratias
 Quelle est celle-ci * qui s’avance comme l’aurore se levant, belle comme la lune, pure comme le soleil, terrible comme une armée rangée en bataille ?
 
 [Octava 2]
-! Commémoraison de l’Octave de l’Assomption de la Bse Vierge Marie
+!Commémoraison de l’Octave de l’Assomption de la Bse Vierge Marie
 Ant. Quelle est celle-ci * qui s’avance comme l’aurore se levant, belle comme la lune, pure comme le soleil, terrible comme une armée rangée en bataille ?
 _
 V. La sainte Mère de Dieu a été élevée.
@@ -175,7 +175,7 @@ R. Au séjour céleste.
 R. La Vierge Marie a été élevée * Au séjour céleste.
 
 [Versum Nona]
-V. Rendez-moi digne de vous louer, ô Vierge sainte.
+V. Daignez me permettre de vous louer, ô Vierge sainte.
 R. Donnez-moi de la force contre vos ennemis.
 
 [Ant 3_]
@@ -199,3 +199,9 @@ Répons. Vous êtes bienheureuse, Vierge Marie, Mère de Dieu, qui avez cru au S
 V. Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous.
 R. Intercédez pour nous auprès du Seigneur notre Dieu.
 
+[Ant Vespera] (rubrica cisterciensis)
+Marie a été élevée au ciel, * les anges se réjouissent et bénissent le Seigneur par leurs louanges.;;109
+Aujourd’hui * la Vierge Marie est montée aux cieux. Réjouissez-vous, car elle règne à jamais avec le Christ.;;112
+La Vierge Marie a été élevée * jusqu’à la chambre nuptiale des cieux, où le Roi des rois siège sur un trône étoilé.;;121
+La sainte Mère de Dieu a été élevée * au-dessus des chœurs des anges, dans les royaumes célestes.;;126
+Les portes du paradis * nous ont été ouvertes par vous qui triomphez aujourd’hui dans la gloire avec les anges.;;147

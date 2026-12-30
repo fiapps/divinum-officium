@@ -1,0 +1,16 @@
+[Lectio1]
+@Tempora/Quad5-2:Lectio1:s/, celui qui a fait l’homme.*/./s
+
+[Lectio2]
+@Tempora/Quad5-2:Lectio1:s/.* celui qui a fait l’homme/Celui qui a fait l’homme/s s/$/~/
+@Tempora/Quad5-2:Lectio2
+
+[Responsory1]
+@Tempora/Quad5-0:Responsory4:1-2
+V. Ô Dieu, mon Dieu, regardez-moi.
+@Tempora/Quad5-0:Responsory4:4
+
+[Responsory2]
+@Tempora/Quad5-0:Responsory7:1-2
+V. Ceux qui cherchaient à me faire du mal ont proféré des mensonges, et tout le jour ils méditaient la tromperie.
+@Tempora/Quad5-0:Responsory7:4

@@ -8,7 +8,7 @@ $Per Dominum
 [Responsory4]
 R. Vos Saints, Seigneur, ont suivi une admirable voie, observant vos préceptes, pour être trouvés sans atteinte, aux grandes eaux.
 * La terre ferme est apparue et, au sein de la Mer Rouge, un chemin sans obstacle
-V. Il a frappé la pierre et voici : des eaux ont jailli, des torrents ont débordé.
+V. Il a frappé la pierre, et les eaux ont coulé, et des torrents ont débordé.
 R. La terre ferme est apparue et, au sein de la Mer Rouge, un chemin sans obstacle
 
 [Responsory6]
@@ -22,13 +22,13 @@ R. Car le don et la paix sont pour les élus de Dieu.
 [Responsory5]
 R. Les verges des bourreaux n’ont pas effrayé les saints de Dieu, qui sont morts pour le nom du Christ :
 * Afin d’entrer dans l’héritage de la maison du Seigneur.
-V. À cause de Dieu ils ont livré leur corps aux supplices. 
+V. À cause de Dieu ils ont livré leur corps aux supplices.
 R. Afin d’entrer dans l’héritage de la maison du Seigneur.
 
 [Responsory7]
 R. À cause de l’alliance du Seigneur et des lois de leurs pères, les Saints de Dieu ont persévéré dans l’amour fraternel
 * Parce qu’entre eux il y eut toujours un seul esprit et une seule foi.
-V. Voyez, combien il est doux, combien agréable pour des frères de demeurer en l’unité !
+V. Qu’il est bon et agréable pour des frères d’habiter ensemble !
 R. Parce qu’entre eux il y eut toujours un seul esprit et une seule foi.
 
 [Responsory8]
@@ -38,3 +38,7 @@ V. Venez, les bénis de mon Père, recevez le royaume.
 R. Moi, je vous rendrai la récompense de votre labeur.
 &Gloria
 R. Moi, je vous rendrai la récompense de votre labeur.
+
+[Lectio94]
+Parmi les membres de la Compagnie de Jésus qui, vers le milieu du dix-septième siècle, illustrèrent si grandement les débuts de l’Église en Amérique du Nord en travaillant à la très pénible mission de la Nouvelle-France, Dieu Se choisit huit victimes très pures, immolées dans les régions actuelles de New York et de l’Ontario, au Canada. À leur tête, comme chefs et maîtres, se trouvaient Jean de Brébeuf et Isaac Jogues, hommes courageux, brûlants d’un zèle apostolique pour les âmes, fort adonnés à la mortification et très unis à Dieu dans l’oraison. Des vertus semblables ornaient les prêtres Antoine Daniel, Gabriel Lalemant, Charles Garnier et Noël Chabanel, ainsi que René Goupil et Jean de La Lande, auxiliaires des Pères. Tous, après une vie qui ressemblait à un martyre en raison du caractère des Hurons et de leurs très misérables conditions d’existence, la couronnèrent par une mort sanglante, pour la seule cause de la religion, en des lieux et à des époques différents. Quelques-uns endurèrent des tourments à peine croyables avec une fermeté si invincible que leurs bourreaux eux-mêmes en furent dans l’admiration. Pie XI les inscrivit au nombre des bienheureux, puis, bientôt après, leurs miracles les ayant rendus illustres, au nombre des saints.
+&teDeum

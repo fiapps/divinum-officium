@@ -29,9 +29,9 @@ R. Qu’ils tombent dans un opprobre éternel, afin que je voie votre vengeance 
 
 [Responsory2]
 R. Ô Dieu d’Israël, c’est à cause de vous que j’ai souffert l’opprobre, et que la confusion a couvert ma face ; je suis devenu étranger à mes frères, un inconnu aux fils de ma mère :
-* Parce que le zèle de votre maison m’a dévoré.
+* Car le zèle de Votre maison m’a dévoré.
 V. Soyez attentif à mon âme et délivrez-la, à cause de mes ennemis ; sauvez-moi.
-R. Parce que le zèle de votre maison m’a dévoré.
+R. Car le zèle de Votre maison m’a dévoré.
 
 [Lectio3]
 !Jr 12:7-11
@@ -60,7 +60,7 @@ Les impies ont dit : * Opprimons l’homme juste, parce qu’il est contraire à
 Avant le jour de la fête * de la Pâque, Jésus, sachant que son heure était venue, comme il avait aimé les siens qui étaient dans le monde, il les aima jusqu’à la fin.
 
 [Oratio 2]
-Dieu tout-puissant et éternel, donnez-nous de célébrer les mystères de la passion du Seigneur de telle sorte que nous méritions de recevoir la rémission de nos péchés.
+Dieu tout-puissant et éternel, donnez-nous de célébrer les mystères de la Passion du Seigneur de telle sorte que nous méritions de recevoir la rémission de nos péchés.
 $Per eumdem
 
 [Ant 3]
@@ -69,3 +69,6 @@ J’ai le pouvoir * de donner ma vie, et j’ai le pouvoir de la reprendre.
 [Oratio 3]
 Que votre miséricorde, ô Dieu, nous purifie de tout ce que nos vieilles tendances pourraient secrètement dérober à nos devoirs et nous rende capables d’une sainte nouveauté.
 $Per Dominum.
+
+[Ant 2] (rubrica praedicatorum)
+Personne * ne M’enlève la vie, mais Je la donne et Je la reprends.

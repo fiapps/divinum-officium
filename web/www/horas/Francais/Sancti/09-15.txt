@@ -9,7 +9,7 @@ Où s’en est-il allé, * votre bien-aimé, ô la plus belle des femmes ? De qu
 Retirez-vous de moi, * je pleurerai amèrement, ne cherchez pas à me consoler.;;112
 Il n’a plus ni beauté, * ni décor ; nous l’avons vu, il n’était pas à regarder.;;121
 De la plante des pieds, * au sommet de la tête, il n’y a en lui plus rien de sain.;;126
-Soutenez-moi avec des fleurs, * fortifiez-moi avec des fruits, car je languis d’amour.;;147
+Soutenez-moi avec des fleurs, * entourez-moi de pommes, car je languis d’amour.;;147
 
 [Hymnus Vespera]
 v. Retirez-vous du ciel, astre des nuits ;
@@ -51,7 +51,7 @@ R. Vous qui êtes restée debout près de la Croix de Jésus.
 Ne prenez pas garde * à mon teint basané ; c’est le soleil qui m’a brûlée ; les fils de ma mère m’ont persécutée.
 
 [Oratio]
-Ô Dieu, dans la passion Duquel, suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, Votre Mère, faites, dans Votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de Votre passion.
+Ô Dieu, dans la Passion Duquel, suivant la prophétie de Siméon, un glaive de douleur a percé le cœur très doux de la glorieuse Vierge Marie, Votre Mère, faites, dans Votre miséricorde, que célébrant avec respect le souvenir de ses douleurs, nous recueillions les heureux fruits de Votre Passion.
 $Qui vivis
 
 [Invit]
@@ -96,11 +96,11 @@ Ainsi soit-il.
 [Ant Matutinum]
 Ils se sont multipliés, * mes ennemis ; nombreux sont ceux qui se dressent contre moi.;;3
 Ils ont préparé * leurs flèches, dans le carquois, pour tirer, dans l’ombre, sur les cœurs droits.;;10
-Elle s’en est allée, * dans la douleur, ma vie, et mes années, dans les soupirs.;;30
-Il est devenu, mon cœur, * comme une cire qui se liquéfie dans mes entrailles.;;21
-Ô Dieu, je vous dis ma vie ; * Vous avez mis mes larmes devant Vous.;;55
+Ma vie se consume * dans la douleur, et mes années dans les gémissements.;;30
+Mon cœur est devenu comme de la cire fondue * au milieu de mes entrailles.;;21
+Ô Dieu, * je Vous ai exposé toute ma vie ; Vous avez mis mes larmes devant Vous.;;55
 Elles m’ont été, * mes larmes, pain de jour et de nuit.;;41
-Ils ont tendu leur arc, * source d’amertume, pour tirer, dans l’ombre, sur l’innocent.;;63
+Ils ont tendu leur arc, * chose amère, pour percer de flèches l’innocent dans l’obscurité.;;63
 Mon âme * est profondément troublée, mais vous, Seigneur, jusques à quand ?;;6
 Dieu * est le secours dans les tribulations qui nous ont accablés.;;45
 
@@ -115,8 +115,8 @@ R. Aux blessures du Christ.
 [Lectio1]
 Du Prophète Jérémie
 !Lm 1:2 ; 1:20-21
-2 (Beth) Elle pleure amèrement pendant la nuit, et ses larmes coulent sur ses joues. Il n’est personne qui la console parmi ceux qui lui étaient chers, tous ses amis l’ont méprisée et sont devenus ses ennemis. 
-20 (Resh) Voyez, Seigneur, que je suis dans la tribulation. Mes entrailles sont émues, mon cœur est bouleversé au-dedans de moi, parce que je suis remplie d’amertume. Au-dehors le glaive tue ; au-dedans, c’est la même mort. 
+2 (Beth) Elle pleure amèrement pendant la nuit, et ses larmes coulent sur ses joues. Il n’est personne qui la console parmi ceux qui lui étaient chers, tous ses amis l’ont méprisée et sont devenus ses ennemis.
+20 (Resh) Voyez, Seigneur, que je suis dans la tribulation. Mes entrailles sont émues, mon cœur est bouleversé au-dedans de moi, parce que je suis remplie d’amertume. Au-dehors le glaive tue ; au-dedans, c’est la même mort.
 21 (Shin) Ils ont entendu mes gémissements et il n’y a personne qui me console.
 
 [Responsory1]
@@ -127,7 +127,7 @@ R. Un glaive traversera votre âme.
 
 [Lectio2]
 !Lm 2:13, 15-16
-13 (Mem) À qui te comparerai-je ? Qui trouver de semblable à toi, fille de Jérusalem ? À qui t’égalerai-je pour te consoler, vierge, fille de Sion ? Car grande comme la mer est ta peine : qui t’apportera du remède ? 
+13 (Mem) À qui te comparerai-je ? Qui trouver de semblable à toi, fille de Jérusalem ? À qui t’égalerai-je pour te consoler, vierge, fille de Sion ? Car grande comme la mer est ta peine : qui t’apportera du remède ?
 15 (Samech) Ils ont frappé des mains à ton sujet tous ceux qui passaient sur le chemin. Ils ont sifflé et secoué la tête sur la fille de Jérusalem : « Est-ce là, disaient-ils, cette ville d’une parfaite beauté, la joie de toute la terre ? »
 16 (Pe) Ils ont ouvert la bouche contre toi, tous tes ennemis ; ils ont sifflé, ils ont grincé des dents et ils ont dit : « Nous la dévorerons. »
 
@@ -139,7 +139,7 @@ R. Et restes-y jusqu’à ce que je te parle.
 
 [Lectio3]
 !Lm 2:17-18
-17 (Ayin) Le Seigneur a fait ce qu’il a résolu. Il a accompli la parole qu’il a décrétée, dès les jours anciens, il a détruit et il n’a pas épargné, il a réjoui ton adversaire à ton sujet, et il a exalté la corne de tes ennemis. 
+17 (Ayin) Le Seigneur a fait ce qu’il a résolu. Il a accompli la parole qu’il a décrétée, dès les jours anciens, il a détruit et il n’a pas épargné, il a réjoui ton adversaire à ton sujet, et il a exalté la corne de tes ennemis.
 18 (Tsadé) Leur cœur a crié vers le Seigneur sur les murs de la fille de Sion. Fais couler comme un torrent de larmes pendant le jour et pendant la nuit ; ne te donne pas de repos, et que la prunelle de ton œil ne se taise pas.
 
 [Responsory3]
@@ -187,7 +187,7 @@ R. Quand Joseph enveloppa votre Fils du suaire et le déposa dans le sépulcre ?
 
 [Lectio8]
 !Lettre 25 à l’Église de Verceil, vers la fin
-En face de la croix de son Fils, Marie, la Mère du Seigneur, se tenait debout. De tous les Évangélistes, saint Jean est le seul à m’apprendre ce détail. Les autres nous ont raconté comment, durant la passion, la terre avait tremblé, le ciel s’était couvert de nuages, le larron avait obtenu le paradis après l’humble aveu de ses fautes. Mais Jean m’a enseigné ce que je ne trouve dans nul autre : la manière dont le Sauveur crucifié adressa la parole à Marie. Il semble attacher plus d’importance aux pieux devoirs que Jésus, vainqueur des supplices, rendait à sa Mère, qu’à la promesse même du royaume des cieux. Le pardon que reçut le larron doit, il est vrai, exciter notre piété, mais il y a encore une douceur plus abondante à contempler le Christ honorant sa Mère d’une si grande affection.
+En face de la croix de son Fils, Marie, la Mère du Seigneur, se tenait debout. De tous les Évangélistes, saint Jean est le seul à m’apprendre ce détail. Les autres nous ont raconté comment, durant la Passion, la terre avait tremblé, le ciel s’était couvert de nuages, le larron avait obtenu le paradis après l’humble aveu de ses fautes. Mais Jean m’a enseigné ce que je ne trouve dans nul autre : la manière dont le Sauveur crucifié adressa la parole à Marie. Il semble attacher plus d’importance aux pieux devoirs que Jésus, vainqueur des supplices, rendait à sa Mère, qu’à la promesse même du royaume des cieux. Le pardon que reçut le larron doit, il est vrai, exciter notre piété, mais il y a encore une douceur plus abondante à contempler le Christ honorant sa Mère d’une si grande affection.
 
 [Responsory8]
 R. Que dans votre cœur ne cessent de retentir les gémissements de votre Mère,
@@ -222,9 +222,9 @@ Des cinq plaies de Jésus,
 Que les douleurs de la Vierge
 Soient pour nous tous le gage des joies éternelles.
 _
-Jésus, à Vous soit la gloire, 
-Vous qui avez souffert pour Vos humbles serviteurs, 
-Ainsi qu’au Père et à l’Esprit divin, 
+Jésus, à Vous soit la gloire,
+Vous qui avez souffert pour Vos humbles serviteurs,
+Ainsi qu’au Père et à l’Esprit divin,
 Dans les siècles des siècles.
 Amen.
 

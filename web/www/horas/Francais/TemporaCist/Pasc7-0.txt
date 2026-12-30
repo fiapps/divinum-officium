@@ -1,0 +1,51 @@
+[Lectio9]
+@Tempora/Pasc7-0:Lectio1:s/ Celui donc qui.*//s
+
+[Lectio10]
+@Tempora/Pasc7-0:Lectio1:s/.* (Celui donc qui)/$1/s s/$/~/
+@Tempora/Pasc7-0:Lectio2:s/ Mais nous aimons vraiment.*//s
+
+[Lectio11]
+@Tempora/Pasc7-0:Lectio2:s/.* (Mais nous aimons vraiment)/$1/s s/$/~/
+@Tempora/Pasc7-0:Lectio3:s/ Certes, si quelque.*//s
+
+[Lectio12]
+@Tempora/Pasc7-0:Lectio3:s/.* (Certes, si quelque)/$1/s
+
+[Ant 1]
+Si vous M’aimez, * gardez Mes commandements, alléluia, alléluia, alléluia.
+
+[Versum 1]
+V. Envoyez Votre Esprit, et ils seront créés, alléluia.
+R. Et Vous renouvellerez la face de la terre, alléluia.
+
+[Ant MatutinumC]
+Je prierai * mon Père et Il vous donnera un autre Paraclet, alléluia.;;8
+
+[Responsory10]
+R. À ce bruit, la multitude s’assembla et fut saisie de confusion,
+* Car chacun les entendait proclamer dans sa langue les merveilles de Dieu, alléluia.
+V. Tous étaient dans la stupeur et l’admiration.
+R. Car chacun les entendait proclamer dans sa langue les merveilles de Dieu, alléluia.
+
+[Responsory7]
+R. Je ne vous laisserai pas orphelins, alléluia. Je m’en vais et Je reviens à vous,
+* Et votre cœur se réjouira, alléluia, alléluia.
+@Tempora/Pasc5-4:Responsory4:3
+R. Et votre cœur se réjouira, alléluia, alléluia.
+
+[RV1]
+R. Ils furent tous remplis de l’Esprit Saint et commencèrent à parler selon que l’Esprit Saint leur donnait de s’exprimer.
+* Et la multitude de ceux qui parlaient se rassembla, alléluia.
+V. Les Apôtres proclamaient en diverses langues les merveilles de Dieu.
+R. Et la multitude de ceux qui parlaient se rassembla, alléluia.
+
+[Responsory3]
+@Tempora/Pasc7-1:Responsory1:1-2
+V. Ceux à qui vous remettrez les péchés, ils leur seront remis.
+@Tempora/Pasc7-1:Responsory1:4
+
+[Responsory12]
+@Tempora/Pasc7-2:Responsory1:1-2
+V. L’Esprit du Seigneur remplit toute la maison où les Apôtres étaient assis :
+@Tempora/Pasc7-2:Responsory1:4

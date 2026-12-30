@@ -10,9 +10,9 @@ Notre-Dame du Rosaire;;Duplex;;3;;ex C11
 [Ant Vespera]
 Quelle est celle-ci, * belle comme la colombe et comme la rose plantée aux bords des eaux ?;;109
 Vierge puissante * comme la tour de David ; mille boucliers y sont suspendus, toute l’armure des forts.;;112
-Salut, Marie, * pleine de grâce, le Seigneur est avec vous et vous êtes bénie entre les femmes.;;121
+Je vous salue, Marie, * pleine de grâce, le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes.;;121
 Le Seigneur vous a bénie * dans Sa puissance, car par vous Il a réduit à néant nos ennemis.;;126
-Elles l’ont vue, * les filles de Sion, gracieuse comme le printemps en ses roses fleuries, et l’ont proclamée bienheureuse.;;147
+Les filles de Sion * l’ont vue resplendissante au milieu des roses en fleurs et l’ont proclamée très bienheureuse.;;147
 
 [Hymnus Vespera]
 v. Un messager de la cour céleste,
@@ -50,7 +50,7 @@ R. Afin que nous soyons rendus dignes des promesses du Christ.
 Bienheureuse êtes-vous, * Vierge Marie, Mère de Dieu, qui avez cru au Seigneur ; en vous s’est accompli ce qui vous a été dit ; intercédez pour nous, près du Seigneur, notre Dieu.
 
 [Oratio]
-Ô Dieu, dont le Fils unique nous a obtenu le prix du salut éternel par sa vie, sa mort et sa résurrection ; faites, nous vous en prions, qu’honorant ces mystères au moyen du très saint Rosaire de la bienheureuse Vierge Marie, nous imitions ce qu’ils contiennent et obtenions ce qu’ils promettent.
+Ô Dieu, dont le Fils unique nous a obtenu le prix du salut éternel par sa vie, sa mort et sa Résurrection ; faites, nous vous en prions, qu’honorant ces mystères au moyen du très saint Rosaire de la bienheureuse Vierge Marie, nous imitions ce qu’ils contiennent et obtenions ce qu’ils promettent.
 $Per eumdem
 
 [Invit]
@@ -135,7 +135,7 @@ R. Et exultez en la Vierge qui est notre aide.
 [Responsory2]
 R. Je l’ai vue s’élevant très belle au-dessus des rives des eaux ; et son parfum était tout à fait estimable :
 * Et comme un jour de printemps, les roses l’entouraient ainsi que les lis des vallées.
-V. La Reine s’est tenue debout à votre droite, dans un vêtement d’or, couverte d’ornements variés.
+V. La reine se tient à Votre droite, en vêtements tissés d’or, couverte de broderies.
 R. Et comme un jour de printemps, les roses l’entouraient ainsi que les lis des vallées.
 
 [Lectio3]
@@ -158,7 +158,7 @@ R. Et les reines l’ont louée.
 R. Et les reines l’ont louée.
 
 [Lectio4]
-Quand l’hérésie albigeoise s’étendait avec impiété dans la province de Toulouse et y poussait des racines de jour en jour plus profondes, saint Dominique, qui avait fondé récemment l’Ordre des Frères Prêcheurs, s’appliqua tout entier à la faire disparaître. Pour y arriver plus sûrement, il implora par des prières assidues le secours de la bienheureuse Vierge, dont les hérétiques attaquaient impudemment la dignité, et à laquelle il a été donné de détruire les hérésies dans l’univers entier. Dominique (à ce que rapporte la tradition) reçut de Marie l’avertissement de prêcher le Rosaire au peuple comme un secours singulièrement efficace contre les hérésies et les vices, et il est prodigieux de voir avec quelle ferveur, et aussi quel succès, il s’acquitta de la tâche qui lui avait été imposée. Or le Rosaire est une formule particulière de prière, dans laquelle on distingue quinze décades de salutations angéliques, décades séparées l’une de l’autre par l’oraison dominicale, et à chacune desquelles nous passons en revue et méditons pieusement les mystères de notre rédemption. C’est donc à partir de ce moment que, grâce à saint Dominique, cette manière de prier commença à se faire connaître et à se répandre, et, qu’il en soit l’instituteur et l’auteur, on le trouve affirmé dans les lettres apostoliques des souverains pontifes.
+Quand l’hérésie albigeoise s’étendait avec impiété dans la province de Toulouse et y poussait des racines de jour en jour plus profondes, saint Dominique, qui avait fondé récemment l’Ordre des Frères Prêcheurs, s’appliqua tout entier à la faire disparaître. Pour y arriver plus sûrement, il implora par des prières assidues le secours de la bienheureuse Vierge, dont les hérétiques attaquaient impudemment la dignité, et à laquelle il a été donné de détruire les hérésies dans l’univers entier. Dominique (à ce que rapporte la tradition) reçut de Marie l’avertissement de prêcher le Rosaire au peuple comme un secours singulièrement efficace contre les hérésies et les vices, et il est prodigieux de voir avec quelle ferveur, et aussi quel succès, il s’acquitta de la tâche qui lui avait été imposée. Or le Rosaire est une formule particulière de prière, dans laquelle on distingue quinze décades de salutations angéliques, décades séparées l’une de l’autre par l’oraison dominicale, et à chacune desquelles nous passons en revue et méditons pieusement les mystères de notre Rédemption. C’est donc à partir de ce moment que, grâce à saint Dominique, cette manière de prier commença à se faire connaître et à se répandre, et, qu’il en soit l’instituteur et l’auteur, on le trouve affirmé dans les lettres apostoliques des souverains pontifes.
 
 [Responsory4]
 R. Vous êtes la gloire de Jérusalem, vous êtes la joie d’Israël, vous êtes l’honneur de notre peuple, vous avez agi virilement :
@@ -172,7 +172,7 @@ De cette institution si salutaire, découlèrent sur le peuple chrétien d’inn
 [Responsory5]
 R. Votre droite s’est signalée dans sa force, votre droite a brisé les ennemis :
 * Ils ont été submergés par des eaux impétueuses, et la mer les a engloutis.
-V. Le Seigneur vous a bénie en sa puissance, puisque par vous il a réduit à rien nos ennemis.
+V. Le Seigneur vous a bénie dans Sa puissance, car par vous Il a réduit à néant nos ennemis.
 R. Ils ont été submergés par des eaux impétueuses, et la mer les a engloutis.
 
 [Lectio6]
@@ -206,7 +206,7 @@ R. Et mes fleurs sont des fruits d’honneur et de richesse
 Le Verbe s’est fait chair et déjà il habite en nous. Il habite dans notre mémoire, il habite dans notre pensée car il descend jusque dans notre imagination elle-même. Comment cela, dites-vous ? En gisant sur la paille de la crèche, en reposant sur un sein virginal, en prêchant sur la montagne, en passant la nuit en prières, en se laissant suspendre à la croix et défigurer par le trépas, en se montrant « libre entre les morts » et en commandant à l’enfer, en ressuscitant le troisième jour, en montrant à ses Apôtres, dans les traces des clous, les signes de sa victoire, enfin en s’élevant devant eux au plus haut du ciel. Laquelle de ces affirmations n’est pas exprimée avec sincérité, piété ou sainteté ?
 
 [Lectio8_2]
-Quoi que je pense de tout cela, c’est à Dieu que je pense, et mon Dieu est en toutes choses. J’ai dit que cela consistait à méditer la sagesse, et j’ai estimé que la prudence consistait à faire jaillir le souvenir de sa douceur. Car c’est dans de tels noyaux de méditation que la verge sacerdotale a produit avec abondance ce que Marie, puisant dans les hauteurs célestes, nous a reversé plus abondamment encore. Oui, dans les hauteurs célestes et bien au-delà des anges, elle qui a reçu le Verbe du cœur même du Père. 
+Quoi que je pense de tout cela, c’est à Dieu que je pense, et mon Dieu est en toutes choses. J’ai dit que cela consistait à méditer la sagesse, et j’ai estimé que la prudence consistait à faire jaillir le souvenir de sa douceur. Car c’est dans de tels noyaux de méditation que la verge sacerdotale a produit avec abondance ce que Marie, puisant dans les hauteurs célestes, nous a reversé plus abondamment encore. Oui, dans les hauteurs célestes et bien au-delà des anges, elle qui a reçu le Verbe du cœur même du Père.
 
 [Responsory8]
 R. Lève-toi, hâte-toi, mon amie, car déjà l’hiver est passé, la pluie est partie, et elle s’est retirée :
@@ -218,8 +218,8 @@ R. Les fleurs ont paru sur notre terre.
 
 [Ant Laudes]
 Réjouissez-vous, * Vierge Marie, le Christ est ressuscité du tombeau.
-Dieu est monté * dans la jubilation et le Seigneur, au son de la trompette.
-L’Esprit du Seigneur * a rempli l’orbe des terres.
+Dieu est monté * au milieu des cris de joie, et le Seigneur au son de la trompette.
+L’Esprit du Seigneur * a rempli l’univers.
 Elle a été élevée * au ciel, Marie ; les anges se réjouissent et dans leurs louanges, bénissent le Seigneur, alléluia.
 Elle a été exaltée, * la Vierge Marie, au-dessus des chœurs des anges et sur sa tête est une couronne de douze étoiles.
 
@@ -308,7 +308,7 @@ De votre Enfantement, de l’Offrande et du Recouvrement
 De votre Fils, Mère bienheureuse.
 _
 Salut, Mère douloureuse, endurant dans votre cœur
-La passion de l’Agonie, des Coups,
+La Passion de l’Agonie, des Coups,
 Des Épines, de la Croix de votre Fils,
 Reine des Martyrs.
 _

@@ -2,11 +2,11 @@
 Les Ss. Apôtres Pierre et Paul
 
 [Ant Vespera]
-Pierre et Jean * montaient au temple pour la prière de la neuvième heure.
+Pierre et Jean * montaient au temple à l’heure de la prière, la neuvième heure.
 De l’argent et de l’or, * je n’en ai pas ; mais ce que j’ai, je te le donne.
-L’ange dit à Pierre : * Prends ton vêtement autour de toi, et suis-moi.
+L’ange dit à Pierre : * Ceins-toi de ton vêtement, et suis-moi.
 Le Seigneur a envoyé * son ange et m’a soustrait à la main d’Hérode, alléluia.
-Tu es Pierre, * et sur cette pierre je bâtirai mon Église.
+Tu es Pierre, * et sur cette pierre Je bâtirai Mon Église.
 
 [Hymnus Vespera]
 v. La splendide lumière de l’éternité irradie
@@ -79,7 +79,7 @@ Sans doute, frères bien-aimés, le reste du monde prend part à toutes nos sole
 [Responsory4]
 R. Seigneur, si c’est vous, ordonnez-moi de venir à vous sur les eaux.
 * Et, étendant la main, Jésus le saisit, et dit : Homme de peu de foi, pourquoi as-tu douté ?
-V. Voyant la violence du vent, il eut peur ; et comme il commençait à enfoncer, il cria, disant : Seigneur, sauvez-moi !
+V. Voyant la violence du vent, il eut peur et, comme il commençait à enfoncer, il s’écria : Seigneur, sauvez-moi !
 R. Et, étendant la main, Jésus le saisit, et dit : Homme de peu de foi, pourquoi as-tu douté ?
 
 [Lectio5]
@@ -105,7 +105,7 @@ Lecture du saint Évangile selon saint Matthieu
 En ce temps-là : Jésus vint aux environs de Césarée de Philippe, et il interrogeait ses disciples, disant : Quel est celui que les hommes disent être le Fils de l’homme ? Et le reste.
 _
 Homélie de saint Jérôme, Prêtre
-!livre 3. Commentaire sur Matthieu, chapitre 16
+!Livre 3. Commentaire sur S. Matthieu, chapitre 16
 C’est avec justesse que le Sauveur demande : « Quel est celui que les hommes disent être le Fils de l’homme ? » Ceux qui ne voient en lui rien de plus que le Fils de l’homme, sont en effet des hommes ; mais ceux qui reconnaissent sa divinité, sont appelés des dieux et non pas des hommes. « Les disciples répondirent : Les uns (disent que c’est) Jean-Baptiste ; d’autres, Élie. » Je m’étonne que certains interprètes se demandent la cause de ces erreurs, et cherchent à établir, par de longues discussions, pourquoi les uns ont pensé que notre Seigneur Jésus-Christ était Jean-Baptiste, les autres Élie, d’autres Jérémie ou quelqu’un des Prophètes, puisqu’ils ont pu se tromper en le prenant pour Élie et Jérémie, tout comme Hérode se trompa en le prenant pour Jean-Baptiste, quand il disait : « Ce Jean, à qui j’ai fait trancher la tête, est ressuscité d’entre les morts, et c’est pour cela que des miracles s’opèrent par lui. »
 
 [Responsory7]
@@ -152,8 +152,8 @@ Amen.
 !Commmemoratio Octavæ Ss. Apóstoli
 Ant. Comme ces glorieux princes de la terre * se sont aimés durant leur vie, de même dans la mort ils n’ont pas été séparés.
 _
-V. Le bruit de leurs voix s’est répandu dans toute la terre.
-R. Et leurs paroles jusqu’aux confins du globe de la terre.
+V. Leur voix s’est répandue dans toute la terre.
+R. Et leurs paroles jusqu’aux extrémités du monde.
 _
 $Oremus
 Ô Dieu qui avez consacré le jour où nous sommes en le choisissant pour le martyre de vos Apôtres saint Pierre et saint Paul, donnez à votre Église de suivre en tout les préceptes de ceux au moyen de qui la religion a commencé à se répandre.
@@ -165,7 +165,7 @@ v. Alors Pierre, étant revenu à lui-même, dit : Maintenant je reconnais d’u
 
 [Capitulum Sexta]
 !Ac 12:5
-v. Pierre était donc gardé dans la prison ; mais l’église faisait sans interruption des prières à Dieu pour lui.
+v. Pierre était gardé dans la prison, mais l’Église priait Dieu pour lui sans interruption.
 $Deo gratias
 
 [Ant 3]

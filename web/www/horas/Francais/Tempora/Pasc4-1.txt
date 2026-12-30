@@ -2,7 +2,7 @@
 Lundi dans la quatrième semaine après l’Octave de Pâques
 
 [Lectio1]
-De l’Épître du bienheureux Apôtre Jacques 
+De l’Épître du bienheureux Apôtre Jacques
 !Jc 1:17-20
 17 Tout bien excellent et tout don parfait viennent d’en haut, descendant du Père des lumières, en qui il n’y a ni changement ni ombre de variation.
 18 Il a voulu nous engendrer par sa parole de vérité, pour faire de nous comme les prémices de toutes ses créatures.
@@ -10,7 +10,7 @@ De l’Épître du bienheureux Apôtre Jacques
 20 car la colère de l’homme n’opère pas la justice de Dieu.
 
 [Responsory1]
-R. Qu’ils disent maintenant, ceux qui ont été rachetés, alléluia, 
+R. Qu’ils disent maintenant, ceux qui ont été rachetés, alléluia,
 * Par le Seigneur, alléluia, alléluia.
 V. Ceux qu’il a délivrés de la main de l’ennemi et qu’il a rassemblés de toutes les régions.
 R. Par le Seigneur, alléluia, alléluia.
@@ -25,7 +25,7 @@ R. Par le Seigneur, alléluia, alléluia.
 [Responsory2]
 R. Chantez au Seigneur, alléluia :
 * Dites-lui un Psaume, alléluia.
-V. Rendez au Seigneur gloire et honneur, rendez au Seigneur gloire pour son nom.
+V. Offrez au Seigneur la gloire et l’honneur ; offrez au Seigneur la gloire due à Son Nom.
 R. Dites-lui un Psaume, alléluia,
 &Gloria
 R. Dites-lui un Psaume, alléluia,
@@ -41,3 +41,9 @@ Notre cœur * n’était-il pas tout brûlant au dedans de nous pour Jésus, lor
 
 [Ant 3]
 Je vous dis la vérité * : il vous est avantageux que Je M’en aille car si Je ne M’en vais point, le Paraclet ne viendra pas, alléluia.
+
+[Ant 2] (rubrica cisterciensis)
+@Tempora/Pasc1-1
+
+[Ant 3] (rubrica cisterciensis)
+@Tempora/Pasc1-1

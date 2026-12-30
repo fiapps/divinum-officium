@@ -5,8 +5,8 @@ Aux fêtes de la Bienheureuse Vierge Marie
 Salve Sancta Parens
 
 [Ant VesperaBMV]
-Sa main gauche * est sous ma tête ; et sa droite m’embrassera.;;112
-Toute belle * vous avez été faite, Sainte Mère de Dieu, et vous êtes pleine de douceur au milieu de vos délices.;;147
+Sa main gauche * est sous ma tête et Sa droite m’enlacera.;;112
+Vous avez été faite * belle et douce en vos délices, ô sainte Mère de Dieu.;;147
 
 [Hymnus Vespera]
 /:La première strophe de l’Hymne suivante est dite à genoux.:/
@@ -47,7 +47,7 @@ Aux trois un seul hommage.
 Ainsi soit-il.
 
 [Versum 1]
-V. Rendez-moi digne de vous louer, Vierge sainte.
+V. Daignez me permettre de vous louer, ô Vierge sainte.
 R. Donnez-moi de la force contre vos ennemis.
 
 [Ant 1]
@@ -88,56 +88,56 @@ Dans les siècles éternels.
 Ainsi soit-il.
 
 [Ant MatutinumBMV]
-Vous êtes bénie * entre les femmes et le fruit de votre sein est béni.
+Vous êtes bénie * entre toutes les femmes et le fruit de vos entrailles est béni.
 Comme une myrrhe * de choix vous avez exhalé un parfum suave, ô sainte Mère de Dieu.
-Devant le trône * de cette Vierge, chantez-nous souvent de doux cantiques qui nous rappellent ses saintes actions.
+Devant la couche * de cette Vierge, répétez-nous les doux cantiques du drame de son amour.
 Comme celui de tous ceux qui possèdent la vraie joie, * notre refuge est en vous, sainte Mère de Dieu.
 Réjouissez-vous, Vierge Marie : * vous seule avez détruit toutes les hérésies dans le monde entier.
-Rendez-moi digne * de vous louer, ô Vierge sainte ; donnez-moi de la force contre vos ennemis.
+Daignez me permettre * de vous louer, ô Vierge sainte ; donnez-moi la force contre vos ennemis.
 Après l’enfantement, * ô Vierge vous êtes demeurée dans votre intégrité première ; Mère de Dieu, intercédez pour nous.
 
 [Lectio1]
 Des Proverbes de Salomon
 !Pr 8:12-17
-12 Moi, sagesse, j’habite dans le conseil, et je suis présente aux savantes pensées. 
-13 La crainte du Seigneur hait le mal : l’arrogance et l’orgueil, une voie dépravée, et une langue double, je les déteste. 
-14 À moi est le conseil et l’équité, à moi est la prudence, à moi est la force. 
-15 Par moi les rois règnent et les législateurs décrètent des choses justes. 
-16 Par moi les princes commandent, et les puissants rendent la justice. 
+12 Moi, sagesse, j’habite dans le conseil, et je suis présente aux savantes pensées.
+13 La crainte du Seigneur hait le mal : l’arrogance et l’orgueil, une voie dépravée, et une langue double, je les déteste.
+14 À moi est le conseil et l’équité, à moi est la prudence, à moi est la force.
+15 Par moi les rois règnent et les législateurs décrètent des choses justes.
+16 Par moi les princes commandent, et les puissants rendent la justice.
 17 Moi, j’aime ceux qui m’aiment et ceux qui dès le matin veillent pour me chercher me trouveront.
 
 [Responsory1]
 R. Sainte et immaculée virginité, je ne sais par quelles louanges vous exalter :
 * Car vous avez porté dans votre sein celui que les cieux ne peuvent contenir.
-V. Vous êtes bénie entre les femmes, et le fruit de votre sein est béni.
+V. Vous êtes bénie entre toutes les femmes et le fruit de vos entrailles est béni.
 R. Car vous avez porté dans votre sein celui que les cieux ne peuvent contenir.
 
 [Lectio2]
 !Pr 8:18-25
-18 Avec moi sont les richesses et la gloire des biens superbes et la justice. 
-19 Car mieux vaut mon fruit que l’or et les pierres précieuses, et mieux valent mes produits que l’argent le meilleur. 
-20 Je marche dans les voies de la justice, au milieu des sentiers du jugement, 
-21 afin d’enrichir ceux qui m’aiment, et de remplir leurs trésors. 
-22 Le Seigneur m’a possédée au commencement de ses voies ; avant qu’il fît quelque chose dès le principe. 
-23 Dès l’éternité, j’ai été établie ; dès les temps anciens, avant que la terre fût faite. 
-24 Les abîmes n’étaient pas encore, et moi déjà j’avais été conçue : les sources d’eaux n’avaient pas encore jailli : 
+18 Avec moi sont les richesses et la gloire des biens superbes et la justice.
+19 Car mieux vaut mon fruit que l’or et les pierres précieuses, et mieux valent mes produits que l’argent le meilleur.
+20 Je marche dans les voies de la justice, au milieu des sentiers du jugement,
+21 afin d’enrichir ceux qui m’aiment, et de remplir leurs trésors.
+22 Le Seigneur m’a possédée au commencement de ses voies ; avant qu’il fît quelque chose dès le principe.
+23 Dès l’éternité, j’ai été établie ; dès les temps anciens, avant que la terre fût faite.
+24 Les abîmes n’étaient pas encore, et moi déjà j’avais été conçue : les sources d’eaux n’avaient pas encore jailli :
 25 les montagnes à la pesante masse n’étaient pas encore affermies, et moi, avant les collines, j’étais engendrée.
 
 [Responsory2]
 R. Vous tous qui aimez le Seigneur, réjouissez-vous avec moi, parce que comme j’étais petite, j’ai plu au Très-Haut
 * Et de mes entrailles j’ai enfanté le Dieu-Homme.
-V. Toutes les générations me diront bienheureuse, parce que Dieu a regardé son humble servante.
+V. Toutes les générations me diront bienheureuse, parce que Dieu a regardé Son humble servante.
 R. Et de mes entrailles j’ai enfanté le Dieu-Homme.
 
 [Lectio3]
 !Pr 8:34-36 ; 9:1-5
-34 Bienheureux l’homme qui m’écoute, et qui veille tous les jours à l’entrée de ma demeure, et se tient en observation auprès de ma porte. 
-35 Celui qui me trouvera, trouvera la vie et puisera le salut dans le Seigneur, 
-36 mais celui qui péchera contre moi blessera son âme. Tous ceux qui me haïssent aiment la mort. 
-1 La sagesse s’est bâti une maison, elle a taillé sept colonnes. 
-2 Elle a immolé ses victimes, mêlé le vin, et dressé sa table. 
-3 Elle a envoyé ses servantes, elle appelle, au sommet des hauteurs de la ville : 
-4 « Si quelqu’un est tout petit, qu’il vienne à moi. » Et à des insensés elle a dit : 
+34 Bienheureux l’homme qui m’écoute, et qui veille tous les jours à l’entrée de ma demeure, et se tient en observation auprès de ma porte.
+35 Celui qui me trouvera, trouvera la vie et puisera le salut dans le Seigneur,
+36 mais celui qui péchera contre moi blessera son âme. Tous ceux qui me haïssent aiment la mort.
+1 La sagesse s’est bâti une maison, elle a taillé sept colonnes.
+2 Elle a immolé ses victimes, mêlé le vin, et dressé sa table.
+3 Elle a envoyé ses servantes, elle appelle, au sommet des hauteurs de la ville :
+4 « Si quelqu’un est tout petit, qu’il vienne à moi. » Et à des insensés elle a dit :
 5 « Venez, mangez mon pain et buvez le vin que je vous ai mêlé. »
 
 [Responsory3]
@@ -163,10 +163,10 @@ R. J’ai exhalé une odeur suave.
 Ce fut en réalité un grand miracle, mes très chers frères, que la Bienheureuse Marie toujours Vierge. Quelle dignité, quelle gloire plus grande que la sienne a-t-on jamais découverte en aucun siècle, ou pourra-t-on trouver un jour ? Elle seule surpasse en excellence le ciel et la terre. Existe-t-il une créature plus sainte que Marie ? Non, ni les Prophètes, ni les Apôtres, ni les Martyrs, ni les Patriarches, ni les Anges, ni les Trônes, ni les Dominations, ni les Séraphins, ni les Chérubins, en un mot aucune créature visible ou invisible, plus grande, plus parfaite que Marie, ne se peut rencontrer. Elle est à la fois la servante et la mère de Dieu, à la fois Vierge et Mère.
 
 [Responsory5]
-R. Quelle est celle-ci qui s’avance comme le soleil, et belle comme Jérusalem ?
-* Les filles de Sion l’ont vue et l’ont dite bienheureuse, et les reines l’ont louée.
+R. Quelle est celle qui s’avance comme le soleil, belle comme Jérusalem ?
+* Les filles de Sion l’ont vue et l’ont proclamée bienheureuse, et les reines l’ont louée.
 V. Et comme les jours de printemps, les fleurs des rosiers et les lis des vallées l’entouraient.
-R. Les filles de Sion l’ont vue et l’ont dite bienheureuse, et les reines l’ont louée.
+R. Les filles de Sion l’ont vue et l’ont proclamée bienheureuse, et les reines l’ont louée.
 
 [Lectio6]
 Elle est la Mère de Celui qui a été engendré du Père avant tout commencement et que les anges et les hommes reconnaissent pour le Seigneur de toutes choses. Voulez-vous savoir combien cette Vierge l’emporte sur les puissances du ciel ? Ces puissances se tiennent devant Dieu en se voilant la face, avec crainte et tremblement : Marie, elle, offre la nature humaine à Celui qu’elle a enfanté. C’est par Elle aussi que nous obtenons le pardon de nos péchés. Salut, donc, ô Mère, ô ciel, ô jeune fille, ô Vierge, ô trône ! De notre Église vous êtes l’honneur, la gloire et l’appui. Priez sans cesse pour nous Jésus, votre Fils et notre Seigneur, afin que, par vous, nous trouvions miséricorde au jour du jugement, et que nous puissions obtenir les biens réservés à ceux qui aiment Dieu, par la grâce et la bonté de notre Seigneur Jésus-Christ, à qui soient comme au Père et à l’Esprit Saint, gloire, honneur et empire, maintenant et toujours dans les siècles des siècles. Ainsi soit-il.
@@ -174,7 +174,7 @@ Elle est la Mère de Celui qui a été engendré du Père avant tout commencemen
 [Responsory6]
 R. Le Seigneur a aimé la fille de Jérusalem, parée de colliers :
 * Et les filles de Sion, la voyant, l’ont proclamée la plus heureuse, disant : * C’est un parfum répandu que votre nom.
-V. La reine s’est tenue debout à votre droite, dans un vêtement d’or, couverte d’ornements variés.
+V. La reine se tient à Votre droite, en vêtements tissés d’or, couverte de broderies.
 R. Et les filles de Sion, la voyant, l’ont proclamée la plus heureuse, disant :
 &Gloria
 R. C’est un parfum répandu que votre nom.
@@ -185,8 +185,8 @@ Lecture du saint Évangile selon saint Luc
 En ce temps-là : Jésus parlant aux foules, une femme, élevant la voix d’au milieu de la foule lui dit : Heureux le sein qui vous a porté. Et le reste.
 _
 Homélie de saint Bède le Vénérable, Prêtre
-!livre 4 chapitre 49, sur Luc 11
-Cette femme fit bien voir la grandeur de sa dévotion et de sa foi. Tandis que les Scribes et les Pharisiens tentent le Seigneur et blasphèment contre lui, elle reconnaît avec tant de sincérité son incarnation, elle la proclame avec tant d’assurance qu’elle confond tout à la fois la calomnie dont les principaux d’entre les Juifs tâchaient alors de noircir le Fils de Dieu, et la perfidie des hérétiques qui devaient s’élever dans la suite des temps. De même qu’à cette époque les Juifs, blasphémant contre l’ouvrage du Saint-Esprit, niaient que Jésus-Christ fût le vrai Fils de Dieu, consubstantiel au Père ; ainsi les hérétiques devaient-ils plus tard, en niant que Marie, toujours Vierge, eût par l’opération du Saint-Esprit, fourni de sa propre chair au Fils de Dieu la matière de ses membres humains, prétendre qu’il ne faut pas le reconnaître pour le vrai fils de l’homme et de la même substance que sa mère.
+!Livre 4, chapitre 49, sur S. Luc, 11
+Cette femme fit bien voir la grandeur de sa dévotion et de sa foi. Tandis que les Scribes et les Pharisiens tentent le Seigneur et blasphèment contre lui, elle reconnaît avec tant de sincérité son Incarnation, elle la proclame avec tant d’assurance qu’elle confond tout à la fois la calomnie dont les principaux d’entre les Juifs tâchaient alors de noircir le Fils de Dieu, et la perfidie des hérétiques qui devaient s’élever dans la suite des temps. De même qu’à cette époque les Juifs, blasphémant contre l’ouvrage du Saint-Esprit, niaient que Jésus-Christ fût le vrai Fils de Dieu, consubstantiel au Père ; ainsi les hérétiques devaient-ils plus tard, en niant que Marie, toujours Vierge, eût par l’opération du Saint-Esprit, fourni de sa propre chair au Fils de Dieu la matière de ses membres humains, prétendre qu’il ne faut pas le reconnaître pour le vrai fils de l’homme et de la même substance que sa mère.
 
 [Responsory7]
 R. Vous êtes heureuse, sainte Vierge Marie, et grandement digne de toute louange :
@@ -199,14 +199,14 @@ Mais si la chair que le Verbe de Dieu a prise en s’incarnant, n’est pas form
 
 [Responsory8]
 R. Toutes les générations me diront bienheureuse,
-* Car le Seigneur, lui qui est puissant, m’a fait de grandes choses, et son nom est saint.
+* Car le Seigneur a fait pour moi de grandes choses, Lui qui est puissant, et Son Nom est saint.
 V. Et sa miséricorde se répand d’âge en âge sur ceux qui le craignent.
-R. Car le Seigneur, lui qui est puissant, m’a fait de grandes choses, et son nom est saint.
+R. Car le Seigneur a fait pour moi de grandes choses, Lui qui est puissant, et Son Nom est saint.
 &Gloria
-R. Car le Seigneur, lui qui est puissant, m’a fait de grandes choses, et son nom est saint.
+R. Car le Seigneur a fait pour moi de grandes choses, Lui qui est puissant, et Son Nom est saint.
 
 [Lectio9]
-« Heureux plutôt ceux qui écoutent la parole de Dieu et qui la gardent ! » Le Sauveur approuve éminemment ce qu’avait dit cette femme, quand il affirme que non seulement celle qui a mérité d’engendrer corporellement le Verbe de Dieu, mais aussi tous ceux qui s’efforcent de concevoir spirituellement le même Verbe par l’audition de la foi, de l’enfanter et de le nourrir par la pratique des bonnes œuvres, soit dans leur cœur, soit en celui de leur prochain, sont véritablement heureux. Certes, la Mère de Dieu est bienheureuse d’avoir servi dans le temps, et contribué à l’incarnation du Verbe ; mais elle est encore plus heureuse d’avoir mérité, en l’aimant toujours, de le garder en elle éternellement.
+« Heureux plutôt ceux qui écoutent la parole de Dieu et qui la gardent ! » Le Sauveur approuve éminemment ce qu’avait dit cette femme, quand il affirme que non seulement celle qui a mérité d’engendrer corporellement le Verbe de Dieu, mais aussi tous ceux qui s’efforcent de concevoir spirituellement le même Verbe par l’audition de la foi, de l’enfanter et de le nourrir par la pratique des bonnes œuvres, soit dans leur cœur, soit en celui de leur prochain, sont véritablement heureux. Certes, la Mère de Dieu est bienheureuse d’avoir servi dans le temps, et contribué à l’Incarnation du Verbe ; mais elle est encore plus heureuse d’avoir mérité, en l’aimant toujours, de le garder en elle éternellement.
 &teDeum
 
 [Versum 0]
@@ -253,13 +253,13 @@ v. Et ainsi j’ai eu une demeure fixe dans Sion, et j’ai trouvé le repos dan
 $Deo gratias.
 
 [Ant 3]
-Elles me diront bienheureuse, * toutes les générations, parce que Dieu a regardé son humble servante.
+Toutes les générations * me diront bienheureuse, parce que Dieu a regardé Son humble servante.
 
 [Introitus]
 !Sedulius.
 Nous vous saluons, ô Mère sainte, vous qui avez mis au monde le Roi qui règne sur le ciel et la terre, dans les siècles des siècles.
 !Ps 44:2
-De mon cœur jaillit un beau poème, je dis mes œuvres au Roi.
+De mon cœur a jailli une excellente parole ; c’est que j’adresse mes œuvres à un Roi.
 &Gloria
 Nous vous saluons, ô Mère sainte, vous qui avez mis au monde le Roi qui règne sur le ciel et la terre, dans les siècles des siècles.
 
@@ -283,20 +283,20 @@ Dès l’origine, avant tous les siècles, il m’a créée, et jusqu’à la fi
 [Graduale]
 Vous êtes digne de toute bénédiction et de toute vénération, ô Vierge Marie, vous qui, sans avoir rien perdu de votre intégrité corporelle, êtes devenue la mère du Sauveur.
 V. Ô Vierge, Mère de Dieu, celui que l’univers entier ne peut contenir, devenu homme, s’est enfermé dans votre sein. Alléluia, alléluia.
-V. Après l’enfantement, ô Vierge, vous êtes demeurée inviolée. Ô Mère de Dieu intercédez pour nous. Alléluia.
+V. Après l’enfantement, ô Vierge, vous êtes demeurée inviolée. Mère de Dieu, intercédez pour nous. Alléluia.
 
 [Graduale] (tempore Adventus)
 Vous êtes digne de toute bénédiction et de toute vénération, ô Vierge Marie, vous qui, sans avoir rien perdu de votre intégrité corporelle, êtes devenue la mère du Sauveur.
 V. Ô Vierge, Mère de Dieu, celui que l’univers entier ne peut contenir, devenu homme, s’est enfermé dans votre sein. Alléluia, alléluia.
 !Lc 1:28
-Je vous salue, Marie, pleine de grâces, le Seigneur est avec vous. Vous êtes bénie parmi les femmes. Alléluia.
+Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes. Alléluia.
 
 [GradualeP]
 Allelúja, allelúja
 !Nb 17:8
 v. La tige de Jessé a fleuri, la Vierge a enfanté un Dieu et un homme. Dieu a rendu la paix, en réconciliant en lui-même le plus bas et le plus élevé. Alléluia.
 !Lc 1:28
-Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous, vous êtes bénie entre toutes les femmes. Alléluia.
+Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes. Alléluia.
 
 [Tractus]
 Vous êtes digne de toute bénédiction et de toute vénération, ô Vierge Marie, vous qui, sans avoir rien perdu de votre intégrité corporelle, êtes devenue la mère du Sauveur.
@@ -309,12 +309,12 @@ V. Car vous avez enfanté un Dieu et un homme, et après l’enfantement, ô Vie
 V. Mère de Dieu, intercédez pour nous.
 
 [Evangelium]
-Suite du ++ saint Évangile selon saint Luc.
+Suite ++ du saint Évangile selon saint Luc
 !Lc 11:27-28
 En ce temps-là, Jésus parlait aux foules, quand une femme éleva la voix du milieu de la foule et lui dit : « Heureux le ventre qui t’a porté, et les seins qui t’ont allaité ! » Mais lui répondit : « Heureux bien plutôt ceux qui écoutent la Parole de Dieu et qui la gardent. »
 
 [Offertorium]
-!Lc 1:28; 1:42
+!Lc 1:28 ; 1:42
 Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous, vous êtes bénie entre toutes les femmes, et le fruit de vos entrailles est béni. (Alléluia.)
 
 [Secreta]
@@ -329,7 +329,7 @@ Ayant reçu ces moyens de salut, nous vous demandons, Seigneur, d’être toujou
 $Per Dominum
 
 [Ant 43] (rubrica Ordo Praedicatorum)
-De cœur et d’âme, chantons la gloire du Christ en cette sainte solennité de Marie, la très éminente Mère de Dieu.
+De tout notre cœur et de toute notre âme, chantons la gloire du Christ en cette sainte solennité de Marie, la très auguste Mère de Dieu.
 
 [Ant 44] (rubrica Ordo Praedicatorum)
 @:Ant 43

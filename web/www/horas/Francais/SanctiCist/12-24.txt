@@ -1,2 +1,18 @@
 [Invit]
 Levez la tête : * Voici que votre rédemption approche.
+
+[Responsory TertiaM]
+V. Aujourd’hui vous saurez que le Seigneur va venir.
+R. Et demain vous verrez Sa gloire.
+
+[Ant Laudes]
+Ô Judée et Jérusalem, * ne craignez point. Demain vous sortirez, et le Seigneur sera avec vous, alléluia.
+Vous saurez aujourd’hui * que le Seigneur viendra, et le matin vous verrez Sa gloire.
+Demain vous viendra le salut, * dit le Seigneur, Dieu des armées.
+Sachez que le royaume de Dieu est proche. * En vérité, Je vous le dis, il ne tardera point.
+Levez la tête, * voici qu’approche votre rédemption.
+
+[Responsory2]
+@Sancti/12-24::1-2
+V. Vous qui êtes dans la poussière, réveillez-vous et louez le Seigneur, car voici qu’Il viendra vous sauver.
+@Sancti/12-24::4
